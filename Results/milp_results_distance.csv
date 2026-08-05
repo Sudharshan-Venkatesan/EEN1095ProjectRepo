@@ -1,0 +1,773 @@
+surplus_station,deficit_station,bikes_moved,distance_km,objective
+1 Ave & E 16 St,1 Ave & E 18 St,43,0.2004,minimize_distance
+1 Ave & E 16 St,Stuyvesant Walk & 1 Ave Loop,8,0.2255,minimize_distance
+1 Ave & E 38 St,Huron St & Franklin St,3,1.8902,minimize_distance
+10 Ave & W 202 St,Amsterdam Ave & W 189 St,1,1.0213,minimize_distance
+10 Ave & W 202 St,Audubon Ave & Fort George Ave,7,0.6668,minimize_distance
+10 Ave & W 215 St,W 218 St & Broadway,10,0.2413,minimize_distance
+10 St & 5 Ave,6 Ave & 12 St,3,0.2877,minimize_distance
+10 St & 5 Ave,7 St & 5 Ave,40,0.2467,minimize_distance
+10 St & 7 Ave,14 St & 7 Ave,37,0.3171,minimize_distance
+10 St & 7 Ave,6 Ave & 12 St,3,0.2923,minimize_distance
+10 St & 7 Ave,Prospect Park West & 8 St,4,0.4887,minimize_distance
+100 St & Northern Blvd,30 Ave & 96 St,8,0.5428,minimize_distance
+108 St & 52 Ave,104 St & 38 Ave,4,1.1287,minimize_distance
+108 St & 52 Ave,34 Ave & 108 St,6,1.5403,minimize_distance
+108 St & 52 Ave,51 Ave & Alstyne Ave,6,0.209,minimize_distance
+12 Ave & W 125 St,Riverside Dr & W 138 St,15,0.663,minimize_distance
+17 St & 5 Ave,23 St & 3 Ave,7,0.6498,minimize_distance
+17 St & 5 Ave,24 St & 5 Ave,6,0.5559,minimize_distance
+17 St & 5 Ave,4 Ave & 26 St,11,0.7469,minimize_distance
+17 St & 5 Ave,7 Ave & 17 St,10,0.4543,minimize_distance
+18 St & 27 Ave,31 Ave & 14 St,1,0.6507,minimize_distance
+18 St & 27 Ave,Crescent St & 30 Ave,6,0.499,minimize_distance
+2 Ave & E 122 St,E 118 St & 3 Ave,23,0.3785,minimize_distance
+2 Ave & E 31 St,1 Ave & E 30 St,56,0.2264,minimize_distance
+2 Ave & E 72 St,3 Ave & E 71 St,16,0.252,minimize_distance
+21 St & 23 Ave,Ditmars Blvd & 19 St,10,0.3273,minimize_distance
+23 Ave & 31 St,23 Rd & 31 St,9,0.1322,minimize_distance
+23 Ave & 31 St,37 St & 24 Ave,9,0.4576,minimize_distance
+23 Ave & 83 St,24 Ave & 92 St,7,0.748,minimize_distance
+23 Ave & 83 St,30 Ave & 80 St,5,0.6129,minimize_distance
+23 Ave & 83 St,91 St & 23 Ave,6,0.6666,minimize_distance
+25 Ave & 85 St,92 St & Astoria Blvd,7,0.5763,minimize_distance
+3 Ave & 14 St,Bay St & Court St,6,0.7457,minimize_distance
+3 Ave & 17 St,23 St & 3 Ave,7,0.4729,minimize_distance
+3 Ave & 81 St,4 Ave & 76 St,3,0.4773,minimize_distance
+3 Ave & 81 St,78 St & Ridge Blvd,6,0.358,minimize_distance
+3 Ave & E 109 St,3 Ave & E 112 St,13,0.2758,minimize_distance
+3 Ave & E 163 St,3 Ave & Franklin Ave,14,0.3591,minimize_distance
+3 Ave & E 163 St,Tinton Ave & E 165 St,2,0.5382,minimize_distance
+3 Ave & E 172 St,Washington Ave & E 174 St,6,0.3884,minimize_distance
+3 Ave & E 172 St,Wilkins Ave & Crotona Park E,13,0.6436,minimize_distance
+3 Ave & E 62 St,1 Ave & E 62 St,40,0.4216,minimize_distance
+3 Ave & E Tremont Ave,Arthur Ave & E Tremont Ave,13,0.25,minimize_distance
+3 Ave & E Tremont Ave,Crotona Ave & E 179 St,15,0.5261,minimize_distance
+3 Ave & E Tremont Ave,Park Ave & E Tremont Ave,9,0.3203,minimize_distance
+3 St & 3 Ave,3 Ave & Carroll St,34,0.2418,minimize_distance
+3 St & 7 Ave,1 St & 6 Ave,7,0.2929,minimize_distance
+3 St & Hoyt St,Court St & Huntington St,6,0.489,minimize_distance
+3 St & Hoyt St,Smith St & 9 St,17,0.4901,minimize_distance
+3 St & Prospect Park West,Prospect Park West & 8 St,7,0.4044,minimize_distance
+30 St & 48 Ave,31 Pl & Hunters Point Ave,24,0.2537,minimize_distance
+31 Ave & 30 St,31 Ave & 34 St,9,0.32,minimize_distance
+31 Ave & 30 St,Crescent St & 30 Ave,5,0.4507,minimize_distance
+31 Ave & 84 St,30 Ave & 80 St,5,0.3872,minimize_distance
+31 Ave & 84 St,91 St & 31 Ave,1,0.5596,minimize_distance
+31 St & 21 Ave,21 Ave & Crescent St,6,0.4124,minimize_distance
+31 St & Astoria Blvd,24 Ave & 26 St,11,0.5198,minimize_distance
+31 St & Astoria Blvd,28 Ave & 35 St,15,0.3353,minimize_distance
+31 St & Ditmars Blvd,21 Ave & Crescent St,14,0.5008,minimize_distance
+31 St & Ditmars Blvd,21 Ave & Shore Blvd,7,1.0204,minimize_distance
+31 St & Ditmars Blvd,23 Ave & 27 St,11,0.4069,minimize_distance
+31 St & Ditmars Blvd,35 St & 23 Ave,7,0.3556,minimize_distance
+31 St & Ditmars Blvd,Crescent St & Ditmars Blvd,9,0.4455,minimize_distance
+31 St & Ditmars Blvd,Ditmars Blvd & 19 St,7,0.8839,minimize_distance
+31 St & Newtown Ave,28 Ave & 35 St,7,0.3362,minimize_distance
+31 St & Newtown Ave,35 St & 30 Ave,19,0.3308,minimize_distance
+31 St & Newtown Ave,38 St & 30 Ave,14,0.5699,minimize_distance
+31 St & Newtown Ave,Crescent St & 30 Ave,1,0.3619,minimize_distance
+34 Ave & 13 St,21 St & 36 Ave,7,0.4107,minimize_distance
+34 Ave & 38 St,31 Ave & Steinway St,15,0.5961,minimize_distance
+34 Ave & 38 St,43 St & 35 Ave,7,0.3849,minimize_distance
+34 Ave & 71 St,78 St & Northern Blvd,14,0.5972,minimize_distance
+34 St & 35 Ave,Crescent St & 34 Ave,2,0.5884,minimize_distance
+34 St & 35 Ave,Crescent St & 35 Ave,2,0.5819,minimize_distance
+34 St & 5 Ave,29 St & 5 Ave,7,0.4056,minimize_distance
+35 Ave & 37 St,42 Pl & Northern Blvd,8,0.3907,minimize_distance
+35 Ave & 37 St,43 St & 35 Ave,11,0.3895,minimize_distance
+35 St & 34 Ave,34 Ave & 31 St,12,0.2966,minimize_distance
+36 St & 3 Ave,30 St & 4 Ave,6,0.5176,minimize_distance
+36 St & 3 Ave,4 Ave & 26 St,11,0.8332,minimize_distance
+36 St & 3 Ave,41 St & 3 Ave,7,0.4034,minimize_distance
+36 St & 3 Ave,47 St & 3 Ave,1,0.8758,minimize_distance
+36 St & 4 Ave,29 St & 5 Ave,2,0.5986,minimize_distance
+36 St & 4 Ave,30 St & 4 Ave,2,0.4771,minimize_distance
+36 St & 4 Ave,46 St & 6 Ave,6,0.9229,minimize_distance
+36 St & 4 Ave,5 Ave & 41 St,15,0.4692,minimize_distance
+36 St & 4 Ave,5 Ave & 44 St,12,0.6395,minimize_distance
+36 St & Ditmars Blvd,37 St & 24 Ave,6,0.5603,minimize_distance
+36 St & Ditmars Blvd,43 St & 23 Ave,1,0.5509,minimize_distance
+36 St & Ditmars Blvd,Ditmars Blvd & 48 St,1,0.8375,minimize_distance
+36 St & Queens Blvd,39 St & Queens Blvd,23,0.254,minimize_distance
+36 St & Queens Blvd,40 St & Queens Blvd,6,0.397,minimize_distance
+38 Ave & 29 St,21 St & 36 Ave,1,0.645,minimize_distance
+38 Ave & 29 St,28 St & 36 Ave,6,0.2846,minimize_distance
+38 Ave & 29 St,Crescent St & 35 Ave,9,0.5595,minimize_distance
+39 Ave & 54 St,Woodside Ave & 55 St,6,0.2358,minimize_distance
+39 St & 47 Ave,40 St & Queens Blvd,8,0.2458,minimize_distance
+4 Ave & 72 St,68 St & 4 Ave,6,0.2941,minimize_distance
+41 Ave & 80 St,79 St & Woodside Ave,18,0.2566,minimize_distance
+43 St & 37 Ave,42 Pl & Northern Blvd,5,0.3276,minimize_distance
+43 St & 37 Ave,48 St & 37 Ave,3,0.4458,minimize_distance
+43 St & 37 Ave,51 St & Queens Blvd,1,0.9566,minimize_distance
+44 St & Greenpoint Ave,46 St & Queens Blvd,10,0.3345,minimize_distance
+44 St & Greenpoint Ave,51 St & Queens Blvd,1,0.629,minimize_distance
+44 St & Greenpoint Ave,Greenpoint Ave & 47 St,12,0.2869,minimize_distance
+45 Rd & 11 St,46 Rd & 11 St,11,0.1646,minimize_distance
+46 Ave & Junction Blvd,95 St & 35 Ave,8,1.083,minimize_distance
+46 Ave & Junction Blvd,Corona Ave & 98 St,1,0.2298,minimize_distance
+48 Ave & 37 St,48 Ave & 41 St,12,0.4128,minimize_distance
+48 St & 50 Ave,51 St & Queens Blvd,7,0.7045,minimize_distance
+48 St & Broadway,34 Ave & 45 St,15,0.3778,minimize_distance
+48 St & Broadway,34 Ave & 48 St,11,0.2817,minimize_distance
+48 St & Broadway,Newton Rd & 44 St,15,0.4431,minimize_distance
+5 Ave & 3 St,4 Ave & 3 St,20,0.207,minimize_distance
+5 Ave & 37 St,46 St & 6 Ave,5,0.8006,minimize_distance
+5 Ave & 37 St,7 Ave & 40 St,20,0.5354,minimize_distance
+5 Ave & 88 St,96 St & Marine Ave,1,0.8026,minimize_distance
+5 Ave & 88 St,Fort Hamilton Pkwy & 85 St,8,0.2896,minimize_distance
+50 St & 30 Ave,46 St & 25 Ave,4,0.6312,minimize_distance
+50 St & 30 Ave,46 St & 28 Ave,12,0.3874,minimize_distance
+50 St & Northern Blvd,48 St & 37 Ave,6,0.3047,minimize_distance
+51 Ave & 61 St,61 St & Laurel Hill Blvd,6,0.3494,minimize_distance
+52 St & 1 Ave,47 St & 3 Ave,9,0.6516,minimize_distance
+52 St & 1 Ave,53 St & 4 Ave,3,0.681,minimize_distance
+53 St & Flushing Ave,Bleecker St & Forest Ave,7,0.8455,minimize_distance
+56 Ave & 92 St,Woodhaven Blvd & Hoffman Dr,1,0.3948,minimize_distance
+56 St & 2 Ave,53 St & 4 Ave,13,0.495,minimize_distance
+56 St & 2 Ave,53 St & 5 Ave,3,0.7554,minimize_distance
+56 St & 2 Ave,55 St & 5 Ave,1,0.6933,minimize_distance
+6 Ave & 55 St,53 St & 5 Ave,7,0.2922,minimize_distance
+6 Ave & Broome St,W Broadway & Watts St,16,0.1799,minimize_distance
+60 St & 37 Ave,39 Ave & 56 St,8,0.3869,minimize_distance
+60 St & 60 Rd,60 Pl & Bleecker St,9,0.5964,minimize_distance
+62 St & 34 Ave,58 St & 32 Ave,8,0.5122,minimize_distance
+62 St & 4 Ave,59 St & 5 Ave,6,0.343,minimize_distance
+64 St & 51 Ave,50 Ave & 65 St,10,0.1704,minimize_distance
+64 St & 53 Dr,50 Ave & 65 St,4,0.9012,minimize_distance
+65 Ln & Metropolitan Ave,Palmetto St & Traffic Ave,6,0.3367,minimize_distance
+65 Pl & Woodside Ave,61 St & Laurel Hill Blvd,4,0.6238,minimize_distance
+65 Pl & Woodside Ave,62 St & 43 Ave,6,0.3442,minimize_distance
+65 St & Roosevelt Ave,Woodside Ave & 60 St,6,0.467,minimize_distance
+67 Ave & Fresh Pond Rd,64 St & Woodbine St,9,0.2814,minimize_distance
+67 Ave & Fresh Pond Rd,65 St & Otto Rd,2,0.5154,minimize_distance
+69 St & 38 Ave,Woodside Ave & 60 St,5,0.7105,minimize_distance
+69 St & 43 Ave,50 Ave & 65 St,1,0.6799,minimize_distance
+69 St & 43 Ave,61 St & Laurel Hill Blvd,6,0.732,minimize_distance
+7 Ave & Park Pl,Carlton Ave & Dean St,16,0.4183,minimize_distance
+7 Ave & Park Pl,Prospect Pl & 6 Ave,24,0.252,minimize_distance
+7 Ave S & Bleecker St,Carmine St & 6 Ave,17,0.2318,minimize_distance
+71 Ave & Myrtle Ave,Forest Ave & Summerfield St,8,0.1868,minimize_distance
+71 Ave & Myrtle Ave,St Felix Ave & 61 St,5,0.6048,minimize_distance
+72 St & Northern Blvd,30 Ave & 70 St,3,0.646,minimize_distance
+72 St & Northern Blvd,30 Ave & 80 St,2,0.8791,minimize_distance
+72 St & Northern Blvd,78 St & Northern Blvd,1,0.4667,minimize_distance
+73 St & 25 Ave,30 Ave & 70 St,1,0.2946,minimize_distance
+73 St & 25 Ave,77 St & 24 Ave,6,0.3813,minimize_distance
+74 St & 37 Ave,79 St & 37 Ave,13,0.3872,minimize_distance
+74 St & 37 Ave,85 St & Northern Blvd,13,1.0845,minimize_distance
+77 St & Colonial Rd,73 St & Ridge Blvd,6,0.3841,minimize_distance
+79 St & 5 Ave,4 Ave & 76 St,3,0.428,minimize_distance
+79 St & 5 Ave,6 Ave & 78 St,7,0.2261,minimize_distance
+79 St & 5 Ave,Fort Hamilton Pkwy & 85 St,1,0.6129,minimize_distance
+8 Ave & W 16 St,W 17 St & 8 Ave,53,0.0898,minimize_distance
+8 Ave & W 24 St,W 22 St & 8 Ave,10,0.1579,minimize_distance
+8 Ave & W 49 St,W 49 St & 8 Ave,20,0.1282,minimize_distance
+83 St & Narrows Ave,96 St & Marine Ave,2,1.1983,minimize_distance
+87 St & 30 Ave,30 Ave & 96 St,1,0.7277,minimize_distance
+87 St & 30 Ave,91 St & 31 Ave,6,0.363,minimize_distance
+9 Ave & W 18 St,W 18 St & 9 Ave,7,0.04,minimize_distance
+9 Ave & W 45 St,W 47 St & 9 Ave,31,0.1791,minimize_distance
+Adam Clayton Powell Blvd & W 123 St,Adam Clayton Powell Blvd & W 118 St,7,0.4234,minimize_distance
+Adam Clayton Powell Blvd & W 126 St,Adam Clayton Powell Blvd & W 130 St,7,0.3443,minimize_distance
+Albemarle Rd & McDonald Ave,Chester Ave & 12 Ave,5,0.3956,minimize_distance
+Albemarle Rd & McDonald Ave,Ocean Pkwy & Church Ave,12,0.4377,minimize_distance
+Amsterdam Ave & W 125 St,Broadway & Moylan Pl,20,0.2412,minimize_distance
+Amsterdam Ave & W 131 St,Broadway & W 133 St,7,0.3366,minimize_distance
+Amsterdam Ave & W 131 St,Broadway & W 138 St,6,0.6111,minimize_distance
+Amsterdam Ave & W 131 St,Broadway & W 142 St,6,0.9472,minimize_distance
+Amsterdam Ave & W 131 St,Riverside Dr & W 138 St,5,0.7689,minimize_distance
+Amsterdam Ave & W 167 St,Broadway & W 168 St,1,0.2772,minimize_distance
+Amsterdam Ave & W 167 St,Edgecombe Ave & W 167 St,8,0.1609,minimize_distance
+Amsterdam Ave & W 167 St,Nelson Ave & 167 St,7,0.9706,minimize_distance
+Amsterdam Ave & W 183 St,Amsterdam Ave & W 189 St,15,0.508,minimize_distance
+Amsterdam Ave & W 183 St,W 180 St & Fort Washington Ave,2,0.6946,minimize_distance
+Audubon Ave & W 192 St,Amsterdam Ave & W 189 St,1,0.3006,minimize_distance
+Audubon Ave & W 192 St,W 190 St & St Nicholas Ave,5,0.2384,minimize_distance
+Ave A & E 11 St,E 10 St & Ave A,20,0.1299,minimize_distance
+Ave A & E 11 St,E 11 St & Ave B,20,0.225,minimize_distance
+Ave A & E 11 St,St Marks Pl & 1 Ave,4,0.3384,minimize_distance
+Ave C & McDonald Ave,Ocean Pkwy & Ave C,8,0.4416,minimize_distance
+Bainbridge Ave & Bedford Park Blvd,Decatur Ave & Bedford Park Blvd,10,0.2464,minimize_distance
+Bank St & Hudson St,Greenwich St & Perry St,45,0.1846,minimize_distance
+Barrow St & Hudson St,Greenwich St & Perry St,2,0.3625,minimize_distance
+Barry St & Tiffany St,Garrison Ave & Manida St,7,0.3112,minimize_distance
+Bayard St & Baxter St,St James Pl & Oliver St,10,0.3432,minimize_distance
+Bayard St & Leonard St,Manhattan Ave & Leonard St,20,0.1905,minimize_distance
+Bedford Ave & Nassau Ave,Driggs Ave & Lorimer St,10,0.206,minimize_distance
+Bedford Ave & Nassau Ave,Norman Ave & Leonard St,23,0.3201,minimize_distance
+Bergen Ave & E 152 St,E 155 St & Courtlandt Ave,6,0.4477,minimize_distance
+Bergen Ave & E 152 St,E 156 St & Courtlandt Ave,4,0.5027,minimize_distance
+Bergen Ave & E 152 St,Melrose Ave & E 154 St,9,0.2939,minimize_distance
+Bergen St & 4 Ave,Sterling Pl & 5 Ave,2,0.4154,minimize_distance
+Bergen St & Buffalo Ave,Buffalo Ave & St John's Pl,2,0.5064,minimize_distance
+Bergen St & Buffalo Ave,Sterling Pl & Rochester Ave,9,0.4629,minimize_distance
+Bergen St & Smith St,Amity St & Court St,15,0.2819,minimize_distance
+Bergen St & Smith St,Warren St & Smith St,16,0.1566,minimize_distance
+Boerum St & Broadway,Lorimer St & Broadway,19,0.1935,minimize_distance
+Boerum St & Broadway,McKibbin St & Manhattan Ave,4,0.4808,minimize_distance
+Bond St & Fulton St,Nevins St & Schermerhorn St,17,0.2725,minimize_distance
+Boone Ave & E 172 St,Boston Rd & E 178 St,2,1.0547,minimize_distance
+Bradley Ave & Greenpoint Ave,Review Ave & Greenpoint Ave,10,0.2961,minimize_distance
+Bradley Ave & Greenpoint Ave,Van Dam St & Meeker Ave,1,1.1621,minimize_distance
+Brevoort Pl & Bedford Ave,Dean St & Franklin Ave,21,0.3286,minimize_distance
+Brevoort Pl & Bedford Ave,Pacific St & Nostrand Ave,19,0.4379,minimize_distance
+Brevoort Pl & Bedford Ave,Prospect Pl & Nostrand Ave,17,0.7072,minimize_distance
+Bridge St & York St,Jay St & York St,20,0.17,minimize_distance
+Broadway & 31 St,21 St & 31 Dr,12,0.6507,minimize_distance
+Broadway & 31 St,31 Ave & 34 St,2,0.3867,minimize_distance
+Broadway & 31 St,Crescent St & 34 Ave,5,0.4674,minimize_distance
+Broadway & 31 St,Crescent St & Broadway,21,0.3356,minimize_distance
+Broadway & 49 St,51 St & Hobart St,17,0.4097,minimize_distance
+Broadway & 51 St,39 Ave & 56 St,11,0.6631,minimize_distance
+Broadway & 51 St,51 St & Hobart St,8,0.4031,minimize_distance
+Broadway & 51 St,58 St & 32 Ave,3,0.4937,minimize_distance
+Broadway & 51 St,Skillman Ave & 54 St,6,0.9667,minimize_distance
+Broadway & 74 St,41 Ave & 77 St,14,0.2751,minimize_distance
+Broadway & 74 St,74 St & Woodside Ave,9,0.3664,minimize_distance
+Broadway & 74 St,79 St & Roosevelt Ave,8,0.3826,minimize_distance
+Broadway & Battery Pl,Little West St & 1 Pl,26,0.2912,minimize_distance
+Broadway & Roebling St,Lee Ave & Taylor St,6,0.2845,minimize_distance
+Broadway & W 122 St,Broadway & Moylan Pl,4,0.3144,minimize_distance
+Broadway & W 165 St,Broadway & W 160 St,12,0.4096,minimize_distance
+Broadway & W 185 St,W 180 St & Fort Washington Ave,6,0.442,minimize_distance
+Broadway & W 56 St,W 56 St & 8 Ave,44,0.1279,minimize_distance
+Broadway & W 61 St,Columbus Ave & W 59 St,27,0.2388,minimize_distance
+Brook Ave & E 141 St,Brook Ave & E 138 St,11,0.2714,minimize_distance
+Brook Ave & E 141 St,E 141 St & St Ann's Ave,6,0.1837,minimize_distance
+Brook Ave & E 148 St,St Ann's Ave & E 144 St,13,0.3656,minimize_distance
+Brook Ave & E 157 St,E 156 St & Courtlandt Ave,8,0.4724,minimize_distance
+Buchanan Pl & Grand Ave,E 182 St & Morris Ave,7,0.3535,minimize_distance
+Buchanan Pl & Grand Ave,Walton Ave & E 183 St,2,0.3031,minimize_distance
+Buffalo Ave & E New York Ave,Buffalo Ave & St John's Pl,8,0.4745,minimize_distance
+Buffalo Ave & E New York Ave,Eastern Pkwy & Rochester Ave,15,0.3379,minimize_distance
+Bulova Ave & Brooklyn Queens Expressway W,30 Ave & 70 St,9,0.5061,minimize_distance
+Bulova Ave & Brooklyn Queens Expressway W,46 St & 25 Ave,2,0.5069,minimize_distance
+Bulova Ave & Brooklyn Queens Expressway W,Ditmars Blvd & 48 St,5,0.7574,minimize_distance
+Bushwick Ave & Stagg St,Bushwick Ave & Powers St,3,0.2971,minimize_distance
+Cadman Plaza E & Red Cross Pl,Adams St & Prospect St,29,0.1274,minimize_distance
+Calyer St & Jewel St,Kent St & McGuinness Blvd,17,0.3128,minimize_distance
+Calyer St & Jewel St,Van Dam St & Meeker Ave,6,1.0984,minimize_distance
+Canal St & Rutgers St,Rutgers St & Henry St,16,0.1073,minimize_distance
+Carlton Ave & Flushing Ave,Carlton Ave & Park Ave,21,0.2207,minimize_distance
+Carroll St & 5 Ave,Carroll St & 6 Ave,16,0.2612,minimize_distance
+Carroll St & 5 Ave,President St & 4 Ave,7,0.2323,minimize_distance
+Carroll St & Rochester Ave,E New York Ave & Utica Ave,7,0.4629,minimize_distance
+Carroll St & Rochester Ave,Eastern Pkwy & Rochester Ave,9,0.2763,minimize_distance
+Carroll St & Smith St,1 Pl & Clinton St,21,0.3646,minimize_distance
+Carroll St & Smith St,President St & Henry St,12,0.4975,minimize_distance
+Carroll St & Washington Ave,Bedford Ave & Montgomery St,9,0.5201,minimize_distance
+Carroll St & Washington Ave,Carroll St & Franklin Ave,12,0.267,minimize_distance
+Carroll St & Washington Ave,Lincoln Pl & Classon Ave,12,0.3961,minimize_distance
+Cathedral Pkwy & Broadway,W 106 St & Amsterdam Ave,21,0.3782,minimize_distance
+Caton Ave & E 10 St,E 8 St & Beverley Rd,4,0.5401,minimize_distance
+Caton Ave & E 10 St,Rugby Rd & Albemarle Rd,8,0.4056,minimize_distance
+Caton Ave & St. Pauls Pl,Bedford Ave & Clarkson Ave,2,0.6741,minimize_distance
+Caton Ave & St. Pauls Pl,Parade Pl & Crooke Ave,1,0.212,minimize_distance
+Caton Ave & St. Pauls Pl,Parkside Ave & Parade Pl,11,0.3574,minimize_distance
+Cauldwell Ave & E 158 St,E 160 St & Tinton Ave,6,0.3737,minimize_distance
+Cauldwell Ave & E 158 St,Prospect Ave & Longwood Ave,8,0.5421,minimize_distance
+Cauldwell Ave & E 158 St,Westchester Ave & E 156 St,6,0.3522,minimize_distance
+Cauldwell Ave & E 161 St,E 160 St & Tinton Ave,9,0.3484,minimize_distance
+Cauldwell Ave & E 161 St,Tinton Ave & E 165 St,3,0.5379,minimize_distance
+Central Ave & Flushing Ave,Bushwick Ave & Forrest St,23,0.3489,minimize_distance
+Central Ave & Flushing Ave,Central Ave & Starr St,12,0.5232,minimize_distance
+Central Ave & Flushing Ave,George St & Wilson Ave,4,0.2813,minimize_distance
+Central Park W & W 85 St,W 84 St & Amsterdam Ave,16,0.5093,minimize_distance
+Central Park W & W 85 St,W 90 St & Amsterdam Ave,7,0.6544,minimize_distance
+Church Ave & McDonald Ave,E 8 St & Beverley Rd,7,0.6494,minimize_distance
+Church Ave & McDonald Ave,Ocean Pkwy & Ave C,14,0.5,minimize_distance
+Church Ave & McDonald Ave,Ocean Pkwy & Church Ave,3,0.4517,minimize_distance
+Church Ave & Story St,Chester Ave & 12 Ave,11,0.3748,minimize_distance
+Clarkson Ave & E 40 St,Church Ave & E 42 St,1,0.5584,minimize_distance
+Clarkson Ave & E 40 St,Clarkson Ave & E 37 St,8,0.2132,minimize_distance
+Clarkson Ave & Troy Ave,Church Ave & E 42 St,10,0.5776,minimize_distance
+Clermont Ave & Lafayette Ave,Washington Ave & Greene Ave,26,0.3649,minimize_distance
+Clifton Pl & Bedford Ave,DeKalb Ave & Bedford Ave,8,0.249,minimize_distance
+Clifton Pl & Bedford Ave,DeKalb Ave & Franklin Ave,38,0.2948,minimize_distance
+Clifton Pl & Bedford Ave,Greene Ave & Nostrand Ave,7,0.3593,minimize_distance
+Clinton Ave & Flushing Ave,Clermont Ave & Park Ave,7,0.2733,minimize_distance
+Clinton St & 4 Place,Clinton St & Centre St,11,0.4717,minimize_distance
+Clinton St & 4 Place,Court St & Huntington St,7,0.2851,minimize_distance
+Clinton St & Tillary St,Clark St & Henry St,32,0.2287,minimize_distance
+College Ave & E 169 St,Grand Concourse & E 167 St,11,0.4867,minimize_distance
+College Ave & E 169 St,Walton Ave & E 171 St,6,0.6712,minimize_distance
+Colonial Rd & 89 St,96 St & Marine Ave,7,0.6314,minimize_distance
+Columbia St & W 9 St,Clinton St & Centre St,3,0.4827,minimize_distance
+Columbia St & W 9 St,Henry St & W 9 St,3,0.2804,minimize_distance
+Columbus Ave & W 72 St,Amsterdam Ave & W 73 St,28,0.3333,minimize_distance
+Columbus Ave & W 72 St,Central Park W & W 76 St,5,0.4895,minimize_distance
+Columbus Ave & W 72 St,Riverside Dr & W 78 St,7,0.8796,minimize_distance
+Columbus Pl & Atlantic Ave,Decatur St & Saratoga Ave,2,0.8378,minimize_distance
+Columbus Pl & Atlantic Ave,Macon St & Howard Ave,7,0.8493,minimize_distance
+Concord St & Bridge St,Nassau St & Duffield St,7,0.1192,minimize_distance
+Convent Ave & W 135 St,Broadway & W 142 St,2,0.7241,minimize_distance
+Convent Ave & W 135 St,Edgecombe Ave & W 141 St,8,0.5631,minimize_distance
+Convent Ave & W 135 St,Edgecombe Ave & W 145 St,9,0.8396,minimize_distance
+Convent Ave & W 135 St,Frederick Douglass Blvd & W 139 St,13,0.5307,minimize_distance
+Convent Ave & W 135 St,St Nicholas Terrace & Convent Ave,12,0.4314,minimize_distance
+Corona Ave & 102 St,104 St & 38 Ave,9,0.8007,minimize_distance
+Corona Ave & 102 St,Corona Ave & 98 St,5,0.2765,minimize_distance
+Corona Ave & 90 St,93 St & Roosevelt Ave,8,0.822,minimize_distance
+Corona Ave & 90 St,Case St & 94 St,1,0.5722,minimize_distance
+Corona Ave & 90 St,Forley St & Lamont Ave,22,0.3534,minimize_distance
+Corona Ave & 92 St,Case St & 94 St,7,0.4243,minimize_distance
+Crotona Park East & E 173 St,Southern Blvd & E 174 St,8,0.2115,minimize_distance
+Cumberland St & Lafayette Ave,Carlton Ave & Greene Ave,14,0.2018,minimize_distance
+Davidson Ave & W Burnside Ave,Morris Ave & E Burnside Ave,6,0.2792,minimize_distance
+Davis St & Jackson Ave,Jackson Ave & 46 Rd,19,0.147,minimize_distance
+Dawson St & Intervale Ave,Garrison Ave & Manida St,9,0.6067,minimize_distance
+Dawson St & Intervale Ave,Prospect Ave & Longwood Ave,4,0.4157,minimize_distance
+DeKalb Ave & Vanderbilt Ave,Lafayette Ave & St James Pl,35,0.359,minimize_distance
+Dean St & Hoyt St,Bond St & Bergen St,7,0.2015,minimize_distance
+Dean St & Hoyt St,Pacific St & Nevins St,6,0.4032,minimize_distance
+Degraw St & 3 Ave,3 Ave & Carroll St,7,0.3407,minimize_distance
+Degraw St & Hoyt St,President St & Hoyt St,16,0.2298,minimize_distance
+Degraw St & Smith St,Butler St & Court St,8,0.2526,minimize_distance
+Degraw St & Smith St,Clinton St & Union St,14,0.3945,minimize_distance
+Degraw St & Smith St,President St & Henry St,2,0.567,minimize_distance
+Devoe St & Morgan Ave,Morgan Ave & Maspeth Ave,8,0.3327,minimize_distance
+Devoe St & Morgan Ave,Powers St & Olive St,6,0.3259,minimize_distance
+Ditmars Blvd & 73 St,76 St & 21 Ave,7,0.322,minimize_distance
+Douglass St & 3 Ave,3 Ave & Carroll St,12,0.3989,minimize_distance
+Douglass St & 4 Ave,Sterling Pl & 5 Ave,6,0.2542,minimize_distance
+Duane St & Hudson St,Hudson St & Reade St,27,0.0876,minimize_distance
+Duffield St & Willoughby St,Johnson St & Gold St,23,0.2871,minimize_distance
+E 1 St & 1 Ave,1 Ave & E 6 St,20,0.3913,minimize_distance
+E 103 St & Lexington Ave,3 Ave & E 100 St,2,0.2882,minimize_distance
+E 11 St & 1 Ave,St Marks Pl & 1 Ave,34,0.2265,minimize_distance
+E 116 St & 2 Ave,E 118 St & 3 Ave,6,0.2873,minimize_distance
+E 123 St & Lexington Ave,Madison Ave & E 120 St,15,0.4254,minimize_distance
+E 13 St & 2 Ave,St Marks Pl & 1 Ave,1,0.4178,minimize_distance
+E 13 St & Ave A,E 11 St & Ave B,20,0.2642,minimize_distance
+E 138 St & 5 Ave,W 135 St & Lenox Terrace Pl,13,0.2848,minimize_distance
+E 138 St & Cypress Ave,E 141 St & Jackson Ave,8,0.2844,minimize_distance
+E 14 St & Ave B,Ave D & E 12 St,13,0.4955,minimize_distance
+E 14 St & Ave B,E 11 St & Ave B,2,0.2612,minimize_distance
+E 149 St & Eagle Ave,St Ann's Ave & E 144 St,10,0.4163,minimize_distance
+E 149 St & Morris Ave,Morris Ave & E 153 St,7,0.327,minimize_distance
+E 16 St & Cortelyou Rd,Cortelyou Rd & Argyle Rd,13,0.2541,minimize_distance
+E 16 St & Cortelyou Rd,Rugby Rd & Beverley Rd,5,0.3486,minimize_distance
+E 161 St & Park Ave,Concourse Village East & E 158 St,4,0.2774,minimize_distance
+E 161 St & Park Ave,E 156 St & Courtlandt Ave,3,0.4048,minimize_distance
+E 161 St & River Ave,Jerome Ave & Anderson Ave,9,0.29,minimize_distance
+E 161 St & River Ave,Jerome Ave & Ogden Ave,6,0.3914,minimize_distance
+E 161 St & River Ave,W 155 St & Frederick Douglass Blvd,1,0.8451,minimize_distance
+E 163 St & Union Ave,Tinton Ave & E 165 St,9,0.2553,minimize_distance
+E 165 St & Clay Ave,3 Ave & Franklin Ave,3,0.4738,minimize_distance
+E 167 St & Clay Ave,3 Ave & E 169 St,9,0.5478,minimize_distance
+E 170 St & Sheridan Ave,Grand Concourse & E 171 St,1,0.1413,minimize_distance
+E 170 St & Sheridan Ave,Walton Ave & E 171 St,5,0.3354,minimize_distance
+E 171 St & 3 Ave,Franklin Ave & E 169 St,8,0.6034,minimize_distance
+E 171 St & 3 Ave,Fulton Ave & St Paul's Pl,10,0.1936,minimize_distance
+E 171 St & 3 Ave,Wilkins Ave & Crotona Park E,2,0.6267,minimize_distance
+E 174 St & Longfellow Ave,Boston Rd & E 178 St,6,0.6738,minimize_distance
+E 178 St & Monterey Ave,Crotona Ave & E 179 St,4,0.4084,minimize_distance
+E 178 St & Monterey Ave,E 180 St & Prospect Ave,12,0.6763,minimize_distance
+E 18 St & Church Ave,Bedford Ave & Albemarle Rd,11,0.6628,minimize_distance
+E 18 St & Church Ave,E 21 St & Church Ave,16,0.2713,minimize_distance
+E 18 St & Church Ave,Parade Pl & Crooke Ave,5,0.3075,minimize_distance
+E 182 St & Park Ave,Hughes Ave & Oak Tree Pl,9,0.6311,minimize_distance
+E 184 St & 3 Ave,Crescent Ave & Belmont Ave,6,0.3175,minimize_distance
+E 184 St & 3 Ave,E 182 St & Belmont Ave,9,0.4674,minimize_distance
+E 184 St & 3 Ave,Hughes Ave & Oak Tree Pl,5,0.4418,minimize_distance
+E 189 St & Bathgate Ave,Crescent Ave & Belmont Ave,2,0.5377,minimize_distance
+E 189 St & Bathgate Ave,E 188 St & Hughes Ave,8,0.3222,minimize_distance
+E 19 St & 3 Ave,E 17 St & 2 Ave,54,0.2313,minimize_distance
+E 19 St & 3 Ave,E 20 St & 2 Ave,4,0.2301,minimize_distance
+E 19 St & Beverley Rd,Bedford Ave & Albemarle Rd,6,0.5936,minimize_distance
+E 19 St & Beverley Rd,Rugby Rd & Beverley Rd,3,0.3926,minimize_distance
+E 2 St & 2 Ave,E 1 St & Bowery,40,0.1223,minimize_distance
+E 2 St & Ave A,1 Ave & E 6 St,7,0.3628,minimize_distance
+E 2 St & Ave A,Suffolk St & Stanton St,10,0.274,minimize_distance
+E 22 St & 2 Ave,E 20 St & 2 Ave,21,0.1596,minimize_distance
+E 23 St & 1 Ave,E 23 St & FDR Dr,19,0.1811,minimize_distance
+E 25 St & 1 Ave,E 25 St & 2 Ave,17,0.2245,minimize_distance
+E 26 St & 3 Ave,E 25 St & 2 Ave,19,0.2348,minimize_distance
+E 33 St & 5 Ave,E 35 St & Madison Ave,31,0.2181,minimize_distance
+E 43 St & 2 Ave,E 44 St & 2 Ave,45,0.1077,minimize_distance
+E 45 St & 3 Ave,E 44 St & 2 Ave,22,0.1947,minimize_distance
+E 47 St & 2 Ave,E 47 St & 1 Ave,34,0.2457,minimize_distance
+E 51 St & 1 Ave,E 51 St & 2 Ave,17,0.1657,minimize_distance
+E 55 St & 2 Ave,E 58 St & 1 Ave (NE Corner),26,0.3347,minimize_distance
+E 56 St & Madison Ave,E 58 St & Madison Ave,21,0.1677,minimize_distance
+E 6 St & 2 Ave,St Marks Pl & 1 Ave,21,0.237,minimize_distance
+E 63 St & 3 Ave,E 65 St & 2 Ave,19,0.2177,minimize_distance
+E 66 St & Madison Ave,E 68 St & Madison Ave,11,0.1748,minimize_distance
+E 68 St & 3 Ave,3 Ave & E 71 St,14,0.198,minimize_distance
+E 7 St & Ave A,1 Ave & E 6 St,10,0.2001,minimize_distance
+E 7 St & Ave C,Ave D & E 10 St,31,0.3411,minimize_distance
+E 7 St & Ave C,E 6 St & Ave B,16,0.2437,minimize_distance
+E 7 St & Ave C,E 7 St & Ave B,11,0.2237,minimize_distance
+E 72 St & York Ave,Motorgate,12,0.5723,minimize_distance
+E 77 St & 1 Ave,E 80 St & 2 Ave,9,0.3364,minimize_distance
+E 77 St & 3 Ave,E 75 St & 3 Ave,28,0.2347,minimize_distance
+E 78 St & 2 Ave,E 80 St & 2 Ave,16,0.1703,minimize_distance
+E 84 St & Park Ave,E 81 St & Park Ave,15,0.2326,minimize_distance
+E 85 St & 3 Ave,3 Ave & E 82 St,27,0.3182,minimize_distance
+E 85 St & 3 Ave,E 84 St & 1 Ave,12,0.3872,minimize_distance
+E 85 St & 3 Ave,E 88 St & 1 Ave,8,0.4439,minimize_distance
+E 88 St & Park Ave,E 91 St & Park Ave,33,0.2385,minimize_distance
+E 9 St & Ave C,Ave D & E 10 St,6,0.2138,minimize_distance
+E 9 St & Ave C,Ave D & E 12 St,22,0.2991,minimize_distance
+E 97 St & 3 Ave,3 Ave & E 100 St,14,0.229,minimize_distance
+E 97 St & 3 Ave,E 95 St & 3 Ave,10,0.1959,minimize_distance
+E 98 St & Park Ave,E 97 St & Madison Ave,11,0.1314,minimize_distance
+E Fordham Rd & Webster Ave,Bainbridge Ave & E 196 St,7,0.5288,minimize_distance
+E Fordham Rd & Webster Ave,Bainbridge Ave & E 198 St,10,0.7805,minimize_distance
+E Houston St & Columbia St,Ave D & E 3 St,61,0.1334,minimize_distance
+East End Ave & E 86 St,E 85 St & York Ave,9,0.3016,minimize_distance
+East End Ave & E 86 St,E 89 St & York Ave,28,0.3344,minimize_distance
+Eastern Pkwy & Brooklyn Ave,President St & Nostrand Ave,20,0.4739,minimize_distance
+Eastern Pkwy & Brooklyn Ave,St Johns Pl & Kingston Ave,15,0.3132,minimize_distance
+Eastern Pkwy & Franklin Ave (NE Corner),Lincoln Pl & Classon Ave,20,0.3125,minimize_distance
+Eastern Pkwy & Franklin Ave (NE Corner),Sterling Pl & Classon Ave,21,0.4137,minimize_distance
+Eastern Pkwy & Franklin Ave (SW Corner),Lincoln Pl & Classon Ave,17,0.2902,minimize_distance
+Eastern Pkwy & Kingston Ave,St Johns Pl & Kingston Ave,17,0.1717,minimize_distance
+Eliot Ave & 60 Ln,60 Pl & Linden St,7,0.5701,minimize_distance
+Evergreen Ave & Noll St,Arion Pl & Broadway,8,0.4575,minimize_distance
+Evergreen Ave & Noll St,Cedar St & Evergreen Ave,1,0.6477,minimize_distance
+Fairview Ave & Linden St,Madison St & Forest Ave,10,0.361,minimize_distance
+Fairview Ave & Linden St,Madison St & Woodward Ave,4,0.3698,minimize_distance
+Featherbed Ln & Nelson Ave,Popham Ave & W 174 St,6,0.2818,minimize_distance
+Flatbush Ave & Lincoln Rd,Bedford Ave & Maple St,27,0.3635,minimize_distance
+Flatbush Ave & Lincoln Rd,Maple St & Flatbush Ave,3,0.123,minimize_distance
+Flatbush Ave & Lincoln Rd,Sterling St & Bedford Ave,17,0.3713,minimize_distance
+Flatbush Ave & Ocean Ave,Sterling St & Bedford Ave,1,0.5255,minimize_distance
+Flushing Ave & Woodward Ave,Onderdonk Ave & Dekalb Ave,19,0.5309,minimize_distance
+Flushing Ave & Woodward Ave,Willoughby Ave & Onderdonk Ave,16,0.3204,minimize_distance
+Forsyth St & Broome St,Delancey St & Eldridge St,9,0.1113,minimize_distance
+Fort Hamilton Pkwy & E 2 St,McDonald Ave & Vanderbilt St,11,0.4359,minimize_distance
+Fort Hamilton Pkwy & E 5 St,Caton Ave & E 7 St,11,0.2974,minimize_distance
+Fort Washington Ave & W 190 St,Margaret Corbin Plz & Ft Washington Ave,7,0.2929,minimize_distance
+Franklin Ave & Myrtle Ave,Wallabout St & Kent Ave,6,0.5529,minimize_distance
+Frederick Douglass Blvd & W 115 St,Adam Clayton Powell Blvd & W 118 St,3,0.3792,minimize_distance
+Frederick Douglass Blvd & W 115 St,W 107 St & Columbus Ave,8,0.6924,minimize_distance
+Frederick Douglass Blvd & W 129 St,Adam Clayton Powell Blvd & W 130 St,7,0.2586,minimize_distance
+Frederick Douglass Blvd & W 129 St,Adam Clayton Powell Blvd & W 132 St,35,0.3556,minimize_distance
+Frederick Douglass Blvd & W 129 St,Adam Clayton Powell Blvd & W 138 St,6,0.762,minimize_distance
+Freeman St & Reverend James A Polite Ave,Freeman St & Southern Blvd,8,0.2263,minimize_distance
+Fresh Pond Rd & Eliot Ave,60 Pl & Linden St,3,0.6224,minimize_distance
+Fresh Pond Rd & Eliot Ave,64 St & Woodbine St,4,0.8419,minimize_distance
+Fresh Pond Rd & Eliot Ave,Palmetto St & Traffic Ave,1,0.7944,minimize_distance
+Fresh Pond Rd & Flushing Ave,56 Dr & 61 St,7,0.2738,minimize_distance
+Front St & Jay St,Jay St & York St,29,0.118,minimize_distance
+Frost St & Debevoise Ave,Morgan Ave & Lombardy St,14,0.3857,minimize_distance
+Frost St & Meeker Ave,Jackson St & Leonard St,13,0.1509,minimize_distance
+Frost St & Meeker Ave,Manhattan Ave & Leonard St,1,0.3547,minimize_distance
+Fulton St & Saratoga Ave,Decatur St & Saratoga Ave,10,0.5358,minimize_distance
+Fulton St & Saratoga Ave,Rockaway Ave & Bainbridge St,6,0.656,minimize_distance
+Gansevoort St & Hudson St,W 12 St & Hudson St,13,0.2078,minimize_distance
+Gerard Ave & E 146 St,W 144 St & Adam Clayton Powell Blvd,10,0.8792,minimize_distance
+Goble Pl & Macombs Rd,Nelson Ave & W 172 St,14,0.3151,minimize_distance
+Goble Pl & Macombs Rd,Shakespeare Ave & W 169 St,15,0.6851,minimize_distance
+Goble Pl & Macombs Rd,Walton Ave & E 171 St,1,0.4195,minimize_distance
+Goulden Ave & W 197 St,Jerome Ave & W 193 St,7,0.5567,minimize_distance
+Goulden Ave & W 197 St,Strong St & University Ave,7,0.1764,minimize_distance
+Goulden Ave & W 205 St,Sedgwick Ave & Giles Pl,28,0.5087,minimize_distance
+Graham Ave & Conselyea St,Graham Ave & Withers St,33,0.2065,minimize_distance
+Graham Ave & Conselyea St,Morgan Ave & Lombardy St,3,0.9222,minimize_distance
+Graham Ave & Conselyea St,Withers St & Kingsland Ave,25,0.443,minimize_distance
+Graham Ave & Grand St,Bushwick Ave & Powers St,15,0.2638,minimize_distance
+Graham Ave & Grand St,Leonard St & Maujer St,17,0.3051,minimize_distance
+Grand Concourse & E 156 St,Concourse Village West & E 156 St,20,0.1233,minimize_distance
+Grand Concourse & E 156 St,E 153 St & E 157 St,6,0.5317,minimize_distance
+Grand Concourse & E 161 St,E 165 St & Jerome Ave,9,0.6427,minimize_distance
+Grand Concourse & E 161 St,Grand Concourse & E 164 St,3,0.2953,minimize_distance
+Grand St & Havemeyer St,S 4 St & Rodney St,13,0.3996,minimize_distance
+Grand St & Havemeyer St,S 4 St & Roebling St,23,0.3333,minimize_distance
+Greene Ave & Grandview Ave,60 Pl & Linden St,4,0.5172,minimize_distance
+Greene Ave & Grandview Ave,Bleecker St & Forest Ave,9,0.2463,minimize_distance
+Greenpoint Ave & West St,India St Pier,29,0.2805,minimize_distance
+Hamilton Pl & W 140 St,Broadway & W 142 St,15,0.2205,minimize_distance
+Hancock St & Bedford Ave,Monroe St & Classon Ave,8,0.4864,minimize_distance
+Hancock St & Bedford Ave,Putnam Ave & Nostrand Ave,28,0.4113,minimize_distance
+Henry St & Grand St,Bialystoker Pl & Delancey St,17,0.258,minimize_distance
+Henry St & Remsen St,Montague St & Hicks St,26,0.1759,minimize_distance
+Home St & Westchester Ave,Longfellow Ave & E 165 St,7,0.2719,minimize_distance
+Hope St & Union Ave,Stagg St & Union Ave,10,0.3251,minimize_distance
+Hudson St & W 13 St,W 12 St & Hudson St,16,0.2823,minimize_distance
+Hunts Point Ave & Bryant Ave,Garrison Ave & Manida St,1,0.6624,minimize_distance
+Hunts Point Ave & Bryant Ave,Seneca Ave & Irvine St,11,0.5885,minimize_distance
+Icahn Stadium Plaza,20 Ave & Shore Blvd,7,1.0965,minimize_distance
+India St & Manhattan Ave,Huron St & Franklin St,7,0.2701,minimize_distance
+Intervale Ave & Kelly St,Boston Rd & E 167 St,2,0.6262,minimize_distance
+Intervale Ave & Kelly St,E 165 St & Fox St,4,0.4227,minimize_distance
+Intervale Ave & Kelly St,Tinton Ave & E 165 St,1,0.5801,minimize_distance
+Irving Ave & Palmetto St,Putnam Ave & Knickerbocker Ave,18,0.2973,minimize_distance
+Isham St & Broadway,Seaman Ave & Beak St,15,0.5631,minimize_distance
+Jackson Mill Rd & 24 Ave,24 Ave & 92 St,2,0.1949,minimize_distance
+Jackson Mill Rd & 24 Ave,25 Ave & 96 St,10,0.2504,minimize_distance
+Jefferson St & Cypress Ave,Onderdonk Ave & Dekalb Ave,8,0.5585,minimize_distance
+Jerome Ave & W 177 St,W 176 St & Montgomery Ave,6,0.712,minimize_distance
+Jerome Ave & W Fordham Rd,W Fordham Rd & Loring Pl N,8,0.5323,minimize_distance
+Jerome Ave & W Fordham Rd,Walton Ave & E 183 St,5,0.5143,minimize_distance
+Keegan Rd & 2 Ave,55 St & 5 Ave,6,1.0308,minimize_distance
+Keegan Rd & 2 Ave,59 St & 5 Ave,4,0.8665,minimize_distance
+Kent Ave & N 3 St,N 5 St & Northside Piers,32,0.2137,minimize_distance
+Kingston Ave & Carroll St,Empire Blvd & New York Ave,4,0.5404,minimize_distance
+Kingston Ave & Carroll St,Kingston Ave & Montgomery St,15,0.2307,minimize_distance
+Knickerbocker Ave & Moffat St,Wyckoff Ave & Cooper Ave,6,0.4205,minimize_distance
+Knickerbocker Ave & Thames St,George St & Wilson Ave,8,0.2667,minimize_distance
+Lafayette Ave & Stuyvesant Ave,Lewis Ave & Kosciuszko St,12,0.3821,minimize_distance
+Lefferts Ave & Albany Ave,Lefferts Ave & Schenectady Ave,6,0.4654,minimize_distance
+Lefferts Pl & Franklin Ave,Dean St & Franklin Ave,18,0.306,minimize_distance
+Lefferts Pl & Franklin Ave,Fulton St & Irving Pl,18,0.352,minimize_distance
+Lenox Ave & W 126 St,Lenox Ave & W 130 St,26,0.3174,minimize_distance
+Lenox Ave & W 126 St,Lenox Ave & W 133 St,15,0.5753,minimize_distance
+Leonard St & Boerum St,McKibbin St & Manhattan Ave,17,0.2156,minimize_distance
+Leonard St & Nassau Ave,Norman Ave & Leonard St,30,0.2227,minimize_distance
+Lewis Ave & Fulton St,Hancock St & Malcolm X Blvd,6,0.7301,minimize_distance
+Lexington Ave & Classon Ave,Cambridge Pl & Gates Ave,21,0.3801,minimize_distance
+Lexington Ave & Classon Ave,Monroe St & Classon Ave,11,0.2478,minimize_distance
+Lexington Ave & E 120 St,E 118 St & 3 Ave,5,0.2527,minimize_distance
+Lexington Ave & E 120 St,E 118 St & Madison Ave,6,0.3738,minimize_distance
+Lexington Ave & E 120 St,E 118 St & Park Ave,16,0.2023,minimize_distance
+Lexington Ave & E 127 St,E 128 St & 3 Ave,6,0.1892,minimize_distance
+Lexington Ave & E 26 St,Lexington Ave & E 24 St,6,0.1495,minimize_distance
+Lincoln Ave & E 134 St,Lincoln Ave & E 138 St,13,0.2958,minimize_distance
+Lincoln Rd & Ocean Ave,Bedford Ave & Clarkson Ave,16,0.7888,minimize_distance
+Lincoln Rd & Ocean Ave,Maple St & Flatbush Ave,5,0.1833,minimize_distance
+Lincoln Rd & Ocean Ave,Parkside Ave & Flatbush Ave,12,0.5949,minimize_distance
+Linden St & Knickerbocker Ave,Central Ave & Woodbine St,11,0.466,minimize_distance
+Linden St & Knickerbocker Ave,Menahan St & Central Ave,10,0.3827,minimize_distance
+Longwood Ave & Southern Blvd,Beck St & Leggett Ave,10,0.3258,minimize_distance
+Macombs Rd & Featherbed Ln,W 176 St & Montgomery Ave,6,0.4865,minimize_distance
+Macon St & Lewis Ave,Hancock St & Malcolm X Blvd,2,0.5228,minimize_distance
+Macon St & Lewis Ave,Hancock St & Stuyvesant Ave,14,0.2961,minimize_distance
+Macon St & Nostrand Ave,Halsey St & Tompkins Ave,16,0.5232,minimize_distance
+Macon St & Nostrand Ave,MacDonough St & Marcy Ave,15,0.3312,minimize_distance
+Macon St & Nostrand Ave,Monroe St & Tompkins Ave,2,0.7353,minimize_distance
+Madison Ave & E 51 St,E 50 St & Park Ave,22,0.1626,minimize_distance
+Madison Ave & E 82 St,E 81 St & Park Ave,7,0.2069,minimize_distance
+Malcolm X Blvd & DeKalb Ave,Bushwick Ave & Dekalb Ave,7,0.2789,minimize_distance
+Malcolm X Blvd & DeKalb Ave,Van Buren St & Broadway,10,0.4644,minimize_distance
+Marcy Ave & Rutledge St,Division Ave & Marcy Ave,8,0.4905,minimize_distance
+McKibbin St & Bogart St,Morgan HCT Charging,7,0.3152,minimize_distance
+Metropolitan Ave & Bedford Ave,Driggs Ave & S 2 St,30,0.3038,minimize_distance
+Milton St & Franklin St,Huron St & Franklin St,4,0.4023,minimize_distance
+Milton St & Franklin St,India St Pier,4,0.4158,minimize_distance
+Monroe St & Bedford Ave,Franklin Ave & Quincy St,21,0.2847,minimize_distance
+Monroe St & Bedford Ave,Greene Ave & Nostrand Ave,8,0.4304,minimize_distance
+Monroe St & Bedford Ave,Marcy Ave & Gates Ave,6,0.5653,minimize_distance
+Monroe St & Bedford Ave,Monroe St & Classon Ave,3,0.4266,minimize_distance
+Monroe St & Bedford Ave,Monroe St & Tompkins Ave,16,0.7775,minimize_distance
+Montgomery St & Franklin Ave,Bedford Ave & Montgomery St,6,0.3133,minimize_distance
+Morningside Ave & W 123 St,Morningside Dr & Amsterdam Ave,8,0.189,minimize_distance
+Morris Ave & E 142 St,Lincoln Ave & E 138 St,6,0.444,minimize_distance
+Morris Ave & E 163 St,Concourse Village East & E 158 St,8,0.4152,minimize_distance
+Morris Ave & E 163 St,Grand Concourse & E 164 St,13,0.4152,minimize_distance
+Morris Ave & E 163 St,Grand Concourse & E 166 St,6,0.5498,minimize_distance
+Morris Ave & E 163 St,River Ave & McClellan St,5,0.8591,minimize_distance
+Morris Ave & E 171 St,Grand Concourse & E 171 St,11,0.1876,minimize_distance
+Morris Ave & McClellan St,River Ave & McClellan St,9,0.6908,minimize_distance
+Mount Eden Pkwy & Eastburn Ave,Grand Concourse & E Mount Eden Ave,7,0.2697,minimize_distance
+Mt Morris Park W & W 120 St,E 118 St & Madison Ave,9,0.3168,minimize_distance
+Murray St & Greenwich St,Murray St & West St,45,0.1061,minimize_distance
+Myrtle Ave & 65 St,65 St & Otto Rd,11,0.3092,minimize_distance
+Myrtle Ave & Grove St,Menahan St & Central Ave,6,0.5497,minimize_distance
+Myrtle Ave & Grove St,Putnam Ave & Knickerbocker Ave,7,0.4983,minimize_distance
+Myrtle Ave & Linden St,Irving Ave & Halsey St,7,0.7765,minimize_distance
+Myrtle Ave & Linden St,Putnam Ave & Knickerbocker Ave,7,0.466,minimize_distance
+Myrtle Ave & Linden St,Putnam Ave & Wyckoff Ave,2,0.3934,minimize_distance
+Myrtle Ave & Marcy Ave,Willoughby Ave & Tompkins Ave,6,0.3044,minimize_distance
+N 15 St & Wythe Ave,Meserole Ave & Manhattan Ave,22,0.4088,minimize_distance
+N 5 St & Wythe Ave,Kent Ave & N 7 St,20,0.2204,minimize_distance
+Nagle Ave & Thayer St,Riverside Dr & Broadway,8,0.4838,minimize_distance
+New York Ave & Lenox Rd,Clarkson Ave & Nostrand Ave,2,0.2412,minimize_distance
+New York Ave & Lenox Rd,Rogers Ave & Lenox Rd,25,0.4758,minimize_distance
+New York Ave & Snyder Ave,E 34 St & Church Ave,7,0.2801,minimize_distance
+Norman St & Wyckoff Ave,Irving Ave & Halsey St,6,0.3019,minimize_distance
+Norman St & Wyckoff Ave,St Felix Ave & 61 St,5,0.8314,minimize_distance
+Norman St & Wyckoff Ave,Stephen St & Seneca Ave,9,0.4519,minimize_distance
+Norman St & Wyckoff Ave,Summerfield St & Cypress Ave,6,0.2687,minimize_distance
+Nostrand Ave & Flushing Ave,Wallabout St & Kent Ave,2,0.622,minimize_distance
+Ogden Ave & W 165 St,Nelson Ave & 167 St,8,0.3158,minimize_distance
+Old Slip & South St,Pearl St & Hanover Square,2,0.1906,minimize_distance
+Orchard St & Grand St,Allen St & Hester St,26,0.1743,minimize_distance
+Pacific St & Rochester Ave,Macon St & Patchen Ave,4,0.8255,minimize_distance
+Pacific St & Rochester Ave,Patchen Ave & Bainbridge St,8,0.5813,minimize_distance
+Pacific St & Troy Ave,Albany Ave & Fulton St,13,0.4048,minimize_distance
+Pacific St & Troy Ave,Bergen St & Troy Ave,5,0.1804,minimize_distance
+Pacific St & Utica Ave,Jefferson Ave & Patchen Ave,5,1.1034,minimize_distance
+Pacific St & Utica Ave,Macon St & Patchen Ave,2,0.8667,minimize_distance
+Park Ave & Marcus Garvey Blvd,Arion Pl & Broadway,8,0.4044,minimize_distance
+Park Ave & Marcus Garvey Blvd,Lewis Ave & Kosciuszko St,2,0.783,minimize_distance
+Park Ave & Marcus Garvey Blvd,Pulaski St & Throop Ave,6,0.6305,minimize_distance
+Park Ave & Marcus Garvey Blvd,Throop Ave & Myrtle Ave,20,0.3322,minimize_distance
+Park Pl & Carlton Ave,Bergen St & Vanderbilt Ave,4,0.4137,minimize_distance
+Park Pl & Carlton Ave,Carlton Ave & Dean St,19,0.4127,minimize_distance
+Park Pl & Carlton Ave,Park Pl & Vanderbilt Ave,15,0.2703,minimize_distance
+Park Pl & Carlton Ave,Prospect Pl & Vanderbilt Ave,15,0.2628,minimize_distance
+Paul Ave & Mosholu Pkwy,E Mosholu Pkwy & Van Cortlandt Ave E,9,0.4619,minimize_distance
+Paul Ave & W 205 St,E 201 St & Briggs Ave,9,0.6863,minimize_distance
+Paul Ave & W 205 St,Grand Concourse & E 203 St,9,0.4294,minimize_distance
+Pearl St & York St,Jay St & York St,23,0.0804,minimize_distance
+Perry St & Greenwich Ave,Perry St & Bleecker St,1,0.3339,minimize_distance
+Pierrepont St & Monroe Pl,Clark St & Henry St,3,0.2496,minimize_distance
+Pierrepont St & Monroe Pl,Montague St & Hicks St,14,0.2153,minimize_distance
+Pike St & E Broadway,Market St & Henry St,13,0.167,minimize_distance
+Pike St & Monroe St,South St & Pike St,7,0.2034,minimize_distance
+Pioneer St & Van Brunt St,Dwight St & Dikeman St,2,0.4671,minimize_distance
+Pitkin Ave & Grafton St,Park Pl & Thomas S. Boyland St,7,0.5227,minimize_distance
+Plaza St West & Flatbush Ave,Grand Army Plaza & Plaza St West,12,0.2291,minimize_distance
+Plaza St West & Flatbush Ave,Park Pl & Vanderbilt Ave,11,0.2568,minimize_distance
+Pleasant Ave & E 120 St,1 Ave & E 118 St,6,0.279,minimize_distance
+Prospect Ave & Greenwood Ave,Prospect Park SW & Vanderbilt St,9,0.4142,minimize_distance
+Prospect Ave & Vanderbilt St,Prospect Park SW & Vanderbilt St,7,0.3055,minimize_distance
+Prospect Park SW & Greenwood Ave,Prospect Park SW & Vanderbilt St,14,0.2568,minimize_distance
+Queens Blvd & 56 Ave,Woodhaven Blvd & Hoffman Dr,6,0.342,minimize_distance
+Railroad Ave & Kay Ave,Taylor St & Bedford Ave,15,0.6385,minimize_distance
+Richards St & Delavan St,Henry St & W 9 St,9,0.5159,minimize_distance
+River Ave & E 151 St,Bradhurst Ave & W 148 St,2,1.1146,minimize_distance
+River Ave & E 151 St,W 155 St & Frederick Douglass Blvd,5,1.0333,minimize_distance
+Riverside Dr E & W 155 St,Riverside Dr & W 153 St,10,0.2433,minimize_distance
+Riverside Dr E & W 155 St,St Nicholas Ave & W 150 St,1,0.9003,minimize_distance
+Roosevelt Island Tramway,Motorgate,1,0.8876,minimize_distance
+Rutland Rd & Brooklyn Ave,Clarkson Ave & Nostrand Ave,3,0.6053,minimize_distance
+Rutland Rd & Brooklyn Ave,Empire Blvd & New York Ave,10,0.5273,minimize_distance
+Rutland Rd & Brooklyn Ave,Maple St & New York Ave,19,0.2784,minimize_distance
+Rutland Rd & Brooklyn Ave,Rogers Ave & Lincoln Rd,5,0.7259,minimize_distance
+S 4 St & Wythe Ave,Bedford Ave & S 9 St,27,0.505,minimize_distance
+S 5 Pl & S 5 St,Lee Ave & Taylor St,11,0.4147,minimize_distance
+S 5 Pl & S 5 St,Taylor St & Bedford Ave,1,0.5573,minimize_distance
+Schenectady Ave & Pacific St,Hancock St & Malcolm X Blvd,7,0.9515,minimize_distance
+Schenectady Ave & Pacific St,Jefferson Ave & Patchen Ave,2,1.1835,minimize_distance
+Schenectady Ave & Pacific St,MacDonough St & Malcolm X Blvd,15,0.7351,minimize_distance
+Schenectady Ave & Prospect Pl,Bergen St & Troy Ave,5,0.275,minimize_distance
+Schenectady Ave & Prospect Pl,St Johns Pl & Utica Ave,6,0.4111,minimize_distance
+Schermerhorn St & Court St,Congress St & Clinton St,27,0.4241,minimize_distance
+Schermerhorn St & Hoyt St,Pacific St & Nevins St,7,0.4051,minimize_distance
+Sheridan Ave & E 172 St,Grand Concourse & E Mount Eden Ave,2,0.2805,minimize_distance
+Sheridan Ave & E 172 St,Walton Ave & E 171 St,11,0.3031,minimize_distance
+Shore Rd & 74 St,70 St & Ridge Blvd,8,0.6975,minimize_distance
+Shore Rd & 74 St,73 St & Ridge Blvd,1,0.6144,minimize_distance
+Sigourney St & Columbia St,Dwight St & Dikeman St,12,0.2832,minimize_distance
+Smith St & 3 St,1 Pl & Clinton St,15,0.3586,minimize_distance
+Smith St & 3 St,Court St & Huntington St,7,0.3961,minimize_distance
+South Railroad Ave & Broadway,93 St & Roosevelt Ave,5,1.0373,minimize_distance
+South Railroad Ave & Broadway,95 St & 35 Ave,1,1.4814,minimize_distance
+Southern Blvd & E 149 St,Southern Blvd & Ave St John,10,0.2403,minimize_distance
+Southern Blvd & E 172 St,Southern Blvd & E 174 St,8,0.3205,minimize_distance
+Southern Blvd & E 172 St,Wilkins Ave & Crotona Park E,2,0.4876,minimize_distance
+Southern Blvd & E 175 St,Boston Rd & E 178 St,1,0.6333,minimize_distance
+Southern Blvd & E 175 St,Crotona Pkwy & Elsmere Pl,6,0.2939,minimize_distance
+Southern Blvd & Xavier Way,Decatur Ave & Bedford Park Blvd,2,0.7827,minimize_distance
+St Ann's Ave & Bruckner Blvd,Brook Ave & E 138 St,3,0.4479,minimize_distance
+St Ann's Ave & Bruckner Blvd,Willis Ave & Bruckner Blvd,6,0.5227,minimize_distance
+St Ann's Ave & Bruckner Blvd,Willow Ave & E 133 St,7,0.5673,minimize_distance
+St Ann's Ave & Westchester Ave,Westchester Ave & Jackson Ave,22,0.321,minimize_distance
+St James Pl & Pearl St,St James Pl & Oliver St,9,0.2536,minimize_distance
+St Marks Ave & Ralph Ave,Buffalo Ave & St John's Pl,6,0.4892,minimize_distance
+St Marks Ave & Ralph Ave,Pacific St & Thomas S. Boyland St,1,0.7114,minimize_distance
+St Marks Ave & Rochester Ave,Sterling Pl & Rochester Ave,6,0.3101,minimize_distance
+St Marks Ave & Thomas S. Boyland St,Dean St & Rockaway Ave,7,0.2942,minimize_distance
+St Marks Ave & Thomas S. Boyland St,Pacific St & Thomas S. Boyland St,5,0.2836,minimize_distance
+St Marks Pl & 4 Ave,Sterling Pl & 5 Ave,7,0.366,minimize_distance
+St Nicholas Ave & W 137 St,Frederick Douglass Blvd & W 139 St,8,0.2428,minimize_distance
+Stagg St & Morgan Ave,Morgan Bike Mechanics,13,0.2238,minimize_distance
+Stagg St & Morgan Ave,Morgan HCT Charging,6,0.2084,minimize_distance
+Stanton St & Mangin St,Ave D & E 3 St,38,0.3619,minimize_distance
+Steinway St & 19 Ave,20 Ave & 42 St,7,0.3004,minimize_distance
+Steinway St & 19 Ave,Ditmars Blvd & 48 St,2,0.9938,minimize_distance
+Steinway St & 23 Ave,43 St & 23 Ave,13,0.2403,minimize_distance
+Steinway St & Broadway,31 Ave & Steinway St,11,0.2855,minimize_distance
+Sterling St & Nostrand Ave,Rogers Ave & Lincoln Rd,6,0.3151,minimize_distance
+Stuyvesant Ave & Gates Ave,Jefferson Ave & Patchen Ave,7,0.624,minimize_distance
+Stuyvesant Ave & Gates Ave,Lewis Ave & Kosciuszko St,1,0.5606,minimize_distance
+Suydam St & Knickerbocker Ave,Cedar St & Evergreen Ave,7,0.6922,minimize_distance
+Suydam St & Knickerbocker Ave,Cedar St & Myrtle Ave,8,0.5085,minimize_distance
+Suydam St & Knickerbocker Ave,Central Ave & Starr St,7,0.4455,minimize_distance
+Thomas S. Boyland St & Macon St,Broadway & Madison St,12,0.5427,minimize_distance
+Thomas S. Boyland St & Macon St,Rockaway Ave & Bainbridge St,4,0.3345,minimize_distance
+Tiebout Ave & E Fordham Rd,Tiebout Ave & E 184 St,7,0.4014,minimize_distance
+Tompkins Ave & Hopkins St,Broadway & Whipple St,11,0.366,minimize_distance
+Underhill Ave & Pacific St,Bergen St & Vanderbilt Ave,11,0.3066,minimize_distance
+Union Ave & N 12 St,Driggs Ave & Lorimer St,8,0.3302,minimize_distance
+Union Ave & N 12 St,Manhattan Ave & Leonard St,9,0.3797,minimize_distance
+Union Ave & Wallabout St,Broadway & Whipple St,1,0.5763,minimize_distance
+Union Ave & Wallabout St,Willoughby Ave & Tompkins Ave,12,0.7537,minimize_distance
+Union St & 4 Ave,President St & 4 Ave,12,0.0686,minimize_distance
+Union St & Bedford Ave,Bedford Ave & Montgomery St,5,0.3952,minimize_distance
+Union St & Bedford Ave,President St & Nostrand Ave,10,0.4313,minimize_distance
+University Ave & W Burnside Ave,Morris Ave & E Burnside Ave,7,0.4875,minimize_distance
+University Ave & W Burnside Ave,W 176 St & Montgomery Ave,2,0.9293,minimize_distance
+Van Sinderen Ave & Truxton St,Herkimer St & Eastern Pkwy,14,0.4109,minimize_distance
+Van Sinderen Ave & Truxton St,Moffat St & Bushwick,5,0.8136,minimize_distance
+Vernon Blvd & 31 Ave,31 Ave & 14 St,9,0.2924,minimize_distance
+Vernon Blvd & 50 Ave,5 St & 51 Ave,10,0.2092,minimize_distance
+Verona Pl & Fulton St,Herkimer St & New York Ave,29,0.1025,minimize_distance
+Verona Pl & Fulton St,MacDonough St & Marcy Ave,2,0.1389,minimize_distance
+Vesey Pl & River Terrace,Vesey St & West St,45,0.2302,minimize_distance
+W 110 St & Amsterdam Ave,W 106 St & Amsterdam Ave,4,0.3596,minimize_distance
+W 110 St & Amsterdam Ave,W 107 St & Columbus Ave,11,0.3339,minimize_distance
+W 116 St & Amsterdam Ave,W 116 St & Broadway,28,0.3274,minimize_distance
+W 145 St & Amsterdam Ave,St Nicholas Ave & W 150 St,8,0.4399,minimize_distance
+W 145 St & Amsterdam Ave,W 148 St & Amsterdam Ave,6,0.2331,minimize_distance
+W 165 St & Fort Washington Ave,Broadway & W 160 St,14,0.4758,minimize_distance
+W 165 St & Fort Washington Ave,Broadway & W 168 St,11,0.287,minimize_distance
+W 17 St & 7 Ave,W 15 St & 7 Ave,18,0.1501,minimize_distance
+W 190 St & Broadway,Margaret Corbin Plz & Ft Washington Ave,8,0.3074,minimize_distance
+W 190 St & Broadway,W 190 St & St Nicholas Ave,1,0.3467,minimize_distance
+W 204 St & Vermilyea Ave,Riverside Dr & Broadway,2,0.4508,minimize_distance
+W 204 St & Vermilyea Ave,Seaman Ave & Beak St,4,0.3473,minimize_distance
+W 230 St & Marble Hill Ave,Irwin Ave & W 232 St,10,0.4671,minimize_distance
+W 230 St & Marble Hill Ave,Verveelen Pl & Broadway,1,0.2431,minimize_distance
+W 233 St & Albany Crescent,Verveelen Pl & Broadway,6,0.3355,minimize_distance
+W 27 St & 7 Ave,W 24 St & 7 Ave,21,0.2289,minimize_distance
+W 4 St & 7 Ave S,Perry St & Bleecker St,23,0.2184,minimize_distance
+W 42 St & Dyer Ave,W 43 St & 10 Ave,19,0.1413,minimize_distance
+W 44 St & 11 Ave,W 43 St & 10 Ave,34,0.2911,minimize_distance
+W 44 St & 11 Ave,W 47 St & 10 Ave,15,0.3425,minimize_distance
+W 45 St & 8 Ave,W 47 St & 9 Ave,4,0.2782,minimize_distance
+W 50 St & 9 Ave,W 47 St & 10 Ave,25,0.3381,minimize_distance
+W 50 St & 9 Ave,W 47 St & 9 Ave,1,0.2425,minimize_distance
+W 51 St & 6 Ave,W 52 St & 6 Ave,41,0.0901,minimize_distance
+W 54 St & 6 Ave,W 52 St & 6 Ave,18,0.2251,minimize_distance
+W 54 St & 9 Ave,W 53 St & 10 Ave,32,0.2831,minimize_distance
+W 74 St & Columbus Ave,Central Park W & W 76 St,23,0.3232,minimize_distance
+W 92 St & Broadway,W 87 St & West End Ave,13,0.414,minimize_distance
+W 92 St & Broadway,W 90 St & Amsterdam Ave,23,0.2298,minimize_distance
+W 92 St & Broadway,W 95 St & Broadway,10,0.2514,minimize_distance
+Wales Ave & E 147 St,Beck St & Leggett Ave,7,0.7777,minimize_distance
+Wales Ave & E 147 St,E 141 St & Jackson Ave,1,0.6007,minimize_distance
+Wales Ave & E 147 St,Southern Blvd & Ave St John,9,0.542,minimize_distance
+Walton Ave & E 151 St,Bradhurst Ave & W 148 St,6,1.2739,minimize_distance
+Walton Ave & E 151 St,Lenox Ave & W 146 St,15,0.7099,minimize_distance
+Walton Ave & E 151 St,W 144 St & Adam Clayton Powell Blvd,4,0.9854,minimize_distance
+Walton Ave & E 151 St,W 147 St & Adam Clayton Powell Blvd,16,0.8574,minimize_distance
+Wards Meadow Comfort Station,21 Ave & Shore Blvd,5,1.1737,minimize_distance
+Warren St & Court St,Congress St & Clinton St,6,0.25,minimize_distance
+Warren St & Court St,Kane St & Clinton St,10,0.222,minimize_distance
+Warren St & W Broadway,Murray St & West St,26,0.2845,minimize_distance
+Washington Ave & E 167 St,Boston Rd & E 167 St,11,0.3784,minimize_distance
+Washington St & Barrow St,Washington St & W 10 St,30,0.1552,minimize_distance
+Water St & Gouverneur Ln,Pearl St & Hanover Square,12,0.1034,minimize_distance
+Webster Ave & Ford St,E 182 St & Morris Ave,3,0.5616,minimize_distance
+Webster Ave & Ford St,Valentine Ave & E 183 St,7,0.2366,minimize_distance
+West Drive & Prospect Park West,19 St & 8 Ave,8,0.5881,minimize_distance
+West Drive & Prospect Park West,Prospect Park SW & 10 Ave,17,0.2061,minimize_distance
+West Drive & Prospect Park West,Windsor Pl & 8 Ave,13,0.306,minimize_distance
+West End Ave & W 60 St,W 59 St & 10 Ave,55,0.2671,minimize_distance
+West Farms Rd & Boone Ave,Freeman St & Southern Blvd,4,0.4881,minimize_distance
+Westchester Ave & Southern Blvd,E 165 St & Fox St,11,0.2276,minimize_distance
+White St & Moore St,Beaver St & Fayette St,19,0.5226,minimize_distance
+White St & Moore St,Bushwick Ave & Forrest St,11,0.4311,minimize_distance
+Willoughby Ave & Walworth St,Nostrand Ave & Myrtle Ave,7,0.2487,minimize_distance
+Willoughby Ave & Wyckoff Ave,Harman St & Seneca Ave,8,0.726,minimize_distance
+Willoughby Ave & Wyckoff Ave,Hart St & Wyckoff Ave,6,0.1592,minimize_distance
+Wilson Ave & Moffat St,Knickerbocker Ave & Halsey St,12,0.5136,minimize_distance
+Wilson Ave & Moffat St,Moffat St & Bushwick,6,0.6107,minimize_distance
+Wilson Ave & Moffat St,Wyckoff Ave & Cooper Ave,2,0.6095,minimize_distance
+Winthrop St & Nostrand Ave,Clarkson Ave & Nostrand Ave,8,0.1764,minimize_distance
+Winthrop St & Nostrand Ave,Winthrop St & Rogers Ave,6,0.276,minimize_distance
+Wyckoff Ave & Gates Ave,Centre St & Seneca Ave,17,0.8027,minimize_distance
+Wyckoff Ave & Gates Ave,Madison St & Seneca Ave,8,0.5099,minimize_distance
+Wyckoff Ave & Gates Ave,Madison St & Woodward Ave,7,0.796,minimize_distance
+Wyckoff Ave & Gates Ave,Putnam Ave & Wyckoff Ave,24,0.2989,minimize_distance
+Wyckoff Ave & Stanhope St,Harman St & Seneca Ave,13,0.4782,minimize_distance
+Wyckoff Ave & Stanhope St,Irving Ave & Harman St,6,0.2743,minimize_distance
+Wyckoff Ave & Stanhope St,Menahan St & Onderdonk Ave,13,0.7236,minimize_distance
+Wyckoff Ave & Stanhope St,Menahan St & Seneca Ave,17,0.6213,minimize_distance
+Wyckoff St & 3 Ave,Pacific St & Nevins St,16,0.2938,minimize_distance

@@ -1,0 +1,1511 @@
+surplus_station,deficit_station,bikes_moved,distance_km,objective
+1 Ave & E 110 St,E 118 St & Park Ave,7,0.9646,maximize_coverage
+1 Ave & E 110 St,Lenox Ave & W 111 St,25,1.3801,maximize_coverage
+1 Ave & E 16 St,Bialystoker Pl & Delancey St,15,1.7801,maximize_coverage
+1 Ave & E 16 St,E 6 St & Ave B,5,0.8543,maximize_coverage
+1 Ave & E 16 St,Grand St & Samuel Dickstein Plaza,10,1.9132,maximize_coverage
+1 Ave & E 16 St,Meserole Ave & Manhattan Ave,5,2.4819,maximize_coverage
+1 Ave & E 16 St,Rutgers St & Henry St,16,2.2184,maximize_coverage
+1 Ave & E 38 St,India St Pier,26,1.8393,maximize_coverage
+1 Ave & E 38 St,Stuyvesant Walk & 1 Ave Loop,2,1.6553,maximize_coverage
+1 Ave & E 38 St,W 31 St & 7 Ave,3,1.6982,maximize_coverage
+1 Ave & E 68 St,3 Ave & E 100 St,16,2.6875,maximize_coverage
+1 Ave & E 68 St,E 102 St & Park Ave,14,2.9091,maximize_coverage
+1 Ave & E 68 St,E 51 St & 2 Ave,17,1.3419,maximize_coverage
+10 Ave & W 14 St,Carmine St & 6 Ave,17,1.3901,maximize_coverage
+10 Ave & W 14 St,E 25 St & 2 Ave,36,2.4285,maximize_coverage
+10 Ave & W 14 St,W 35 St & 8 Ave,6,1.7732,maximize_coverage
+10 Ave & W 202 St,Pinehurst Ave & W 187 St,3,1.5343,maximize_coverage
+10 Ave & W 202 St,Verveelen Pl & Broadway,7,2.3348,maximize_coverage
+10 Ave & W 207 St,Grand Concourse & E 171 St,1,2.8285,maximize_coverage
+10 Ave & W 207 St,Seaman Ave & Beak St,5,0.7269,maximize_coverage
+10 Ave & W 215 St,Nelson Ave & W 172 St,11,2.8618,maximize_coverage
+10 Ave & W 28 St,7 Ave & Central Park South,12,2.6174,maximize_coverage
+10 Ave & W 28 St,E 47 St & 1 Ave,34,2.8619,maximize_coverage
+10 Ave & W 28 St,Greenwich St & Perry St,21,1.7982,maximize_coverage
+10 Ave & W 28 St,W 15 St & 7 Ave,18,1.2743,maximize_coverage
+10 Ave & W 28 St,W 53 St & 10 Ave,32,2.015,maximize_coverage
+10 Ave & W 34 St,E 44 St & 2 Ave,19,2.372,maximize_coverage
+10 St & 5 Ave,5 Ave & 41 St,14,2.5769,maximize_coverage
+10 St & 5 Ave,5 Ave & 44 St,12,2.762,maximize_coverage
+10 St & 5 Ave,Caton Ave & E 7 St,3,2.5829,maximize_coverage
+10 St & 5 Ave,Turner Pl & Coney Island Ave,14,2.9435,maximize_coverage
+10 St & 7 Ave,Bedford Ave & Clarkson Ave,18,2.4826,maximize_coverage
+10 St & 7 Ave,Maple St & New York Ave,19,2.9288,maximize_coverage
+10 St & 7 Ave,Ocean Pkwy & Church Ave,15,2.4715,maximize_coverage
+10 St & 7 Ave,Rugby Rd & Beverley Rd,8,2.7837,maximize_coverage
+100 St & Northern Blvd,Elmhurst Ave & Roosevelt Ave,8,1.1805,maximize_coverage
+108 St & 52 Ave,111 St & Roosevelt Ave,7,0.9347,maximize_coverage
+108 St & 52 Ave,79 St & 37 Ave,6,2.8229,maximize_coverage
+108 St & 52 Ave,93 St & Roosevelt Ave,3,1.7257,maximize_coverage
+11 Ave & W 27 St,1 Ave & E 18 St,43,2.8542,maximize_coverage
+11 Ave & W 27 St,E 23 St & FDR Dr,5,2.9954,maximize_coverage
+11 Ave & W 27 St,E 44 St & 2 Ave,27,2.8505,maximize_coverage
+11 Ave & W 27 St,W 22 St & 8 Ave,10,0.8986,maximize_coverage
+11 Ave & W 41 St,W 78 St & Broadway,39,2.9786,maximize_coverage
+11 St & 43 Ave,43 St & 35 Ave,7,2.4291,maximize_coverage
+11 St & 43 Ave,48 St & 37 Ave,6,2.7954,maximize_coverage
+11 St & 43 Ave,Kingsland Ave & Nassau Ave,1,2.9422,maximize_coverage
+11 St & 44 Rd,31 Ave & 14 St,8,2.5566,maximize_coverage
+11 St & 44 Rd,40 St & Queens Blvd,6,2.2,maximize_coverage
+11 St & 44 Rd,43 St & 50 Ave,2,2.5808,maximize_coverage
+12 Ave & W 125 St,3 Ave & E 112 St,13,2.9876,maximize_coverage
+12 Ave & W 125 St,Frederick Douglass Blvd & W 139 St,2,1.3181,maximize_coverage
+14 St & 5 Ave,7 Ave & 41 St,25,2.332,maximize_coverage
+15 Ave & 37 St,24 St & 5 Ave,6,2.5866,maximize_coverage
+15 Ave & 37 St,Prospect Park SW & 10 Ave,1,2.346,maximize_coverage
+17 St & 5 Ave,Bergen St & Flatbush Ave,17,2.332,maximize_coverage
+17 St & 5 Ave,Parade Pl & Crooke Ave,6,2.5295,maximize_coverage
+17 St & 5 Ave,Parkside Ave & Parade Pl,11,2.3711,maximize_coverage
+18 St & 27 Ave,37 St & 24 Ave,7,1.3245,maximize_coverage
+2 Ave & 36 St,52 St & 6 Ave,2,1.6008,maximize_coverage
+2 Ave & 36 St,Prospect Park SW & 10 Ave,15,2.6508,maximize_coverage
+2 Ave & E 122 St,Adam Clayton Powell Blvd & W 138 St,1,1.9151,maximize_coverage
+2 Ave & E 122 St,E 118 St & Park Ave,6,0.5974,maximize_coverage
+2 Ave & E 122 St,Edgecombe Ave & W 141 St,8,2.3861,maximize_coverage
+2 Ave & E 122 St,Morningside Dr & Amsterdam Ave,8,2.172,maximize_coverage
+2 Ave & E 125 St,Bradhurst Ave & W 148 St,8,2.6009,maximize_coverage
+2 Ave & E 125 St,Lenox Ave & W 111 St,4,1.6363,maximize_coverage
+2 Ave & E 29 St,Bialystoker Pl & Delancey St,2,2.8606,maximize_coverage
+2 Ave & E 29 St,Kent St & McGuinness Blvd,17,2.5174,maximize_coverage
+2 Ave & E 29 St,W Broadway & Watts St,11,2.9467,maximize_coverage
+2 Ave & E 31 St,55 Ave & Center Blvd,35,1.415,maximize_coverage
+2 Ave & E 31 St,7 Ave & Central Park South,12,2.6461,maximize_coverage
+2 Ave & E 31 St,N 5 St & Northside Piers,32,2.802,maximize_coverage
+2 Ave & E 31 St,W 49 St & 8 Ave,20,2.3282,maximize_coverage
+2 Ave & E 72 St,E 102 St & 1 Ave,25,2.4702,maximize_coverage
+2 Ave & E 96 St,20 Ave & Shore Blvd,7,2.7094,maximize_coverage
+2 Ave & E 96 St,E 85 St & York Ave,9,0.9585,maximize_coverage
+2 Ave & E 96 St,Riverside Dr & W 104 St,35,2.7945,maximize_coverage
+21 St & 23 Ave,23 Ave & 27 St,4,0.4115,maximize_coverage
+21 St & 23 Ave,34 Ave & 31 St,6,2.215,maximize_coverage
+21 St & 43 Ave,43 St & 35 Ave,8,2.2603,maximize_coverage
+21 St & Queens Plaza North,34 Ave & 45 St,4,2.2256,maximize_coverage
+21 St & Queens Plaza North,35 St & 30 Ave,19,2.5229,maximize_coverage
+21 St & Queens Plaza North,E 84 St & 1 Ave,12,2.5656,maximize_coverage
+23 Ave & 31 St,21 St & 21 Ave,8,0.9275,maximize_coverage
+23 Ave & 31 St,46 St & 25 Ave,6,1.0693,maximize_coverage
+23 Ave & 31 St,78 St & Northern Blvd,4,2.9261,maximize_coverage
+23 Ave & 83 St,28 Ave & 44 St,18,2.0309,maximize_coverage
+25 Ave & 85 St,111 St & Roosevelt Ave,1,2.7244,maximize_coverage
+25 Ave & 85 St,34 Ave & 108 St,6,2.1092,maximize_coverage
+27 St & Hunter St,23 St & 31 Ave,1,2.2798,maximize_coverage
+27 St & Hunter St,28 Ave & 35 St,22,2.9091,maximize_coverage
+28 St & 41 Ave,21 St & Hoyt Ave S,27,2.8859,maximize_coverage
+28 St & 41 Ave,28 Ave & 44 St,3,2.7199,maximize_coverage
+28 St & 41 Ave,51 St & Queens Blvd,2,2.217,maximize_coverage
+28 St & 41 Ave,Woodside Ave & 60 St,11,2.8834,maximize_coverage
+29 St & Skillman Ave,31 Ave & Steinway St,3,2.5579,maximize_coverage
+29 St & Skillman Ave,34 Ave & 48 St,11,2.2176,maximize_coverage
+29 St & Skillman Ave,51 St & 43 Ave,15,2.0467,maximize_coverage
+29 St & Skillman Ave,Morgan Ave & Lombardy St,17,2.5101,maximize_coverage
+3 Ave & 14 St,21 St & 4 Ave,7,0.6889,maximize_coverage
+3 Ave & 14 St,30 St & 4 Ave,8,1.3699,maximize_coverage
+3 Ave & 14 St,41 St & 3 Ave,7,2.2145,maximize_coverage
+3 Ave & 17 St,46 St & 7 Ave,2,2.4809,maximize_coverage
+3 Ave & 17 St,Bergen St & Flatbush Ave,5,2.3472,maximize_coverage
+3 Ave & 81 St,46 St & 7 Ave,2,2.9334,maximize_coverage
+3 Ave & 81 St,73 St & Ridge Blvd,7,0.722,maximize_coverage
+3 Ave & E 109 St,Adam Clayton Powell Blvd & W 118 St,10,1.4031,maximize_coverage
+3 Ave & E 109 St,E 118 St & 3 Ave,6,0.7387,maximize_coverage
+3 Ave & E 163 St,Brook Ave & E 138 St,3,2.0343,maximize_coverage
+3 Ave & E 163 St,Grand Concourse & E 166 St,6,1.2821,maximize_coverage
+3 Ave & E 163 St,University Ave & W 168 St,7,2.2584,maximize_coverage
+3 Ave & E 172 St,3 Ave & Franklin Ave,17,1.5282,maximize_coverage
+3 Ave & E 172 St,Concourse Village West & E 156 St,3,2.6602,maximize_coverage
+3 Ave & E 172 St,Crotona Ave & E 179 St,3,1.1744,maximize_coverage
+3 Ave & E 172 St,Crotona Pkwy & Elsmere Pl,6,1.269,maximize_coverage
+3 Ave & E 172 St,E 180 St & Prospect Ave,4,1.4107,maximize_coverage
+3 Ave & E 172 St,Grand Concourse & E 164 St,16,2.0994,maximize_coverage
+3 Ave & E 172 St,Park Ave & E Tremont Ave,9,0.8598,maximize_coverage
+3 Ave & E 189 St,Boston Rd & E 178 St,9,2.3348,maximize_coverage
+3 Ave & E 189 St,Popham Ave & W 174 St,5,2.9139,maximize_coverage
+3 Ave & E 62 St,26 Ave & 2 St,28,2.9969,maximize_coverage
+3 Ave & E 62 St,W 84 St & Amsterdam Ave,16,2.7098,maximize_coverage
+3 Ave & E Tremont Ave,E 179 St & Southern Blvd,6,0.9545,maximize_coverage
+3 Ave & E Tremont Ave,Echo Pl & Grand Concourse,21,0.9086,maximize_coverage
+3 Ave & E Tremont Ave,Wilkins Ave & Crotona Park E,17,1.247,maximize_coverage
+3 St & 3 Ave,19 St & 8 Ave,8,1.8532,maximize_coverage
+3 St & 3 Ave,4 Ave & 3 St,5,0.2305,maximize_coverage
+3 St & 3 Ave,Bedford Ave & Montgomery St,20,2.7955,maximize_coverage
+3 St & 3 Ave,Sterling Pl & Bedford Ave,1,2.8477,maximize_coverage
+3 St & 7 Ave,Brooklyn Ave & Prospect Pl,4,2.8912,maximize_coverage
+3 St & 7 Ave,Chester Ave & 12 Ave,16,2.9351,maximize_coverage
+3 St & 7 Ave,MacDonough St & Marcy Ave,17,2.9565,maximize_coverage
+3 St & 7 Ave,Prospect Pl & Nostrand Ave,13,2.4088,maximize_coverage
+3 St & 7 Ave,Sterling St & Bedford Ave,18,2.0032,maximize_coverage
+3 St & Hoyt St,Fulton St & Irving Pl,12,2.9211,maximize_coverage
+3 St & Hoyt St,Prospect Park West & 8 St,11,2.0193,maximize_coverage
+3 St & Prospect Park West,Turner Pl & Coney Island Ave,7,2.5606,maximize_coverage
+30 St & 48 Ave,39 Ave & 56 St,19,2.7275,maximize_coverage
+30 St & 48 Ave,48 St & Barnett Ave,2,2.1342,maximize_coverage
+30 St & 48 Ave,57 St & 43 Ave,17,2.5363,maximize_coverage
+30 St & 48 Ave,61 St & Laurel Hill Blvd,16,2.9302,maximize_coverage
+30 St & 48 Ave,61 St & Queens Blvd,19,2.9717,maximize_coverage
+30 St & 48 Ave,Meserole Ave & Manhattan Ave,3,2.0257,maximize_coverage
+30 St & 48 Ave,Morgan Ave & Maspeth Ave,6,2.7466,maximize_coverage
+31 Ave & 30 St,25 Ave & 41 St,8,1.1489,maximize_coverage
+31 Ave & 30 St,77 St & 24 Ave,6,2.7351,maximize_coverage
+31 Ave & 84 St,99 St & Astoria Blvd,6,1.2022,maximize_coverage
+31 St & 21 Ave,24 Ave & 92 St,6,2.909,maximize_coverage
+31 St & Astoria Blvd,Ditmars Blvd & 19 St,10,1.2824,maximize_coverage
+31 St & Astoria Blvd,Newtown Ave & 23 St,16,0.5469,maximize_coverage
+31 St & Ditmars Blvd,21 Ave & Crescent St,20,0.5008,maximize_coverage
+31 St & Ditmars Blvd,30 Ave & 80 St,12,2.5053,maximize_coverage
+31 St & Ditmars Blvd,Ditmars Blvd & 76 St,16,1.6662,maximize_coverage
+31 St & Ditmars Blvd,E 102 St & 1 Ave,7,2.8868,maximize_coverage
+31 St & Newtown Ave,28 St & 36 Ave,6,1.5209,maximize_coverage
+31 St & Newtown Ave,37 St & 24 Ave,8,0.7985,maximize_coverage
+31 St & Newtown Ave,39 Dr & 52 St,20,2.3727,maximize_coverage
+31 St & Newtown Ave,43 Ave & 47 St,7,2.5474,maximize_coverage
+31 St & Northern Blvd,43 Ave & 47 St,4,1.5748,maximize_coverage
+31 St & Northern Blvd,43 St & 35 Ave,3,1.2018,maximize_coverage
+31 St & Northern Blvd,48 St & Barnett Ave,17,1.5372,maximize_coverage
+31 St & Northern Blvd,48 St & Skillman Ave,21,1.5889,maximize_coverage
+31 St & Thomson Ave,39 St & Queens Blvd,23,0.7925,maximize_coverage
+31 St & Thomson Ave,58 St & 32 Ave,7,2.9603,maximize_coverage
+31 St & Thomson Ave,Driggs Ave & Lorimer St,18,2.8438,maximize_coverage
+31 St & Thomson Ave,Greenpoint Ave & 47 St,12,1.4816,maximize_coverage
+33 St & 47 Ave,23 St & 31 Ave,20,2.6633,maximize_coverage
+33 St & Queens Blvd,46 Rd & 11 St,11,1.611,maximize_coverage
+33 St & Queens Blvd,51 St & Queens Blvd,7,1.5062,maximize_coverage
+33 St & Queens Blvd,Woodside Ave & 55 St,6,1.9391,maximize_coverage
+34 Ave & 13 St,25 Ave & 41 St,7,2.1903,maximize_coverage
+34 Ave & 38 St,30 Ave & 70 St,13,2.0763,maximize_coverage
+34 Ave & 38 St,50 Ave & 65 St,3,2.8494,maximize_coverage
+34 Ave & 38 St,Skillman Ave & 54 St,6,1.6376,maximize_coverage
+34 Ave & 71 St,Benham St & Roosevelt Ave,6,1.7698,maximize_coverage
+34 Ave & 71 St,Case St & 94 St,8,2.0989,maximize_coverage
+34 St & 35 Ave,35 St & 23 Ave,7,2.191,maximize_coverage
+34 St & 35 Ave,Crescent St & 35 Ave,11,0.5819,maximize_coverage
+34 St & 35 Ave,Ditmars Blvd & 48 St,8,2.5256,maximize_coverage
+34 St & 35 Ave,Motorgate,13,1.9698,maximize_coverage
+34 St & 35 Ave,Steinway St & 21 Ave,12,2.7416,maximize_coverage
+34 St & 38 Ave,31 Ave & Steinway St,14,1.4446,maximize_coverage
+34 St & 38 Ave,50 Ave & 65 St,12,2.9794,maximize_coverage
+34 St & 48 Ave,30 Ave & 41 St,27,2.9063,maximize_coverage
+34 St & 5 Ave,1 St & 6 Ave,7,2.7471,maximize_coverage
+35 Ave & 37 St,25 Ave & 41 St,19,1.7043,maximize_coverage
+35 Ave & 37 St,43 St & 23 Ave,14,2.1473,maximize_coverage
+35 Ave & 37 St,46 St & 28 Ave,12,1.5112,maximize_coverage
+35 Ave & 37 St,62 St & 43 Ave,6,2.2712,maximize_coverage
+35 Ave & 37 St,Ditmars Blvd & 19 St,3,2.8947,maximize_coverage
+35 St & 34 Ave,23 Ave & 27 St,7,2.1501,maximize_coverage
+35 St & 34 Ave,31 Ave & Steinway St,9,0.702,maximize_coverage
+36 St & 3 Ave,7 Ave & 40 St,20,1.0074,maximize_coverage
+36 St & 3 Ave,Prospect Park SW & Vanderbilt St,11,2.8233,maximize_coverage
+36 St & 3 Ave,Windsor Pl & 8 Ave,4,2.0719,maximize_coverage
+36 St & 4 Ave,14 St & 7 Ave,1,2.0164,maximize_coverage
+36 St & 4 Ave,46 St & 7 Ave,15,1.0461,maximize_coverage
+36 St & 4 Ave,53 St & 5 Ave,10,1.3613,maximize_coverage
+36 St & 4 Ave,7 Ave & 17 St,10,1.6519,maximize_coverage
+36 St & 4 Ave,70 St & Ridge Blvd,1,2.9134,maximize_coverage
+36 St & 47 Ave,31 Ave & Crescent St,11,2.6366,maximize_coverage
+36 St & 47 Ave,46 St & Queens Blvd,10,0.9164,maximize_coverage
+36 St & 47 Ave,Crescent St & 30 Ave,12,2.9669,maximize_coverage
+36 St & Ditmars Blvd,85 St & Northern Blvd,3,2.9689,maximize_coverage
+36 St & Ditmars Blvd,Ditmars Blvd & 76 St,5,1.4069,maximize_coverage
+36 St & Hunters Point Ave,34 Ave & 31 St,6,2.4367,maximize_coverage
+36 St & Queens Blvd,38 St & 30 Ave,14,2.4946,maximize_coverage
+36 St & Queens Blvd,48 Ave & 41 St,12,0.631,maximize_coverage
+36 St & Queens Blvd,51 St & Hobart St,25,2.3467,maximize_coverage
+36 St & Queens Blvd,Nassau Ave & Russell St,6,2.4299,maximize_coverage
+36 St & Queens Blvd,Van Dam St & Meeker Ave,7,2.1868,maximize_coverage
+37 Ave & 35 St,43 Ave & 47 St,14,1.2905,maximize_coverage
+37 St & Fort Hamilton Pkwy,52 St & 6 Ave,8,1.713,maximize_coverage
+38 Ave & 29 St,40 St & Queens Blvd,8,1.4711,maximize_coverage
+38 Ave & 29 St,Newton Rd & 44 St,8,1.7206,maximize_coverage
+38 St & Northern Blvd,34 Ave & 45 St,9,0.7548,maximize_coverage
+39 Ave & 54 St,56 Dr & 61 St,6,2.8299,maximize_coverage
+39 St & 47 Ave,34 Ave & 21 St,8,2.3859,maximize_coverage
+4 Ave & 72 St,52 St & 6 Ave,6,1.6722,maximize_coverage
+4 Ave & 9 St,4 Ave & 26 St,22,1.4279,maximize_coverage
+4 Ave & 9 St,4 Ave & 3 St,13,0.4453,maximize_coverage
+4 Ave & 9 St,President St & 4 Ave,19,0.8351,maximize_coverage
+4 Ave & E 12 St,Allen St & Hester St,26,1.8506,maximize_coverage
+4 Ave & E 12 St,W Broadway & Watts St,5,1.5172,maximize_coverage
+41 Ave & 80 St,25 Ave & 96 St,2,2.292,maximize_coverage
+41 Ave & 80 St,51 Ave & Alstyne Ave,6,2.3986,maximize_coverage
+41 Ave & 80 St,86 St & 35 Ave,1,0.8087,maximize_coverage
+41 Ave & 80 St,95 St & 35 Ave,9,1.3349,maximize_coverage
+43 St & 37 Ave,74 St & Woodside Ave,9,2.5784,maximize_coverage
+44 Dr & 21 St,34 Ave & 45 St,2,2.6115,maximize_coverage
+44 Dr & 21 St,Driggs Ave & N Henry St,28,2.7729,maximize_coverage
+44 Dr & 21 St,Kingsland Ave & Nassau Ave,3,2.5111,maximize_coverage
+44 Dr & Jackson Ave,39 Ave & 45 St,29,2.1213,maximize_coverage
+44 Dr & Jackson Ave,Newton Rd & 44 St,7,2.804,maximize_coverage
+44 St & Greenpoint Ave,41 Ave & 77 St,14,2.8103,maximize_coverage
+44 St & Greenpoint Ave,79 St & Woodside Ave,9,2.9466,maximize_coverage
+45 Ave & 21 St,India St Pier,7,2.0761,maximize_coverage
+45 Rd & 11 St,44 St & 48 Ave,22,2.5443,maximize_coverage
+46 Ave & Junction Blvd,34 Ave & 83 St,6,1.7494,maximize_coverage
+46 Ave & Junction Blvd,Forley St & Lamont Ave,3,0.5146,maximize_coverage
+47 Ave & 31 St,50 St & Barnett Ave,11,2.0231,maximize_coverage
+47 Ave & 31 St,Graham Ave & Herbert St,31,2.7524,maximize_coverage
+47 Ave & 31 St,Graham Ave & Withers St,18,2.9963,maximize_coverage
+47 Ave & Skillman Ave,50 St & Barnett Ave,8,2.4836,maximize_coverage
+48 Ave & 37 St,Meserole Ave & Manhattan Ave,14,2.5116,maximize_coverage
+48 Ave & 5 St,43 St & 50 Ave,9,2.8913,maximize_coverage
+48 Ave & 5 St,44 St & 48 Ave,9,2.9626,maximize_coverage
+48 St & 50 Ave,43 Ave & 47 St,7,0.8292,maximize_coverage
+48 St & Broadway,86 St & 35 Ave,18,2.7049,maximize_coverage
+48 St & Broadway,86 St & 37 Ave,23,2.7784,maximize_coverage
+49 Ave & 21 St,42 Pl & Northern Blvd,13,2.6542,maximize_coverage
+49 Ave & 21 St,48 St & Barnett Ave,13,2.938,maximize_coverage
+49 Ave & 21 St,Withers St & Kingsland Ave,19,2.8447,maximize_coverage
+49 Ave & 27 St,57 St & 43 Ave,1,2.9175,maximize_coverage
+49 Ave & 27 St,Graham Ave & Withers St,15,2.6925,maximize_coverage
+5 Ave & 3 St,Pacific St & Nostrand Ave,19,2.9074,maximize_coverage
+5 Ave & 3 St,Prospect Pl & Nostrand Ave,4,2.8066,maximize_coverage
+5 Ave & 37 St,21 St & 4 Ave,9,1.2441,maximize_coverage
+5 Ave & 37 St,29 St & 5 Ave,5,0.5958,maximize_coverage
+5 Ave & 37 St,McDonald Ave & Vanderbilt St,11,1.7856,maximize_coverage
+5 Ave & 88 St,59 St & 5 Ave,9,2.4159,maximize_coverage
+5 Ave & E 103 St,Adam Clayton Powell Blvd & W 132 St,13,2.4449,maximize_coverage
+5 Ave & E 103 St,Broadway & Moylan Pl,24,2.5148,maximize_coverage
+5 Ave & E 103 St,St Nicholas Ave & Manhattan Ave,42,1.9433,maximize_coverage
+5 Ave & E 30 St,Ave D & E 12 St,27,2.4635,maximize_coverage
+5 Ave & E 30 St,E 58 St & 1 Ave (NE Corner),12,2.4836,maximize_coverage
+5 Ave & E 30 St,E 58 St & 1 Ave (NW Corner),64,2.4696,maximize_coverage
+5 Ave & E 30 St,E 60 St & York Ave,40,2.7072,maximize_coverage
+5 Ave & E 30 St,Huron St & Franklin St,14,2.7882,maximize_coverage
+5 Ave & E 30 St,Suffolk St & Stanton St,10,2.8171,maximize_coverage
+5 Ave & E 63 St,E 95 St & 3 Ave,10,2.7165,maximize_coverage
+5 Ave & E 63 St,W 94 St & Central Park W,39,2.7173,maximize_coverage
+5 Ave & E 72 St,W 95 St & Broadway,8,2.3669,maximize_coverage
+5 Ave & E 78 St,Columbus Ave & W 103 St,22,2.2921,maximize_coverage
+5 Ave & E 78 St,Columbus Ave & W 95 St,2,1.7678,maximize_coverage
+5 Ave & E 78 St,E 102 St & Park Ave,38,1.9641,maximize_coverage
+5 Ave & E 78 St,Riverside Dr & W 104 St,15,2.8418,maximize_coverage
+5 St & Market St,Cambridge Pl & Gates Ave,21,1.9347,maximize_coverage
+5 St & Market St,Carroll St & 6 Ave,8,2.9039,maximize_coverage
+5 St & Market St,Marcy Ave & Gates Ave,6,2.7146,maximize_coverage
+5 St & Market St,Marcy Ave & Lafayette Ave,8,2.4904,maximize_coverage
+50 St & 30 Ave,92 St & Astoria Blvd,7,2.5415,maximize_coverage
+50 St & 30 Ave,Benham St & Roosevelt Ave,9,2.9922,maximize_coverage
+50 St & Northern Blvd,34 Ave & 83 St,6,2.4013,maximize_coverage
+51 Ave & 61 St,Stanhope St & Fairview Ave,6,2.923,maximize_coverage
+52 St & 1 Ave,21 St & 4 Ave,12,2.5443,maximize_coverage
+53 Ave & 94 St,111 St & Roosevelt Ave,7,1.7577,maximize_coverage
+53 St & Flushing Ave,64 St & Woodbine St,5,1.7122,maximize_coverage
+53 St & Flushing Ave,Forest Ave & Summerfield St,2,2.1615,maximize_coverage
+53 St & Flushing Ave,Van Buren St & Broadway,2,2.687,maximize_coverage
+56 Ave & 92 St,86 St & 35 Ave,6,1.9865,maximize_coverage
+56 Ave & Junction Blvd,30 Ave & 96 St,8,2.6974,maximize_coverage
+56 Ave & Junction Blvd,Corona Ave & 98 St,6,0.8191,maximize_coverage
+56 St & 2 Ave,7 Ave & 41 St,17,1.6457,maximize_coverage
+57 Rd & 59 St,Driggs Ave & N Henry St,6,2.912,maximize_coverage
+57 Rd & 59 St,Harman St & Seneca Ave,1,1.8955,maximize_coverage
+57 St & Grand Ave,St Felix Ave & 61 St,6,2.9203,maximize_coverage
+57 St & Grand Ave,Stephen St & Seneca Ave,1,2.4745,maximize_coverage
+58 St & 56 Dr,Bleecker St & Forest Ave,6,1.6178,maximize_coverage
+6 Ave & 55 St,5 Ave & 41 St,1,1.1311,maximize_coverage
+6 Ave & 55 St,59 St & 5 Ave,1,0.4067,maximize_coverage
+6 Ave & 55 St,68 St & 4 Ave,5,1.2115,maximize_coverage
+6 Ave & Broome St,Grand St & Samuel Dickstein Plaza,8,2.0116,maximize_coverage
+6 Ave & Broome St,Murray St & West St,57,1.2203,maximize_coverage
+6 Ave & Broome St,St Marks Pl & 1 Ave,39,1.6538,maximize_coverage
+6 Ave & Broome St,W 18 St & 9 Ave,3,2.1394,maximize_coverage
+6 Ave & W 34 St,1 Ave & E 62 St,25,2.6219,maximize_coverage
+6 Ave & W 34 St,46 Ave & 5 St,3,2.8372,maximize_coverage
+6 Ave & W 34 St,Ave D & E 10 St,37,2.9405,maximize_coverage
+6 Ave & W 34 St,E 10 St & Ave A,20,2.5344,maximize_coverage
+6 Ave & W 34 St,W 24 St & 7 Ave,21,0.8084,maximize_coverage
+6 Ave & W 45 St,3 Ave & E 72 St,19,2.351,maximize_coverage
+6 Ave & W 45 St,E 20 St & 2 Ave,25,2.3439,maximize_coverage
+6 Ave & W 45 St,W 78 St & Broadway,13,2.9445,maximize_coverage
+6 Ave & Walker St,Clark St & Henry St,30,2.6597,maximize_coverage
+6 St & 7 Ave,11 Ave & Prospect Ave,2,1.3924,maximize_coverage
+6 St & 7 Ave,Clarkson Ave & Nostrand Ave,13,2.9328,maximize_coverage
+6 St & 7 Ave,E 21 St & Church Ave,16,2.6615,maximize_coverage
+6 St & 7 Ave,Fulton St & Irving Pl,6,2.2644,maximize_coverage
+6 St & 7 Ave,Winthrop St & Rogers Ave,6,2.5972,maximize_coverage
+60 St & 37 Ave,30 Ave & 96 St,1,2.7917,maximize_coverage
+60 St & 37 Ave,91 St & 31 Ave,7,2.4121,maximize_coverage
+60 St & 60 Rd,Madison St & Evergreen Ave,9,2.8968,maximize_coverage
+62 St & 34 Ave,34 Ave & 89 St,4,1.8324,maximize_coverage
+62 St & 34 Ave,93 St & Northern Blvd,4,2.1469,maximize_coverage
+62 St & 4 Ave,53 St & 4 Ave,6,0.7109,maximize_coverage
+64 St & 51 Ave,85 St & Northern Blvd,10,2.7705,maximize_coverage
+64 St & 53 Dr,79 St & Roosevelt Ave,8,2.3605,maximize_coverage
+64 St & 53 Dr,Madison St & Forest Ave,1,2.6065,maximize_coverage
+65 Ln & Metropolitan Ave,Stephen St & Seneca Ave,6,1.6047,maximize_coverage
+65 Pl & Woodside Ave,93 St & Roosevelt Ave,10,2.2226,maximize_coverage
+65 St & Broadway,Forley St & Lamont Ave,13,2.0509,maximize_coverage
+65 St & Roosevelt Ave,91 St & 23 Ave,6,2.9587,maximize_coverage
+67 Ave & Fresh Pond Rd,Broadway & Madison St,11,2.7435,maximize_coverage
+69 St & 38 Ave,104 St & 38 Ave,7,2.9131,maximize_coverage
+69 St & 43 Ave,50 St & Barnett Ave,7,1.7653,maximize_coverage
+7 Ave & Park Pl,11 Ave & Prospect Ave,1,2.3962,maximize_coverage
+7 Ave & Park Pl,7 Ave & 22 St,6,2.5782,maximize_coverage
+7 Ave & Park Pl,Halsey St & Tompkins Ave,16,2.5122,maximize_coverage
+7 Ave & Park Pl,Kingston Ave & Park Pl,8,2.69,maximize_coverage
+7 Ave & Park Pl,Monroe St & Tompkins Ave,18,2.5898,maximize_coverage
+7 Ave & W 55 St,3 Ave & E 71 St,30,1.728,maximize_coverage
+7 Ave & W 55 St,Amsterdam Ave & W 79 St,26,2.101,maximize_coverage
+7 Ave & W 55 St,E 65 St & 2 Ave,12,1.5807,maximize_coverage
+7 Ave & W 55 St,E 81 St & Park Ave,3,2.3237,maximize_coverage
+7 Ave & W 55 St,Lexington Ave & E 24 St,6,2.6669,maximize_coverage
+7 Ave & W 55 St,Riverside Dr & W 78 St,7,2.2372,maximize_coverage
+7 Ave & W 55 St,W 84 St & Columbus Ave,6,2.4201,maximize_coverage
+7 Ave & W 55 St,W 87 St & Amsterdam Ave,36,2.7493,maximize_coverage
+7 Ave S & Bleecker St,Murray St & West St,6,2.0425,maximize_coverage
+7 Ave S & Bleecker St,West Thames St,74,2.8797,maximize_coverage
+7 St & 3 Ave,21 St & 4 Ave,15,1.2142,maximize_coverage
+7 St & 3 Ave,Lincoln Pl & Classon Ave,29,2.4403,maximize_coverage
+7 St & 3 Ave,Sterling Pl & Classon Ave,17,2.4982,maximize_coverage
+71 Ave & Myrtle Ave,65 St & Otto Rd,1,0.7568,maximize_coverage
+71 Ave & Myrtle Ave,Cedar St & Myrtle Ave,3,2.312,maximize_coverage
+71 Ave & Myrtle Ave,Central Ave & Himrod St,1,2.0653,maximize_coverage
+71 Ave & Myrtle Ave,Van Buren St & Broadway,8,2.4797,maximize_coverage
+72 St & Northern Blvd,Forley St & Lamont Ave,6,2.0755,maximize_coverage
+73 St & 25 Ave,79 St & 37 Ave,7,1.5576,maximize_coverage
+74 St & 37 Ave,93 St & Northern Blvd,17,1.6238,maximize_coverage
+74 St & 37 Ave,Warren St & Roosevelt Ave,40,1.7842,maximize_coverage
+77 St & Colonial Rd,53 St & 4 Ave,6,2.1865,maximize_coverage
+79 St & 5 Ave,53 St & 4 Ave,4,2.1867,maximize_coverage
+79 St & 5 Ave,70 St & Ridge Blvd,7,1.1508,maximize_coverage
+8 Ave & W 16 St,8 Ave & W 31 St,12,1.2205,maximize_coverage
+8 Ave & W 16 St,E 1 St & Bowery,40,1.9657,maximize_coverage
+8 Ave & W 16 St,E 2 St & Ave B,47,2.5842,maximize_coverage
+8 Ave & W 16 St,W 47 St & 10 Ave,19,2.5232,maximize_coverage
+8 Ave & W 24 St,Columbus Ave & W 59 St,20,2.8372,maximize_coverage
+8 Ave & W 27 St,7 Ave & Central Park South,8,2.5587,maximize_coverage
+8 Ave & W 33 St,E 20 St & Park Ave,28,1.5691,maximize_coverage
+8 Ave & W 33 St,Perry St & Bleecker St,24,2.0295,maximize_coverage
+8 Ave & W 33 St,W 47 St & 9 Ave,36,1.1508,maximize_coverage
+8 Ave & W 38 St,Greenwich St & Perry St,26,2.5306,maximize_coverage
+8 Ave & W 49 St,E 75 St & 3 Ave,28,2.644,maximize_coverage
+8 Ave & W 49 St,W 17 St & 8 Ave,53,2.5494,maximize_coverage
+8 Ave & W 49 St,W 31 St & 7 Ave,49,1.4595,maximize_coverage
+8 Ave & W 49 St,W 56 St & 8 Ave,44,0.553,maximize_coverage
+8 Ave & W 52 St,1 Ave & E 30 St,9,2.6096,maximize_coverage
+8 Ave & W 52 St,3 Ave & E 82 St,27,2.7691,maximize_coverage
+83 St & Narrows Ave,4 Ave & 76 St,6,1.1214,maximize_coverage
+83 St & Narrows Ave,6 Ave & 78 St,3,1.4657,maximize_coverage
+83 St & Narrows Ave,Fort Hamilton Pkwy & 85 St,9,1.4281,maximize_coverage
+87 St & 30 Ave,Elmhurst Ave & Roosevelt Ave,7,1.509,maximize_coverage
+9 Ave & W 18 St,Delancey St & Eldridge St,9,2.8378,maximize_coverage
+9 Ave & W 18 St,E 11 St & Ave B,42,2.6824,maximize_coverage
+9 Ave & W 18 St,E 35 St & Madison Ave,31,1.8736,maximize_coverage
+9 Ave & W 18 St,W 18 St & 9 Ave,4,0.04,maximize_coverage
+9 Ave & W 33 St,1 Ave & E 42 St,111,2.2835,maximize_coverage
+9 Ave & W 33 St,Columbus Ave & W 59 St,7,2.1233,maximize_coverage
+9 Ave & W 33 St,E 58 St & 1 Ave (NE Corner),14,2.9909,maximize_coverage
+9 Ave & W 33 St,W 56 St & 10 Ave,54,1.8737,maximize_coverage
+9 Ave & W 39 St,W 47 St & 10 Ave,8,0.706,maximize_coverage
+9 Ave & W 45 St,Amsterdam Ave & W 73 St,28,2.3336,maximize_coverage
+9 Ave & W 45 St,W 31 St & 7 Ave,3,1.2275,maximize_coverage
+9 St & 44 Rd,31 Ave & Crescent St,24,2.8048,maximize_coverage
+94 St & 57 Ave,34 Ave & 83 St,22,2.3997,maximize_coverage
+Adam Clayton Powell Blvd & W 123 St,E 118 St & 3 Ave,14,1.3073,maximize_coverage
+Adam Clayton Powell Blvd & W 123 St,Lincoln Ave & E 138 St,19,1.8877,maximize_coverage
+Adam Clayton Powell Blvd & W 123 St,Riverside Dr & W 153 St,3,2.7058,maximize_coverage
+Adam Clayton Powell Blvd & W 123 St,W 148 St & Amsterdam Ave,6,2.1595,maximize_coverage
+Adam Clayton Powell Blvd & W 123 St,West End Ave & W 107 St,13,1.7057,maximize_coverage
+Adam Clayton Powell Blvd & W 126 St,Edgecombe Ave & W 145 St,8,1.5913,maximize_coverage
+Albany St & Greenwich St,Adams St & Prospect St,18,2.2751,maximize_coverage
+Albemarle Rd & McDonald Ave,Prospect Park SW & 10 Ave,1,1.6637,maximize_coverage
+Albemarle Rd & McDonald Ave,Rogers Ave & Lincoln Rd,11,2.8485,maximize_coverage
+Albemarle Rd & McDonald Ave,Turner Pl & Coney Island Ave,5,0.7553,maximize_coverage
+Allen St & Rivington St,Adams St & Prospect St,4,2.1635,maximize_coverage
+Allen St & Rivington St,Lee Ave & Taylor St,17,2.8474,maximize_coverage
+Allen St & Rivington St,Taylor St & Bedford Ave,16,2.7651,maximize_coverage
+Allen St & Stanton St,Kent Ave & N 7 St,11,2.3218,maximize_coverage
+Amsterdam Ave & W 119 St,W 144 St & Adam Clayton Powell Blvd,14,2.1898,maximize_coverage
+Amsterdam Ave & W 125 St,Amsterdam Ave & W 156 St,18,2.3952,maximize_coverage
+Amsterdam Ave & W 125 St,E 118 St & 3 Ave,2,2.1635,maximize_coverage
+Amsterdam Ave & W 131 St,Broadway & W 160 St,6,2.3459,maximize_coverage
+Amsterdam Ave & W 131 St,Jerome Ave & Anderson Ave,9,2.6428,maximize_coverage
+Amsterdam Ave & W 131 St,St Nicholas Ave & W 150 St,9,1.5511,maximize_coverage
+Amsterdam Ave & W 167 St,Broadway & W 142 St,7,2.0651,maximize_coverage
+Amsterdam Ave & W 167 St,E 165 St & Jerome Ave,9,1.2583,maximize_coverage
+Amsterdam Ave & W 183 St,Grand Concourse & E Mount Eden Ave,5,1.7038,maximize_coverage
+Amsterdam Ave & W 183 St,W 168 St & Fort Washington Ave,12,1.286,maximize_coverage
+Amsterdam Ave & W 66 St,Central Park W & W 97 St,16,2.6304,maximize_coverage
+Amsterdam Ave & W 66 St,W 100 St & Manhattan Ave,18,2.8294,maximize_coverage
+Amsterdam Ave & W 66 St,W 94 St & Central Park W,13,2.3625,maximize_coverage
+Amsterdam Ave & W 66 St,W 95 St & Broadway,2,2.3826,maximize_coverage
+Ashland Pl & Dekalb Ave,Bergen St & Flatbush Ave,9,1.0473,maximize_coverage
+Ashland Pl & Dekalb Ave,Franklin Ave & St Marks Ave,33,2.4777,maximize_coverage
+Ashland Pl & Dekalb Ave,Prospect Pl & 6 Ave,24,1.2312,maximize_coverage
+Atlantic Ave & Fort Greene Pl,New York Ave & St Marks Ave,5,2.6421,maximize_coverage
+Atlantic Ave & Fort Greene Pl,Park Pl & Vanderbilt Ave,26,1.0034,maximize_coverage
+Atlantic Ave & Fort Greene Pl,Sterling Pl & New York Ave,43,2.736,maximize_coverage
+Atlantic Ave & Fort Greene Pl,Windsor Pl & 8 Ave,3,2.6114,maximize_coverage
+Atlantic Ave & Furman St,Bergen St & Flatbush Ave,7,2.3701,maximize_coverage
+Atlantic Ave & Furman St,Henry St & W 9 St,5,1.721,maximize_coverage
+Audubon Ave & W 192 St,W 190 St & St Nicholas Ave,6,0.2384,maximize_coverage
+Ave A & E 11 St,Cherry St,7,1.828,maximize_coverage
+Ave A & E 11 St,Hudson St & Reade St,27,2.6797,maximize_coverage
+Ave A & E 11 St,South St & Pike St,7,2.2317,maximize_coverage
+Ave A & E 11 St,St James Pl & Oliver St,3,2.2252,maximize_coverage
+Ave A & E 14 St,Bedford Ave & S 9 St,27,2.7877,maximize_coverage
+Ave A & E 14 St,Cherry St,21,2.0157,maximize_coverage
+Ave A & E 14 St,S 4 St & Roebling St,23,2.7943,maximize_coverage
+Ave C & McDonald Ave,Caton Ave & E 7 St,8,0.9417,maximize_coverage
+Bainbridge Ave & Bedford Park Blvd,E 182 St & Morris Ave,10,2.058,maximize_coverage
+Bank St & Hudson St,Ave C & E 16 St,13,2.7665,maximize_coverage
+Bank St & Hudson St,E 20 St & Park Ave,19,1.5841,maximize_coverage
+Bank St & Hudson St,Market St & Henry St,13,2.7853,maximize_coverage
+Barclay St & Church St,Columbia St & Rivington St,7,2.5803,maximize_coverage
+Barrow St & Hudson St,E 4 St & Ave B,43,2.2331,maximize_coverage
+Barrow St & Hudson St,St James Pl & Oliver St,16,2.1862,maximize_coverage
+Barry St & Tiffany St,Beck St & Leggett Ave,5,0.7148,maximize_coverage
+Barry St & Tiffany St,E 141 St & St Ann's Ave,2,2.2289,maximize_coverage
+Bayard St & Baxter St,E 20 St & Park Ave,10,2.6803,maximize_coverage
+Bayard St & Baxter St,Johnson St & Gold St,23,2.7279,maximize_coverage
+Bayard St & Baxter St,Pearl St & Hanover Square,14,1.491,maximize_coverage
+Bayard St & Leonard St,Arion Pl & Broadway,14,2.5789,maximize_coverage
+Bayard St & Leonard St,Willoughby Ave & Onderdonk Ave,6,2.858,maximize_coverage
+Bedford Ave & Nassau Ave,Broadway & Whipple St,6,2.4879,maximize_coverage
+Bedford Ave & Nassau Ave,Bushwick Ave & Forrest St,2,2.8167,maximize_coverage
+Bedford Ave & Nassau Ave,Division Ave & Marcy Ave,8,1.8492,maximize_coverage
+Bedford Ave & Nassau Ave,Leonard St & Maujer St,17,1.4804,maximize_coverage
+Bergen Ave & E 152 St,E 141 St & Jackson Ave,9,1.1678,maximize_coverage
+Bergen Ave & E 152 St,Melrose Ave & E 154 St,9,0.2939,maximize_coverage
+Bergen Ave & E 152 St,Plaza Dr & W 170 St,1,2.6069,maximize_coverage
+Bergen St & 4 Ave,Bay St & Court St,6,2.1919,maximize_coverage
+Bergen St & 4 Ave,Carroll St & Franklin Ave,12,2.4103,maximize_coverage
+Bergen St & 4 Ave,Franklin Ave & Quincy St,1,1.9945,maximize_coverage
+Bergen St & 4 Ave,Maple St & Flatbush Ave,8,2.9734,maximize_coverage
+Bergen St & 4 Ave,Marcy Ave & Hart St,12,2.8776,maximize_coverage
+Bergen St & 4 Ave,Washington Ave & Park Pl,34,1.5867,maximize_coverage
+Bergen St & Buffalo Ave,Broadway & Madison St,1,1.5723,maximize_coverage
+Bergen St & Buffalo Ave,Church Ave & E 42 St,2,2.8286,maximize_coverage
+Bergen St & Buffalo Ave,Lefferts Ave & Schenectady Ave,6,1.492,maximize_coverage
+Bergen St & Buffalo Ave,Sterling Pl & Classon Ave,4,2.9647,maximize_coverage
+Bergen St & Smith St,Bergen St & Flatbush Ave,5,1.4166,maximize_coverage
+Bergen St & Smith St,Classon Ave & St Marks Ave,4,2.8664,maximize_coverage
+Bergen St & Smith St,Monroe St & Classon Ave,22,2.694,maximize_coverage
+Bergen St & Smith St,President St & Hoyt St,16,0.7496,maximize_coverage
+Berkeley Pl & 7 Ave,11 Ave & Prospect Ave,17,2.1043,maximize_coverage
+Berkeley Pl & 7 Ave,Bedford Ave & Fenimore St,19,2.4504,maximize_coverage
+Berkeley Pl & 7 Ave,Brooklyn Ave & Lefferts Ave,33,2.8667,maximize_coverage
+Berkeley Pl & 7 Ave,Brooklyn Ave & Prospect Pl,2,2.5968,maximize_coverage
+Berkeley Pl & 7 Ave,Grand Army Plaza & Plaza St West,12,0.4398,maximize_coverage
+Berkeley Pl & 7 Ave,Parkside Ave & Flatbush Ave,12,2.5358,maximize_coverage
+Berkeley Pl & 7 Ave,St Johns Pl & Kingston Ave,15,2.8197,maximize_coverage
+Berry St & N 8 St,Broadway & Whipple St,1,2.2966,maximize_coverage
+Berry St & N 8 St,George St & Wilson Ave,12,2.9938,maximize_coverage
+Berry St & N 8 St,Powers St & Olive St,6,1.7713,maximize_coverage
+Berry St & N 8 St,Stagg St & Union Ave,8,1.3052,maximize_coverage
+Beverley Rd & E 49 St,Bedford Ave & Fenimore St,6,2.569,maximize_coverage
+Bleecker St & Crosby St,1 Ave & E 6 St,16,0.753,maximize_coverage
+Bleecker St & Crosby St,6 Ave & W 33 St,40,2.602,maximize_coverage
+Bleecker St & Crosby St,Little West St & 1 Pl,26,2.918,maximize_coverage
+Bleecker St & Crosby St,Vesey St & West St,30,2.1123,maximize_coverage
+Boerum St & Broadway,Bushwick Ave & Powers St,18,1.0809,maximize_coverage
+Boerum St & Broadway,Grove St & Broadway,17,2.7655,maximize_coverage
+Boerum St & Broadway,Menahan St & Central Ave,1,2.7732,maximize_coverage
+Bond St & Fulton St,14 St & 7 Ave,30,2.8747,maximize_coverage
+Bond St & Fulton St,Smith St & 9 St,17,2.0773,maximize_coverage
+Boone Ave & E 172 St,Echo Pl & Grand Concourse,1,2.5936,maximize_coverage
+Boone Ave & E 172 St,Franklin Ave & E 169 St,6,1.4203,maximize_coverage
+Boone Ave & E 172 St,Fulton Ave & St Paul's Pl,1,1.4028,maximize_coverage
+Bradley Ave & Greenpoint Ave,Morgan Bike Mechanics,11,2.9081,maximize_coverage
+Brevoort Pl & Bedford Ave,Bushwick Ave & Linden St,23,2.9905,maximize_coverage
+Brevoort Pl & Bedford Ave,Eastern Pkwy & Nostrand Ave,40,1.1952,maximize_coverage
+Brevoort Pl & Bedford Ave,Kingston Ave & E New York Ave,3,2.1881,maximize_coverage
+Brevoort Pl & Bedford Ave,Lewis Ave & Madison St,16,1.6548,maximize_coverage
+Brevoort Pl & Bedford Ave,St Johns Pl & Utica Ave,6,2.2018,maximize_coverage
+Bridge St & Front St,3 Ave & Carroll St,21,2.8887,maximize_coverage
+Bridge St & Front St,Carlton Ave & Dean St,10,2.7041,maximize_coverage
+Bridge St & Front St,DeKalb Ave & Bedford Ave,8,2.826,maximize_coverage
+Bridge St & York St,Carlton Ave & Dean St,25,2.5417,maximize_coverage
+Bridge St & York St,Carlton Ave & Greene Ave,14,2.0422,maximize_coverage
+Broad St & Bridge St,Bond St & Bergen St,7,2.9879,maximize_coverage
+Broad St & Bridge St,Carroll St & Columbia St,56,2.3931,maximize_coverage
+Broad St & Bridge St,Clark St & Henry St,5,1.6778,maximize_coverage
+Broad St & Bridge St,Henry St & Degraw St,5,2.3513,maximize_coverage
+Broadway & 31 St,24 Ave & 26 St,11,1.5121,maximize_coverage
+Broadway & 31 St,51 St & 43 Ave,12,2.1486,maximize_coverage
+Broadway & 31 St,76 St & 21 Ave,7,2.8067,maximize_coverage
+Broadway & 31 St,Steinway St & 28 Ave,10,1.0486,maximize_coverage
+Broadway & 49 St,Steinway St & 28 Ave,17,1.1526,maximize_coverage
+Broadway & 51 St,27 Ave & 9 St,19,2.8795,maximize_coverage
+Broadway & 51 St,30 Ave & 41 St,2,1.1199,maximize_coverage
+Broadway & 51 St,Crescent St & 34 Ave,7,1.9795,maximize_coverage
+Broadway & 74 St,104 St & 38 Ave,6,2.4845,maximize_coverage
+Broadway & 74 St,25 Ave & 96 St,8,2.4814,maximize_coverage
+Broadway & 74 St,79 St & Woodside Ave,9,0.5291,maximize_coverage
+Broadway & 74 St,Elmhurst Ave & Roosevelt Ave,30,1.2869,maximize_coverage
+Broadway & Battery Pl,Amity St & Court St,15,2.4961,maximize_coverage
+Broadway & Battery Pl,Butler St & Court St,8,2.7194,maximize_coverage
+Broadway & Battery Pl,Greenwich St & Rector St,66,0.3817,maximize_coverage
+Broadway & E 19 St,Ash St & Manhattan Ave,70,2.9652,maximize_coverage
+Broadway & E 19 St,E 33 St & 1 Ave,101,1.4214,maximize_coverage
+Broadway & E 19 St,Franklin St & Dupont St,21,2.6619,maximize_coverage
+Broadway & E 21 St,Ave D & E 8 St,45,2.1462,maximize_coverage
+Broadway & E 21 St,E 2 St & Ave B,29,2.0314,maximize_coverage
+Broadway & E 21 St,E 6 St & Ave D,53,2.2393,maximize_coverage
+Broadway & Morris St,Montague St & Hicks St,40,1.8791,maximize_coverage
+Broadway & Roebling St,Clermont Ave & Park Ave,6,1.7511,maximize_coverage
+Broadway & Van Cortlandt Park S,Decatur Ave & Bedford Park Blvd,1,2.4079,maximize_coverage
+Broadway & Van Cortlandt Park S,Strong St & University Ave,7,1.6807,maximize_coverage
+Broadway & W 122 St,Broadway & W 142 St,3,1.608,maximize_coverage
+Broadway & W 122 St,E 97 St & Madison Ave,5,2.7738,maximize_coverage
+Broadway & W 165 St,Pinehurst Ave & W 187 St,12,1.825,maximize_coverage
+Broadway & W 185 St,E 153 St & E 157 St,6,2.9072,maximize_coverage
+Broadway & W 25 St,46 Ave & 5 St,60,2.9627,maximize_coverage
+Broadway & W 25 St,E 12 St & Ave C,45,2.0255,maximize_coverage
+Broadway & W 25 St,FDR Drive & E 35 St,16,1.5217,maximize_coverage
+Broadway & W 25 St,W 43 St & 10 Ave,53,1.9693,maximize_coverage
+Broadway & W 29 St,Ave C & E 16 St,18,2.1676,maximize_coverage
+Broadway & W 29 St,E 5 St & Ave C,78,2.6806,maximize_coverage
+Broadway & W 37 St,Ave C & E 16 St,19,2.6673,maximize_coverage
+Broadway & W 37 St,E 17 St & 2 Ave,54,1.9628,maximize_coverage
+Broadway & W 38 St,Ave C & E 16 St,41,2.7882,maximize_coverage
+Broadway & W 38 St,W 59 St & 10 Ave,16,1.9512,maximize_coverage
+Broadway & W 41 St,Central Park W & W 76 St,28,2.8619,maximize_coverage
+Broadway & W 41 St,W 59 St & 10 Ave,39,1.7143,maximize_coverage
+Broadway & W 48 St,3 Ave & E 72 St,28,2.3138,maximize_coverage
+Broadway & W 48 St,W 31 St & 7 Ave,25,1.3504,maximize_coverage
+Broadway & W 53 St,6 Ave & W 33 St,35,1.6771,maximize_coverage
+Broadway & W 53 St,Riverside Dr & W 82 St,29,2.6455,maximize_coverage
+Broadway & W 53 St,W 52 St & 6 Ave,59,0.3364,maximize_coverage
+Broadway & W 53 St,W 54 St & 11 Ave,79,0.995,maximize_coverage
+Broadway & W 56 St,Riverside Dr & W 72 St,63,1.731,maximize_coverage
+Broadway & W 56 St,W 31 St & 7 Ave,7,1.968,maximize_coverage
+Broadway & W 56 St,W 90 St & Amsterdam Ave,30,2.8729,maximize_coverage
+Broadway & W 58 St,E 91 St & Park Ave,33,2.8836,maximize_coverage
+Broadway & W 58 St,W 50 St & 10 Ave,83,0.8978,maximize_coverage
+Broadway & W 61 St,Columbus Ave & W 95 St,37,2.7037,maximize_coverage
+Bronx Shore Comfort Station,Lenox Ave & W 111 St,14,2.386,maximize_coverage
+Brook Ave & E 141 St,Beck St & Leggett Ave,12,1.6269,maximize_coverage
+Brook Ave & E 141 St,Westchester Ave & Longwood Ave,5,1.7888,maximize_coverage
+Brook Ave & E 148 St,Adam Clayton Powell Blvd & W 130 St,13,2.6019,maximize_coverage
+Brook Ave & E 157 St,Adam Clayton Powell Blvd & W 138 St,2,2.6034,maximize_coverage
+Brook Ave & E 157 St,Jerome Ave & Ogden Ave,6,1.9093,maximize_coverage
+Brooklyn Bridge Park - Pier 2,3 Ave & Carroll St,6,2.5474,maximize_coverage
+Buchanan Pl & Grand Ave,E 201 St & Briggs Ave,1,2.3773,maximize_coverage
+Buchanan Pl & Grand Ave,Fort Washington Ave & W 183 St,1,2.7421,maximize_coverage
+Buchanan Pl & Grand Ave,Popham Ave & W 174 St,1,1.777,maximize_coverage
+Buchanan Pl & Grand Ave,Washington Ave & E 174 St,6,1.7715,maximize_coverage
+Buffalo Ave & E New York Ave,Decatur St & Saratoga Ave,12,2.0766,maximize_coverage
+Buffalo Ave & E New York Ave,Kingston Ave & E New York Ave,9,1.4851,maximize_coverage
+Buffalo Ave & E New York Ave,Sterling Pl & Rochester Ave,2,0.626,maximize_coverage
+Bulova Ave & Brooklyn Queens Expressway W,21 Ave & Shore Blvd,3,2.6741,maximize_coverage
+Bulova Ave & Brooklyn Queens Expressway W,21 St & Hoyt Ave S,1,2.2362,maximize_coverage
+Bulova Ave & Brooklyn Queens Expressway W,31 Ave & Crescent St,8,2.056,maximize_coverage
+Bulova Ave & Brooklyn Queens Expressway W,99 St & Astoria Blvd,4,2.7054,maximize_coverage
+Bushwick Ave & Stagg St,Bleecker St & Forest Ave,4,2.9371,maximize_coverage
+Bushwick Ave & Stagg St,Central Ave & Woodbine St,11,2.7659,maximize_coverage
+Cadman Plaza E & Red Cross Pl,Bergen St & Flatbush Ave,6,2.4193,maximize_coverage
+Cadman Plaza E & Red Cross Pl,Pacific St & Nevins St,29,1.7127,maximize_coverage
+Cadman Plaza E & Tillary St,Bergen St & Flatbush Ave,5,2.0697,maximize_coverage
+Cadman Plaza E & Tillary St,Bergen St & Vanderbilt Ave,15,2.6183,maximize_coverage
+Cadman Plaza E & Tillary St,Lafayette Ave & St James Pl,3,2.2955,maximize_coverage
+Calyer St & Jewel St,McKibbin St & Manhattan Ave,21,2.7739,maximize_coverage
+Calyer St & Jewel St,Stagg St & Union Ave,2,2.3527,maximize_coverage
+Canal St & Rutgers St,Adelphi St & Myrtle Ave,49,2.8078,maximize_coverage
+Canal St & Rutgers St,Congress St & Clinton St,33,2.9309,maximize_coverage
+Canal St & Rutgers St,Driggs Ave & S 2 St,7,2.4784,maximize_coverage
+Canal St & Rutgers St,S 4 St & Rodney St,13,2.9029,maximize_coverage
+Carlton Ave & Flushing Ave,Pulaski St & Marcus Garvey Blvd,23,2.8959,maximize_coverage
+Carroll St & 5 Ave,Franklin Ave & St Marks Ave,7,2.1362,maximize_coverage
+Carroll St & 5 Ave,Parkside Ave & Ocean Ave,24,2.7848,maximize_coverage
+Carroll St & Rochester Ave,Eastern Pkwy & Schenectady Ave,8,0.5477,maximize_coverage
+Carroll St & Rochester Ave,Fulton St & Utica Ave,8,1.5005,maximize_coverage
+Carroll St & Smith St,14 St & 7 Ave,6,2.0811,maximize_coverage
+Carroll St & Smith St,Grand Ave & Bergen St,27,2.7429,maximize_coverage
+Carroll St & Washington Ave,11 Ave & Prospect Ave,6,1.9,maximize_coverage
+Carroll St & Washington Ave,Bedford Ave & Maple St,27,1.018,maximize_coverage
+Carroll St & Washington Ave,Brooklyn Ave & Dean St,14,1.7201,maximize_coverage
+Cathedral Pkwy & Broadway,5 Ave & W 131 St,2,2.3872,maximize_coverage
+Cathedral Pkwy & Broadway,Frederick Douglass Blvd & W 139 St,17,2.4906,maximize_coverage
+Cathedral Pkwy & Broadway,W 116 St & Broadway,2,0.5057,maximize_coverage
+Caton Ave & E 10 St,Prospect Park SW & Vanderbilt St,12,0.7391,maximize_coverage
+Caton Ave & St. Pauls Pl,Dean St & Franklin Ave,10,2.9598,maximize_coverage
+Caton Ave & St. Pauls Pl,Franklin Ave & St Marks Ave,4,2.7591,maximize_coverage
+Cauldwell Ave & E 158 St,Adam Clayton Powell Blvd & W 138 St,3,2.875,maximize_coverage
+Cauldwell Ave & E 158 St,University Ave & W 168 St,1,2.617,maximize_coverage
+Cauldwell Ave & E 158 St,W 147 St & Adam Clayton Powell Blvd,16,2.4669,maximize_coverage
+Cauldwell Ave & E 161 St,Concourse Village East & E 158 St,12,1.0188,maximize_coverage
+Central Ave & Flushing Ave,Bleecker St & Forest Ave,3,2.5211,maximize_coverage
+Central Ave & Flushing Ave,Onderdonk Ave & Gates Ave,36,2.1906,maximize_coverage
+Central Park S & 6 Ave,1 Ave & E 62 St,8,1.3977,maximize_coverage
+Central Park S & 6 Ave,E 65 St & 2 Ave,7,1.1966,maximize_coverage
+Central Park S & 6 Ave,E 89 St & York Ave,28,2.8813,maximize_coverage
+Central Park S & 6 Ave,E 91 St & 2 Ave,77,2.8164,maximize_coverage
+Central Park S & 6 Ave,W 50 St & 10 Ave,21,1.3205,maximize_coverage
+Central Park S & Grand Army Plaza,34 Ave & Vernon Blvd,20,2.832,maximize_coverage
+Central Park S & Grand Army Plaza,7 Ave & Central Park South,37,0.5303,maximize_coverage
+Central Park S & Grand Army Plaza,E 80 St & 2 Ave,25,1.9142,maximize_coverage
+Central Park S & Grand Army Plaza,W 35 St & 8 Ave,2,2.0906,maximize_coverage
+Central Park S & Grand Army Plaza,W 87 St & West End Ave,13,2.8086,maximize_coverage
+Central Park W & W 68 St,E 102 St & Park Ave,26,2.9941,maximize_coverage
+Central Park W & W 85 St,E 118 St & Madison Ave,15,2.8474,maximize_coverage
+Central Park W & W 85 St,W 116 St & Broadway,10,2.6512,maximize_coverage
+Centre St & Chambers St,Catherine St & Monroe St,46,0.6783,maximize_coverage
+Centre St & Chambers St,Columbia St & Rivington St,22,2.1244,maximize_coverage
+Centre St & Worth St,1 Ave & E 6 St,14,1.8602,maximize_coverage
+Church Ave & McDonald Ave,47 St & 3 Ave,5,2.8837,maximize_coverage
+Church Ave & McDonald Ave,Caton Ave & Bedford Ave,22,2.2133,maximize_coverage
+Church Ave & Story St,Cortelyou Rd & Argyle Rd,11,1.2831,maximize_coverage
+Church St & Worth St,E 20 St & Park Ave,9,2.8662,maximize_coverage
+Church St & Worth St,Jay St & York St,62,2.3962,maximize_coverage
+Clarkson Ave & E 40 St,Albany Ave & Fulton St,9,2.6852,maximize_coverage
+Clarkson Ave & Troy Ave,Caton Ave & Bedford Ave,30,1.7228,maximize_coverage
+Clermont Ave & Lafayette Ave,Pulaski St & Marcus Garvey Blvd,5,2.5937,maximize_coverage
+Clermont Ave & Lafayette Ave,Putnam Ave & Nostrand Ave,28,1.7272,maximize_coverage
+Cleveland Pl & Spring St,Broadway & Berry St,45,2.9922,maximize_coverage
+Cleveland Pl & Spring St,Broadway & Kent Ave,49,2.7379,maximize_coverage
+Cleveland Pl & Spring St,Kent Ave & Division Ave,46,2.9885,maximize_coverage
+Cleveland Pl & Spring St,Murray St & West St,8,1.504,maximize_coverage
+Cliff St & Fulton St,Henry St & Degraw St,47,2.6721,maximize_coverage
+Clifton Pl & Bedford Ave,Empire Blvd & New York Ave,14,2.8096,maximize_coverage
+Clifton Pl & Bedford Ave,Fulton St & Utica Ave,16,2.3646,maximize_coverage
+Clifton Pl & Bedford Ave,Monroe St & Patchen Ave,23,2.3806,maximize_coverage
+Clinton Ave & Flushing Ave,Classon Ave & St Marks Ave,20,2.5399,maximize_coverage
+Clinton St & 4 Place,29 St & 5 Ave,4,2.382,maximize_coverage
+Clinton St & 4 Place,Dwight St & Dikeman St,14,0.9537,maximize_coverage
+Clinton St & Cherry St,3 Ave & Schermerhorn St,7,2.8035,maximize_coverage
+Clinton St & Cherry St,St Marks Pl & 1 Ave,21,1.817,maximize_coverage
+Clinton St & Grand St,Myrtle Ave & St Edwards St,5,2.624,maximize_coverage
+Clinton St & Grand St,Washington Park,43,2.8779,maximize_coverage
+Clinton St & Joralemon St,7 St & 5 Ave,27,2.5263,maximize_coverage
+Clinton St & Joralemon St,Berkeley Pl & 6 Ave,22,2.1662,maximize_coverage
+Clinton St & Joralemon St,Carroll St & 6 Ave,8,2.3811,maximize_coverage
+Clinton St & Joralemon St,Dwight St & Van Dyke St,38,2.6086,maximize_coverage
+Clinton St & Joralemon St,Sterling Pl & 5 Ave,13,1.9471,maximize_coverage
+Clinton St & Tillary St,Lafayette Ave & St James Pl,32,2.4058,maximize_coverage
+Coffey St & Conover St,7 St & 5 Ave,13,2.6589,maximize_coverage
+Coffey St & Ferris St,Clinton St & Centre St,13,1.3408,maximize_coverage
+College Ave & E 169 St,Concourse Village West & E 156 St,17,1.6348,maximize_coverage
+Colonial Rd & 89 St,68 St & 4 Ave,1,1.8438,maximize_coverage
+Colonial Rd & 89 St,78 St & Ridge Blvd,6,0.9684,maximize_coverage
+Columbia St & W 9 St,7 Ave & 22 St,6,2.5442,maximize_coverage
+Columbus Ave & W 72 St,Central Park W & W 103 St,2,2.5138,maximize_coverage
+Columbus Ave & W 72 St,Central Park W & W 97 St,7,2.1219,maximize_coverage
+Columbus Ave & W 72 St,W 104 St & Amsterdam Ave,31,2.6611,maximize_coverage
+Columbus Ave & W 72 St,W 107 St & Columbus Ave,19,2.8963,maximize_coverage
+Columbus Pl & Atlantic Ave,Brooklyn Ave & Dean St,9,1.8156,maximize_coverage
+Concord St & Bridge St,Bergen St & Flatbush Ave,8,2.0111,maximize_coverage
+Convent Ave & W 135 St,Lenox Ave & W 140 St,22,1.0324,maximize_coverage
+Convent Ave & W 135 St,St Nicholas Terrace & Convent Ave,12,0.4314,maximize_coverage
+Convent Ave & W 135 St,W 160 St & St Nicholas Ave,10,2.0352,maximize_coverage
+Cooper Square & Astor Pl,E 20 St & Park Ave,90,1.0114,maximize_coverage
+Cooper Square & Astor Pl,Rivington St & Ridge St,59,1.3763,maximize_coverage
+Corona Ave & 102 St,111 St & Roosevelt Ave,7,0.9634,maximize_coverage
+Corona Ave & 102 St,Woodhaven Blvd & Hoffman Dr,7,1.4587,maximize_coverage
+Corona Ave & 90 St,34 Ave & 83 St,16,1.5755,maximize_coverage
+Corona Ave & 90 St,34 Ave & 89 St,13,1.4566,maximize_coverage
+Corona Ave & 90 St,Elmhurst Ave & Roosevelt Ave,2,0.7976,maximize_coverage
+Corona Ave & 92 St,61 St & Queens Blvd,7,2.5514,maximize_coverage
+Courtlandt Ave & E 149 St,Boston Rd & E 167 St,3,1.8695,maximize_coverage
+Courtlandt Ave & E 149 St,E 128 St & 3 Ave,6,1.7115,maximize_coverage
+Courtlandt Ave & E 149 St,Freeman St & Southern Blvd,12,2.7635,maximize_coverage
+Courtlandt Ave & E 149 St,Southern Blvd & Ave St John,7,1.565,maximize_coverage
+Courtlandt Ave & E 149 St,Walton Ave & E 171 St,3,2.7261,maximize_coverage
+Courtlandt Ave & E 149 St,Westchester Ave & Jackson Ave,22,0.9626,maximize_coverage
+Crotona Park East & E 173 St,Fulton Ave & St Paul's Pl,8,0.9518,maximize_coverage
+Cumberland St & Lafayette Ave,Greene Ave & Nostrand Ave,11,1.8348,maximize_coverage
+Cumberland St & Lafayette Ave,Lorimer St & Broadway,19,2.7667,maximize_coverage
+Cumberland St & Lafayette Ave,President St & Nostrand Ave,22,2.8556,maximize_coverage
+Davidson Ave & W Burnside Ave,Pinehurst Ave & W 187 St,4,2.4586,maximize_coverage
+Davidson Ave & W Burnside Ave,Wadsworth Ave & W 175 St,2,2.5746,maximize_coverage
+Davis St & Jackson Ave,31 Ave & 34 St,2,2.859,maximize_coverage
+Davis St & Jackson Ave,51 St & 43 Ave,18,2.66,maximize_coverage
+Dawson St & Intervale Ave,Prospect Ave & Longwood Ave,12,0.4157,maximize_coverage
+Dawson St & Intervale Ave,Seneca Ave & Irvine St,1,0.7406,maximize_coverage
+DeKalb Ave & Hudson Ave,Franklin Ave & St Marks Ave,48,2.6138,maximize_coverage
+DeKalb Ave & S Portland Ave,Herkimer St & New York Ave,29,2.6294,maximize_coverage
+DeKalb Ave & S Portland Ave,Lincoln Pl & Nostrand Ave,38,2.9514,maximize_coverage
+DeKalb Ave & S Portland Ave,Putnam Ave & Throop Ave,13,2.924,maximize_coverage
+DeKalb Ave & Vanderbilt Ave,Albany Ave & Fulton St,4,2.7665,maximize_coverage
+DeKalb Ave & Vanderbilt Ave,Emerson Pl & Myrtle Ave,5,0.7294,maximize_coverage
+DeKalb Ave & Vanderbilt Ave,Lewis Ave & Kosciuszko St,15,2.7013,maximize_coverage
+DeKalb Ave & Vanderbilt Ave,Throop Ave & Myrtle Ave,16,2.2515,maximize_coverage
+Dean St & Hoyt St,Bergen St & Flatbush Ave,13,1.1764,maximize_coverage
+Degraw St & 3 Ave,Classon Ave & St Marks Ave,7,2.1615,maximize_coverage
+Degraw St & Hoyt St,Bergen St & Flatbush Ave,23,1.28,maximize_coverage
+Degraw St & Smith St,Eastern Pkwy & Washington Ave,24,2.8282,maximize_coverage
+Devoe St & Lorimer St,Cedar St & Myrtle Ave,3,2.5862,maximize_coverage
+Devoe St & Lorimer St,Central Ave & Starr St,19,2.2949,maximize_coverage
+Devoe St & Lorimer St,Lewis Ave & Greene Ave,18,2.8107,maximize_coverage
+Devoe St & Lorimer St,Lexington Ave & Stuyvesant Ave,11,2.9365,maximize_coverage
+Devoe St & Lorimer St,Willoughby Ave & Onderdonk Ave,10,2.712,maximize_coverage
+Devoe St & Morgan Ave,Harman St & Seneca Ave,18,2.0761,maximize_coverage
+Ditmars Blvd & 73 St,21 St & 21 Ave,4,2.21,maximize_coverage
+Ditmars Blvd & 73 St,23 Rd & 31 St,3,1.5855,maximize_coverage
+Dock 72 Way & Market St,Dean St & Franklin Ave,29,2.8096,maximize_coverage
+Dock 72 Way & Market St,Marcy Ave & Lafayette Ave,5,2.2591,maximize_coverage
+Dock 72 Way & Market St,St Johns Pl & Washington Ave,51,2.9872,maximize_coverage
+Dock St & Front St,3 Ave & Carroll St,26,2.9006,maximize_coverage
+Douglass St & 3 Ave,Bedford Ave & Bergen St,13,2.6829,maximize_coverage
+Douglass St & 3 Ave,Prospect Park SW & Vanderbilt St,7,2.975,maximize_coverage
+Douglass St & 4 Ave,7 Ave & 22 St,6,2.4588,maximize_coverage
+Driggs Ave & N 9 St,Bushwick Ave & McKibbin St,1,1.9396,maximize_coverage
+Driggs Ave & N 9 St,Emerson Pl & Myrtle Ave,12,2.7922,maximize_coverage
+Driggs Ave & N 9 St,Greenpoint Ave & Manhattan Ave,39,1.3486,maximize_coverage
+Driggs Ave & N 9 St,Manhattan Ave & Leonard St,30,0.6425,maximize_coverage
+Driggs Ave & N 9 St,Morgan HCT Charging,13,2.1502,maximize_coverage
+Driggs Ave & N 9 St,Richardson St & N Henry St,26,1.0973,maximize_coverage
+Duane St & Hudson St,E 10 St & 5 Ave,27,2.1685,maximize_coverage
+Duffield St & Willoughby St,Franklin Ave & St Marks Ave,47,2.9899,maximize_coverage
+E 1 St & 1 Ave,Calyer St & West St,63,2.5608,maximize_coverage
+E 1 St & 1 Ave,Lorimer St & Calyer St,32,2.9526,maximize_coverage
+E 103 St & 2 Ave,Brook Ave & E 138 St,11,2.9257,maximize_coverage
+E 103 St & 2 Ave,Park Ave & E 124 St,4,1.8001,maximize_coverage
+E 103 St & 2 Ave,Willis Ave & Bruckner Blvd,6,2.4503,maximize_coverage
+E 103 St & Lexington Ave,Lenox Ave & W 130 St,26,2.3092,maximize_coverage
+E 103 St & Lexington Ave,W 106 St & Amsterdam Ave,21,1.9749,maximize_coverage
+E 106 St & Lexington Ave,5 Ave & W 131 St,19,2.0874,maximize_coverage
+E 106 St & Lexington Ave,Adam Clayton Powell Blvd & W 132 St,22,2.3986,maximize_coverage
+E 106 St & Lexington Ave,W 135 St & Lenox Terrace Pl,13,2.471,maximize_coverage
+E 106 St & Madison Ave,5 Ave & W 131 St,1,2.0298,maximize_coverage
+E 106 St & Madison Ave,Frederick Douglass Blvd & W 112 St,4,1.1239,maximize_coverage
+E 106 St & Madison Ave,Lenox Ave & W 133 St,15,2.2628,maximize_coverage
+E 106 St & Madison Ave,Madison Ave & E 120 St,15,1.1911,maximize_coverage
+E 11 St & 1 Ave,Norman Ave & Leonard St,34,2.8491,maximize_coverage
+E 11 St & 3 Ave,Ave D & E 3 St,36,1.4628,maximize_coverage
+E 114 St & 1 Ave,St Ann's Ave & E 144 St,23,2.5702,maximize_coverage
+E 114 St & 1 Ave,St Nicholas Ave & Manhattan Ave,11,2.2053,maximize_coverage
+E 116 St & 2 Ave,27 Ave & 9 St,6,2.6015,maximize_coverage
+E 123 St & Lexington Ave,E 118 St & 3 Ave,12,0.4297,maximize_coverage
+E 123 St & Lexington Ave,E 155 St & Courtlandt Ave,6,2.6026,maximize_coverage
+E 13 St & 2 Ave,Ave D & E 3 St,20,1.3432,maximize_coverage
+E 13 St & 2 Ave,McGuinness Blvd & Eagle St,68,2.7713,maximize_coverage
+E 13 St & 2 Ave,Norman Ave & Leonard St,19,2.9749,maximize_coverage
+E 13 St & Ave A,Nassau Ave & Newell St,20,2.8454,maximize_coverage
+E 138 St & 5 Ave,Broadway & W 168 St,6,2.9515,maximize_coverage
+E 138 St & 5 Ave,W 116 St & Broadway,1,2.4538,maximize_coverage
+E 138 St & 5 Ave,Westchester Ave & E 156 St,6,2.6305,maximize_coverage
+E 138 St & Cypress Ave,Boston Rd & E 167 St,8,2.6822,maximize_coverage
+E 14 St & 1 Ave,E 20 St & FDR Dr,55,0.6382,maximize_coverage
+E 14 St & Ave B,5 St & 51 Ave,10,2.292,maximize_coverage
+E 14 St & Ave B,Cherry St,5,1.9169,maximize_coverage
+E 147 St & Bergen Ave,Morris Ave & E 153 St,7,0.6483,maximize_coverage
+E 147 St & Bergen Ave,Willow Ave & E 133 St,7,1.5746,maximize_coverage
+E 149 St & Eagle Ave,Garrison Ave & Manida St,8,1.8923,maximize_coverage
+E 149 St & Eagle Ave,Grand Concourse & E 171 St,11,2.8374,maximize_coverage
+E 149 St & Jackson Ave,Westchester Ave & Longwood Ave,12,0.9859,maximize_coverage
+E 149 St & Morris Ave,Boston Rd & Prospect Ave,22,2.837,maximize_coverage
+E 149 St & Morris Ave,Broadway & W 160 St,10,2.6757,maximize_coverage
+E 149 St & Park Ave,Lenox Ave & W 146 St,15,0.9567,maximize_coverage
+E 149 St & Park Ave,W 160 St & St Nicholas Ave,19,2.1895,maximize_coverage
+E 15 St & 3 Ave,Ave D & E 3 St,26,1.6719,maximize_coverage
+E 15 St & 3 Ave,E 2 St & Ave C,89,1.5709,maximize_coverage
+E 15 St & 5 Ave,Columbia St & Rivington St,60,2.3905,maximize_coverage
+E 15 St & 5 Ave,Stanton St & Norfolk St,90,1.8495,maximize_coverage
+E 16 St & Cortelyou Rd,Bedford Ave & Beverley Rd,17,0.8201,maximize_coverage
+E 16 St & Cortelyou Rd,Kingston Ave & E New York Ave,1,2.8685,maximize_coverage
+E 16 St & Irving Pl,Christopher St & Greenwich St,24,1.6356,maximize_coverage
+E 16 St & Irving Pl,King St & Varick St,47,1.6843,maximize_coverage
+E 161 St & Park Ave,Riverside Dr & W 153 St,7,2.9182,maximize_coverage
+E 161 St & River Ave,5 Ave & W 131 St,1,2.2405,maximize_coverage
+E 161 St & River Ave,E 160 St & Tinton Ave,15,2.1238,maximize_coverage
+E 163 St & Union Ave,E 179 St & Southern Blvd,9,2.8354,maximize_coverage
+E 165 St & Clay Ave,E 179 St & Southern Blvd,3,2.9787,maximize_coverage
+E 165 St & Clay Ave,Frederick Douglass Blvd & W 139 St,2,2.8671,maximize_coverage
+E 165 St & Clay Ave,W 160 St & St Nicholas Ave,3,2.3786,maximize_coverage
+E 167 St & Clay Ave,Arthur Ave & E Tremont Ave,6,2.2726,maximize_coverage
+E 167 St & Clay Ave,Grand Concourse & E Mount Eden Ave,1,1.3427,maximize_coverage
+E 167 St & Clay Ave,Plaza Dr & W 170 St,4,1.2015,maximize_coverage
+E 17 St & Broadway,Columbia St & Rivington St,55,2.3363,maximize_coverage
+E 17 St & Broadway,Grand St & Samuel Dickstein Plaza,79,2.4851,maximize_coverage
+E 170 St & Sheridan Ave,Wadsworth Ave & W 179 St,6,2.2735,maximize_coverage
+E 171 St & 3 Ave,Walton Ave & E 171 St,20,1.1544,maximize_coverage
+E 171 St & Webster Ave,Tiebout Ave & E 184 St,7,2.3747,maximize_coverage
+E 174 St & Longfellow Ave,Longfellow Ave & E 165 St,6,1.2514,maximize_coverage
+E 178 St & Monterey Ave,Crotona Ave & E 179 St,9,0.4084,maximize_coverage
+E 178 St & Monterey Ave,Jerome Ave & W 193 St,7,2.1419,maximize_coverage
+E 18 St & Church Ave,Kingston Ave & Montgomery St,15,2.4186,maximize_coverage
+E 18 St & Church Ave,St Johns Pl & Kingston Ave,17,2.9769,maximize_coverage
+E 182 St & Park Ave,Morris Ave & E Burnside Ave,9,0.8863,maximize_coverage
+E 184 St & 3 Ave,W 176 St & Montgomery Ave,5,2.5027,maximize_coverage
+E 184 St & 3 Ave,W Fordham Rd & Loring Pl N,8,1.711,maximize_coverage
+E 184 St & 3 Ave,Walton Ave & E 183 St,7,1.1263,maximize_coverage
+E 189 St & Bathgate Ave,E 188 St & Hughes Ave,3,0.3222,maximize_coverage
+E 189 St & Bathgate Ave,W 176 St & Montgomery Ave,9,2.7908,maximize_coverage
+E 19 St & 3 Ave,E 50 St & Park Ave,5,2.5063,maximize_coverage
+E 19 St & 3 Ave,Norfolk St & Broome St,116,2.1327,maximize_coverage
+E 19 St & Beverley Rd,Church Ave & E 42 St,9,2.0778,maximize_coverage
+E 191 St & Bathgate Ave,E 188 St & Hughes Ave,5,0.4458,maximize_coverage
+E 191 St & Bathgate Ave,Grand Concourse & E Mount Eden Ave,3,2.8417,maximize_coverage
+E 2 St & 2 Ave,S 3 St & Bedford Ave,64,2.7382,maximize_coverage
+E 2 St & Ave A,S 3 St & Bedford Ave,17,2.2752,maximize_coverage
+E 22 St & 2 Ave,St Marks Pl & 2 Ave,21,1.0932,maximize_coverage
+E 23 St & 1 Ave,Nassau Ave & Newell St,28,2.8851,maximize_coverage
+E 24 St & Park Ave S,St Marks Pl & 2 Ave,41,1.3981,maximize_coverage
+E 25 St & 1 Ave,Nassau Ave & Newell St,6,2.9221,maximize_coverage
+E 25 St & 1 Ave,St Marks Pl & 2 Ave,11,1.3611,maximize_coverage
+E 26 St & 3 Ave,St Marks Pl & 2 Ave,20,1.4423,maximize_coverage
+E 27 St & 1 Ave,E 20 St & Park Ave,43,0.912,maximize_coverage
+E 27 St & 1 Ave,Pier 61 at Chelsea Piers,154,2.7716,maximize_coverage
+E 27 St & 1 Ave,St Marks Pl & 2 Ave,27,1.5038,maximize_coverage
+E 27 St & Park Ave S,Columbia St & Rivington St,126,2.845,maximize_coverage
+E 30 St & Park Ave S,E 44 St & 2 Ave,12,1.2344,maximize_coverage
+E 31 St & 3 Ave,1 Ave & E 62 St,7,2.486,maximize_coverage
+E 31 St & 3 Ave,E 58 St & Madison Ave,21,2.2155,maximize_coverage
+E 31 St & 3 Ave,Franklin St & Dupont St,47,1.9957,maximize_coverage
+E 32 St & Park Ave,E 20 St & Park Ave,186,0.951,maximize_coverage
+E 33 St & 5 Ave,E 20 St & Park Ave,115,1.0665,maximize_coverage
+E 39 St & Lexington Ave,7 Ave & Central Park South,17,1.9231,maximize_coverage
+E 39 St & Lexington Ave,8 Ave & W 31 St,45,1.4701,maximize_coverage
+E 39 St & Lexington Ave,Eagle St & Manhattan Ave,22,2.4642,maximize_coverage
+E 39 St & Lexington Ave,Jackson Ave & 46 Rd,19,2.5677,maximize_coverage
+E 40 St & 5 Ave,Riverside Blvd & W 67 St,32,2.8945,maximize_coverage
+E 40 St & Park Ave,W 70 St & Amsterdam Ave,116,2.9963,maximize_coverage
+E 43 St & 2 Ave,7 Ave & Central Park South,45,1.9521,maximize_coverage
+E 43 St & Madison Ave,FDR Drive & E 35 St,29,1.2257,maximize_coverage
+E 43 St & Madison Ave,Riverside Blvd & W 67 St,76,2.7922,maximize_coverage
+E 44 St & Lexington Ave,7 Ave & Central Park South,64,1.6047,maximize_coverage
+E 45 St & 3 Ave,W 70 St & Amsterdam Ave,39,2.8983,maximize_coverage
+E 46 St & Madison Ave,E 44 St & 2 Ave,9,0.7022,maximize_coverage
+E 47 St & 2 Ave,FDR Drive & E 35 St,138,1.0049,maximize_coverage
+E 47 St & Park Ave,W 70 St & Amsterdam Ave,67,2.5757,maximize_coverage
+E 48 St & 3 Ave,E 82 St & East End Ave,152,2.8979,maximize_coverage
+E 5 St & Cooper Sq,Greenwich St & Rector St,70,2.8946,maximize_coverage
+E 5 St & Cooper Sq,S 3 St & Bedford Ave,39,2.9192,maximize_coverage
+E 51 St & 1 Ave,W 70 St & Amsterdam Ave,57,2.9217,maximize_coverage
+E 51 St & Lexington Ave,Broadway & E 14 St,142,2.9645,maximize_coverage
+E 51 St & Linden Blvd,President St & Nostrand Ave,8,2.3563,maximize_coverage
+E 53 St & 3 Ave,E 82 St & East End Ave,65,2.5109,maximize_coverage
+E 53 St & Lexington Ave,7 Ave & Central Park South,81,1.1758,maximize_coverage
+E 55 St & 2 Ave,34 Ave & 21 St,19,2.7275,maximize_coverage
+E 55 St & 2 Ave,E 33 St & 1 Ave,27,1.7881,maximize_coverage
+E 55 St & 2 Ave,W 70 St & Amsterdam Ave,20,2.5922,maximize_coverage
+E 56 St & 3 Ave,6 Ave & W 33 St,71,2.1013,maximize_coverage
+E 56 St & 3 Ave,E 33 St & 1 Ave,22,1.8842,maximize_coverage
+E 56 St & 3 Ave,E 68 St & Madison Ave,11,1.0921,maximize_coverage
+E 56 St & Madison Ave,W 89 St & Columbus Ave,46,2.969,maximize_coverage
+E 58 St & 3 Ave,7 Ave & Central Park South,34,1.1854,maximize_coverage
+E 58 St & 3 Ave,E 82 St & East End Ave,113,2.1435,maximize_coverage
+E 6 St & 2 Ave,Broadway & E 14 St,21,0.8208,maximize_coverage
+E 61 St & Madison Ave,E 97 St & Madison Ave,6,2.9281,maximize_coverage
+E 61 St & Madison Ave,W 89 St & Columbus Ave,56,2.6096,maximize_coverage
+E 63 St & 3 Ave,W 70 St & Amsterdam Ave,19,2.1525,maximize_coverage
+E 66 St & Madison Ave,E 102 St & Park Ave,21,2.928,maximize_coverage
+E 67 St & Park Ave,E 102 St & Park Ave,23,2.8433,maximize_coverage
+E 68 St & 3 Ave,W 78 St & Broadway,14,2.3977,maximize_coverage
+E 7 St & Ave A,Jay St & York St,10,2.7703,maximize_coverage
+E 7 St & Ave C,Engert Ave & McGuinness Blvd,30,2.8417,maximize_coverage
+E 7 St & Ave C,N Henry St & Norman Ave,28,2.9812,maximize_coverage
+E 72 St & Park Ave,West End Ave & W 94 St,14,2.6915,maximize_coverage
+E 72 St & York Ave,E 102 St & Park Ave,12,2.6647,maximize_coverage
+E 77 St & 1 Ave,Crescent St & Broadway,21,2.2619,maximize_coverage
+E 77 St & 1 Ave,E 102 St & Park Ave,2,2.1883,maximize_coverage
+E 77 St & 3 Ave,Lenox Ave & W 111 St,26,2.8998,maximize_coverage
+E 77 St & 3 Ave,W 106 St & Central Park W,54,2.7899,maximize_coverage
+E 78 St & 2 Ave,Lenox Ave & W 111 St,16,2.9047,maximize_coverage
+E 84 St & Park Ave,Lenox Ave & W 111 St,24,2.2876,maximize_coverage
+E 85 St & 3 Ave,Frederick Douglass Blvd & W 112 St,28,2.646,maximize_coverage
+E 85 St & 3 Ave,Lenox Ave & W 115 St,34,2.5996,maximize_coverage
+E 88 St & Park Ave,Frederick Douglass Blvd & W 117 St,18,2.6428,maximize_coverage
+E 88 St & Park Ave,Lenox Ave & W 111 St,44,1.9564,maximize_coverage
+E 9 St & 5 Ave,Broadway & E 14 St,16,0.4715,maximize_coverage
+E 9 St & Ave C,Nassau Ave & Russell St,28,2.8104,maximize_coverage
+E 93 St & 2 Ave,21 St & 21 Ave,14,2.8957,maximize_coverage
+E 94 St & Madison Ave,Park Ave & E 124 St,49,2.4392,maximize_coverage
+E 97 St & 3 Ave,Frederick Douglass Blvd & W 112 St,24,1.8957,maximize_coverage
+E 98 St & Park Ave,St Nicholas Ave & Manhattan Ave,18,2.403,maximize_coverage
+E Fordham Rd & Webster Ave,Southern Blvd & E 174 St,7,2.7939,maximize_coverage
+E Fordham Rd & Webster Ave,W 218 St & Broadway,10,2.2311,maximize_coverage
+E Houston St & Columbia St,Scholes St & Lorimer St,56,2.8304,maximize_coverage
+E Houston St & Columbia St,Wallabout St & Kent Ave,5,2.7589,maximize_coverage
+East End Ave & E 86 St,23 Rd & 31 St,6,2.5876,maximize_coverage
+East End Ave & E 86 St,Lenox Ave & W 111 St,38,2.7059,maximize_coverage
+Eastern Pkwy & Brooklyn Ave,Eastern Pkwy & Troy Ave,30,0.7043,maximize_coverage
+Eastern Pkwy & Brooklyn Ave,Greene Ave & Nostrand Ave,4,2.162,maximize_coverage
+Eastern Pkwy & Brooklyn Ave,Macon St & Patchen Ave,1,2.2637,maximize_coverage
+Eastern Pkwy & Franklin Ave (NE Corner),Albany Ave & Park Pl,4,1.5975,maximize_coverage
+Eastern Pkwy & Franklin Ave (NE Corner),Eastern Pkwy & Schenectady Ave,11,2.0298,maximize_coverage
+Eastern Pkwy & Franklin Ave (NE Corner),Hancock St & Stuyvesant Ave,14,2.638,maximize_coverage
+Eastern Pkwy & Franklin Ave (NE Corner),Lewis Ave & Decatur St,12,2.2585,maximize_coverage
+Eastern Pkwy & Franklin Ave (SW Corner),Hancock St & Malcolm X Blvd,15,2.914,maximize_coverage
+Eastern Pkwy & Franklin Ave (SW Corner),Sterling Pl & 5 Ave,2,1.9546,maximize_coverage
+Eastern Pkwy & Kingston Ave,Eastern Pkwy & Rochester Ave,17,1.2017,maximize_coverage
+Eliot Ave & 60 Ln,Menahan St & Central Ave,7,2.4865,maximize_coverage
+Evergreen Ave & Noll St,Knickerbocker Ave & Halsey St,9,2.2856,maximize_coverage
+Fairview Ave & Linden St,Harman St & Seneca Ave,1,0.5713,maximize_coverage
+Fairview Ave & Linden St,Irving Ave & Halsey St,13,1.3646,maximize_coverage
+Featherbed Ln & Nelson Ave,Audubon Ave & Fort George Ave,6,1.3922,maximize_coverage
+Flatbush Ave & Lincoln Rd,Cortelyou Rd & Stratford Rd,26,2.482,maximize_coverage
+Flatbush Ave & Lincoln Rd,New York Ave & St Marks Ave,21,1.9261,maximize_coverage
+Flatbush Ave & Ocean Ave,Kingston Ave & E New York Ave,10,1.7019,maximize_coverage
+Flatbush Ave & Ocean Ave,Ocean Ave & Crooke Ave,9,1.1612,maximize_coverage
+Flushing Ave & Woodward Ave,Central Ave & Weirfield St,14,2.5051,maximize_coverage
+Flushing Ave & Woodward Ave,Putnam Ave & Knickerbocker Ave,21,1.9836,maximize_coverage
+Forsyth St & Broome St,E 6 St & Ave B,11,1.1033,maximize_coverage
+Forsyth St & Broome St,E 7 St & Ave B,11,1.1781,maximize_coverage
+Forsyth St & Canal St,Myrtle Ave & St Edwards St,58,2.8954,maximize_coverage
+Forsyth St & Grand St,Carlton Ave & Park Ave,12,2.9514,maximize_coverage
+Forsyth St & Grand St,Driggs Ave & S 2 St,23,2.8059,maximize_coverage
+Forsyth St & Grand St,South St & Whitehall St,92,2.4518,maximize_coverage
+Fort Hamilton Pkwy & E 2 St,21 St & 4 Ave,7,2.1209,maximize_coverage
+Fort Hamilton Pkwy & E 2 St,7 Ave & 20 St,46,1.453,maximize_coverage
+Fort Hamilton Pkwy & E 2 St,Eastern Pkwy & Washington Ave,9,2.9641,maximize_coverage
+Fort Hamilton Pkwy & E 5 St,Ocean Ave & Crooke Ave,32,1.3505,maximize_coverage
+Fort Washington Ave & W 190 St,Wadsworth Ave & W 179 St,7,0.939,maximize_coverage
+Franklin Ave & Myrtle Ave,Brooklyn Ave & Dean St,1,2.2947,maximize_coverage
+Franklin Ave & Myrtle Ave,Macon St & Patchen Ave,5,2.9469,maximize_coverage
+Franklin St & W Broadway,Greenwich St & Rector St,12,1.3591,maximize_coverage
+Franklin St & W Broadway,South St & Whitehall St,59,2.0464,maximize_coverage
+Frederick Douglass Blvd & W 115 St,5 Ave & W 131 St,3,1.5317,maximize_coverage
+Frederick Douglass Blvd & W 115 St,Broadway & W 133 St,7,1.6868,maximize_coverage
+Frederick Douglass Blvd & W 115 St,Edgecombe Ave & W 145 St,1,2.4078,maximize_coverage
+Frederick Douglass Blvd & W 129 St,5 Ave & W 131 St,14,0.8432,maximize_coverage
+Frederick Douglass Blvd & W 129 St,E 156 St & Courtlandt Ave,15,2.8529,maximize_coverage
+Frederick Douglass Blvd & W 129 St,St Nicholas Ave & W 157 St,14,2.3035,maximize_coverage
+Frederick Douglass Blvd & W 129 St,W 94 St & Central Park W,5,2.8315,maximize_coverage
+Freeman St & Reverend James A Polite Ave,E 180 St & Prospect Ave,8,1.9496,maximize_coverage
+Fresh Pond Rd & Eliot Ave,Fresh Pond Rd & 69 Ave,3,1.3403,maximize_coverage
+Fresh Pond Rd & Eliot Ave,Knickerbocker Ave & Halsey St,3,2.4594,maximize_coverage
+Fresh Pond Rd & Eliot Ave,Putnam Ave & Knickerbocker Ave,2,2.2931,maximize_coverage
+Fresh Pond Rd & Flushing Ave,Menahan St & Seneca Ave,3,1.9893,maximize_coverage
+Fresh Pond Rd & Flushing Ave,Putnam Ave & Knickerbocker Ave,7,2.9932,maximize_coverage
+Front St & Gold St,Berkeley Pl & 6 Ave,15,2.8797,maximize_coverage
+Front St & Jay St,3 Ave & Schermerhorn St,18,1.8398,maximize_coverage
+Front St & Jay St,Fulton St & Clermont Ave,11,2.5197,maximize_coverage
+Front St & Washington St,Fulton St & Clermont Ave,34,2.6604,maximize_coverage
+Frost St & Debevoise Ave,56 Dr & 61 St,1,2.9904,maximize_coverage
+Frost St & Debevoise Ave,Broadway & Kosciuszko St,1,2.9854,maximize_coverage
+Frost St & Debevoise Ave,Cedar St & Evergreen Ave,7,2.6399,maximize_coverage
+Frost St & Debevoise Ave,Pulaski St & Marcus Garvey Blvd,5,2.827,maximize_coverage
+Frost St & Meeker Ave,Cedar St & Myrtle Ave,2,2.9108,maximize_coverage
+Frost St & Meeker Ave,Stuyvesant Ave & Hart St,12,2.8357,maximize_coverage
+Fulton St & Adams St,Bergen St & Flatbush Ave,13,1.7279,maximize_coverage
+Fulton St & Adams St,Underhill Ave & Lincoln Pl,52,2.7821,maximize_coverage
+Fulton St & Broadway,1 Ave & E 6 St,7,2.5942,maximize_coverage
+Fulton St & Broadway,Columbia St & Kane St,9,2.6879,maximize_coverage
+Fulton St & Broadway,E 5 St & Ave A,82,2.6115,maximize_coverage
+Fulton St & Broadway,Nassau St & Duffield St,7,2.5727,maximize_coverage
+Fulton St & Saratoga Ave,Madison St & Evergreen Ave,16,1.4117,maximize_coverage
+Fulton St & William St,Congress St & Hicks St,29,2.3238,maximize_coverage
+Gansevoort St & Hudson St,6 Ave & W 33 St,13,1.7701,maximize_coverage
+Gerard Ave & E 146 St,Broadway & W 160 St,10,2.3137,maximize_coverage
+Goble Pl & Macombs Rd,Pinehurst Ave & W 187 St,23,2.139,maximize_coverage
+Goble Pl & Macombs Rd,Wadsworth Ave & W 179 St,7,1.6557,maximize_coverage
+Gold St & Frankfort St,South St & Whitehall St,42,1.2889,maximize_coverage
+Goulden Ave & Bedford Park Blvd,Broadway & W 238 St,8,1.3445,maximize_coverage
+Goulden Ave & W 197 St,Echo Pl & Grand Concourse,10,2.5138,maximize_coverage
+Goulden Ave & W 197 St,Seaman Ave & Beak St,8,2.4983,maximize_coverage
+Goulden Ave & W 205 St,Broadway & W 238 St,19,1.0864,maximize_coverage
+Goulden Ave & W 205 St,E Mosholu Pkwy & Van Cortlandt Ave E,9,0.7158,maximize_coverage
+Goulden Ave & W 205 St,Grand Concourse & E 203 St,9,0.6542,maximize_coverage
+Goulden Ave & W 205 St,Sedgwick Ave & Giles Pl,28,0.5087,maximize_coverage
+Graham Ave & Conselyea St,Monitor St & Meeker Ave,31,0.7126,maximize_coverage
+Graham Ave & Conselyea St,Onderdonk Ave & Dekalb Ave,21,2.5927,maximize_coverage
+Graham Ave & Conselyea St,Willoughby Ave & Myrtle Ave,11,2.2624,maximize_coverage
+Graham Ave & Grand St,Menahan St & Seneca Ave,14,2.9353,maximize_coverage
+Graham Ave & Grand St,Stanhope St & Fairview Ave,18,2.7779,maximize_coverage
+Gramercy Park N & Gramercy Park E,6 Ave & W 33 St,173,1.2629,maximize_coverage
+Gramercy Park N & Gramercy Park E,W 47 St & 10 Ave,13,2.8317,maximize_coverage
+Grand Ave & 55 St,Bushwick Ave & Dekalb Ave,2,2.903,maximize_coverage
+Grand Ave & 55 St,Putnam Ave & Wyckoff Ave,15,2.3512,maximize_coverage
+Grand Ave & Remsen Pl,Forest Ave & Summerfield St,6,2.707,maximize_coverage
+Grand Concourse & E 144 St,Edgecombe Ave & W 167 St,8,2.4982,maximize_coverage
+Grand Concourse & E 144 St,Nelson Ave & 167 St,15,2.244,maximize_coverage
+Grand Concourse & E 144 St,Plaza Dr & W 170 St,31,2.7895,maximize_coverage
+Grand Concourse & E 144 St,Shakespeare Ave & W 169 St,15,2.5711,maximize_coverage
+Grand Concourse & E 144 St,Westchester Ave & Longwood Ave,7,2.2715,maximize_coverage
+Grand Concourse & E 156 St,Riverside Dr & W 138 St,8,2.6228,maximize_coverage
+Grand Concourse & E 156 St,Tinton Ave & E 165 St,4,1.8799,maximize_coverage
+Grand Concourse & E 156 St,University Ave & W 168 St,14,1.7101,maximize_coverage
+Grand Concourse & E 161 St,Riverside Dr & W 138 St,12,2.8216,maximize_coverage
+Grand St & Greene St,Vesey St & Church St,72,1.2555,maximize_coverage
+Grand St & Havemeyer St,Clermont Ave & Park Ave,1,2.2553,maximize_coverage
+Grand St & Havemeyer St,Pulaski St & Throop Ave,6,2.4868,maximize_coverage
+Grand St & Havemeyer St,Suydam St & Broadway,31,2.8476,maximize_coverage
+Grand St & Havemeyer St,Throop Ave & Myrtle Ave,4,2.1621,maximize_coverage
+Great Jones St,6 Ave & W 33 St,62,2.4407,maximize_coverage
+Greene Ave & Grandview Ave,Macon St & Howard Ave,7,2.9841,maximize_coverage
+Greene Ave & Grandview Ave,Menahan St & Central Ave,6,1.87,maximize_coverage
+Greene St & Prince St,South St & Whitehall St,36,2.8754,maximize_coverage
+Greene St & Prince St,Vesey St & Church St,37,1.7154,maximize_coverage
+Greenpoint Ave & West St,Kingsland Ave & Nassau Ave,29,1.5308,maximize_coverage
+Greenwich Ave & Charles St,W 35 St & 8 Ave,34,2.0476,maximize_coverage
+Greenwich St & Hubert St,Ave D & E 3 St,4,2.7086,maximize_coverage
+Greenwich St & Hubert St,E 10 St & 5 Ave,37,1.8359,maximize_coverage
+Greenwich St & Hubert St,South St & Whitehall St,67,2.243,maximize_coverage
+Greenwich St & W Houston St,6 Ave & W 33 St,130,2.8104,maximize_coverage
+Hamilton Pl & W 140 St,Lenox Ave & W 111 St,15,2.6666,maximize_coverage
+Hancock St & Bedford Ave,Albany Ave & Park Pl,41,1.6285,maximize_coverage
+Hancock St & Bedford Ave,Schenectady Ave & President St,24,2.3607,maximize_coverage
+Harrison Pl & Porter Ave,Lewis Ave & Decatur St,5,2.8753,maximize_coverage
+Harrison Pl & Porter Ave,MacDonough St & Malcolm X Blvd,15,2.6839,maximize_coverage
+Harrison St & Hudson St,E 5 St & Ave A,40,2.1886,maximize_coverage
+Henry St & Grand St,Nevins St & Schermerhorn St,17,2.9848,maximize_coverage
+Henry St & Remsen St,Berkeley Pl & 6 Ave,6,2.3748,maximize_coverage
+Henry St & Remsen St,Court St & Huntington St,20,2.0397,maximize_coverage
+Home St & Westchester Ave,Crotona Ave & E 179 St,7,2.1338,maximize_coverage
+Hope St & Union Ave,Lexington Ave & Stuyvesant Ave,7,2.8682,maximize_coverage
+Hope St & Union Ave,Stockholm St & Wilson Ave,31,2.7587,maximize_coverage
+Hope St & Union Ave,Wilson Ave & Troutman St,22,2.2998,maximize_coverage
+Howard St & Lafayette St,Broadway & E 14 St,39,1.8767,maximize_coverage
+Hoyt St & Warren St,7 Ave & 20 St,10,2.8137,maximize_coverage
+Hudson Blvd W & W 36 St,W 35 St & 8 Ave,82,0.7327,maximize_coverage
+Hudson St & N Moore St,Vesey St & Church St,54,0.8668,maximize_coverage
+Hudson St & W 13 St,6 Ave & W 33 St,108,1.7299,maximize_coverage
+Hunts Point Ave & Bryant Ave,Franklin Ave & E 169 St,2,2.4139,maximize_coverage
+Hunts Point Ave & Bryant Ave,Seneca Ave & Irvine St,10,0.5885,maximize_coverage
+Icahn Stadium Plaza,31 Ave & 14 St,2,2.8687,maximize_coverage
+Icahn Stadium Plaza,Crescent St & Ditmars Blvd,9,1.7961,maximize_coverage
+Icahn Stadium Plaza,E 118 St & Park Ave,3,1.7225,maximize_coverage
+Icahn Stadium Plaza,E 141 St & St Ann's Ave,4,1.8364,maximize_coverage
+Icahn Stadium Plaza,Steinway St & 21 Ave,26,2.661,maximize_coverage
+India St & Manhattan Ave,Engert Ave & McGuinness Blvd,7,1.4438,maximize_coverage
+Intervale Ave & Kelly St,Arthur Ave & E Tremont Ave,7,2.1137,maximize_coverage
+Irving Ave & Palmetto St,Central Ave & Weirfield St,7,0.8318,maximize_coverage
+Irving Ave & Palmetto St,Putnam Ave & Throop Ave,7,2.7889,maximize_coverage
+Irving Ave & Palmetto St,St Felix Ave & 61 St,4,1.613,maximize_coverage
+Isham St & Broadway,Bainbridge Ave & E 196 St,6,2.4658,maximize_coverage
+Isham St & Broadway,Fort Washington Ave & W 183 St,12,2.314,maximize_coverage
+Isham St & Broadway,Wadsworth Ave & W 175 St,1,2.8589,maximize_coverage
+Jackson Ave & 49 Ave,Engert Ave & McGuinness Blvd,5,2.4379,maximize_coverage
+Jackson Ave & 49 Ave,Kingsland Ave & Nassau Ave,6,2.0965,maximize_coverage
+Jackson Mill Rd & 24 Ave,86 St & 35 Ave,12,1.6082,maximize_coverage
+Jay St & Tech Pl,Plaza St East & Flatbush Ave,59,2.8751,maximize_coverage
+Jay St & Tech Pl,Prospect Pl & Vanderbilt Ave,11,2.4657,maximize_coverage
+Jefferson St & Cypress Ave,Knickerbocker Ave & Hancock St,34,1.9644,maximize_coverage
+Jefferson St & Cypress Ave,Putnam Ave & Knickerbocker Ave,2,1.7304,maximize_coverage
+Jerome Ave & W 177 St,Broadway & W 168 St,6,2.6429,maximize_coverage
+Jerome Ave & W Fordham Rd,Plaza Dr & W 170 St,13,2.8718,maximize_coverage
+Keegan Rd & 2 Ave,46 St & 7 Ave,3,1.8556,maximize_coverage
+Keegan Rd & 2 Ave,55 St & 5 Ave,7,1.0308,maximize_coverage
+Kenmare St & Elizabeth St,Kent Ave & N 7 St,9,2.8021,maximize_coverage
+Kenmare St & Elizabeth St,Lispenard St & Broadway,16,0.6508,maximize_coverage
+Kent Ave & Grand St,Driggs Ave & N Henry St,27,2.0706,maximize_coverage
+Kent Ave & Grand St,Marcy Ave & Hart St,21,2.9814,maximize_coverage
+Kent Ave & N 3 St,Bushwick Ave & McKibbin St,43,2.516,maximize_coverage
+Kingsbridge Terrace & W 230 St,E 201 St & Briggs Ave,8,1.5239,maximize_coverage
+Kingston Ave & Carroll St,Bergen St & Troy Ave,10,1.0809,maximize_coverage
+Kingston Ave & Carroll St,Caton Ave & Bedford Ave,11,1.9861,maximize_coverage
+Kingston Ave & Carroll St,Dean St & Rockaway Ave,4,2.7825,maximize_coverage
+Kingston Ave & Carroll St,Kingston Ave & E New York Ave,1,0.5228,maximize_coverage
+Knickerbocker Ave & Moffat St,Central Ave & Himrod St,6,1.7714,maximize_coverage
+Knickerbocker Ave & Thames St,64 St & Woodbine St,8,2.9043,maximize_coverage
+LaGuardia Pl & W 3 St,W 35 St & 8 Ave,81,2.661,maximize_coverage
+Lafayette Ave & Ft Greene Pl,Bedford Ave & Bergen St,60,2.3244,maximize_coverage
+Lafayette Ave & Ft Greene Pl,Sterling Pl & Bedford Ave,47,2.4773,maximize_coverage
+Lafayette Ave & Stuyvesant Ave,Fulton St & Utica Ave,12,1.4151,maximize_coverage
+Lafayette St & E 8 St,W 35 St & 8 Ave,177,2.5125,maximize_coverage
+Lafayette St & Jersey St,6 Ave & W 33 St,122,2.7852,maximize_coverage
+Laight St & Hudson St,Ave D & E 12 St,8,2.8565,maximize_coverage
+Laight St & Hudson St,E 20 St & FDR Dr,28,2.9802,maximize_coverage
+Laight St & Hudson St,E 20 St & Park Ave,12,2.4961,maximize_coverage
+Laight St & Hudson St,Lispenard St & Broadway,19,0.5199,maximize_coverage
+Lawrence St & Willoughby St,4 Ave & 3 St,2,2.0707,maximize_coverage
+Lawrence St & Willoughby St,Clinton St & Centre St,1,2.3985,maximize_coverage
+Lawrence St & Willoughby St,Prospect Pl & Underhill Ave,84,2.4342,maximize_coverage
+Lefferts Ave & Albany Ave,Schenectady Ave & President St,6,0.7198,maximize_coverage
+Lefferts Pl & Franklin Ave,Brooklyn Ave & Prospect Pl,36,1.1775,maximize_coverage
+Lenox Ave & W 126 St,W 94 St & Central Park W,152,2.6538,maximize_coverage
+Leonard St & Boerum St,Central Ave & Himrod St,17,2.2176,maximize_coverage
+Leonard St & Church St,Cherry St,3,2.2768,maximize_coverage
+Leonard St & Church St,Christopher St & Greenwich St,7,1.7113,maximize_coverage
+Leonard St & Nassau Ave,43 St & 50 Ave,30,2.7656,maximize_coverage
+Lewis Ave & Fulton St,Clarkson Ave & E 37 St,1,2.7586,maximize_coverage
+Lewis Ave & Fulton St,Prospect Pl & Vanderbilt Ave,4,2.9057,maximize_coverage
+Lewis Ave & Fulton St,Stuyvesant Ave & Hart St,1,1.6604,maximize_coverage
+Lexington Ave & Classon Ave,Lewis Ave & Decatur St,32,2.1387,maximize_coverage
+Lexington Ave & E 120 St,E 102 St & 1 Ave,27,1.5989,maximize_coverage
+Lexington Ave & E 127 St,St Nicholas Ave & Manhattan Ave,23,1.4844,maximize_coverage
+Lexington Ave & E 128 St,Lenox Ave & W 111 St,8,1.6069,maximize_coverage
+Lexington Ave & E 26 St,E 50 St & Park Ave,16,1.9231,maximize_coverage
+Lexington Ave & E 26 St,Lorimer St & Calyer St,6,2.8792,maximize_coverage
+Lexington Ave & E 29 St,7 Ave & Central Park South,21,2.6398,maximize_coverage
+Lexington Ave & E 36 St,Broadway & E 14 St,26,1.7637,maximize_coverage
+Liberty St & Broadway,Lispenard St & Broadway,89,1.3309,maximize_coverage
+Liberty St & Nassau St,Lispenard St & Broadway,94,1.334,maximize_coverage
+Lincoln Ave & E 134 St,Lenox Ave & W 111 St,13,2.2526,maximize_coverage
+Lincoln Rd & Ocean Ave,7 Ave & 22 St,4,2.2944,maximize_coverage
+Lincoln Rd & Ocean Ave,Bergen St & Flatbush Ave,29,2.5266,maximize_coverage
+Linden St & Knickerbocker Ave,Jefferson Ave & Evergreen Ave,4,0.8113,maximize_coverage
+Linden St & Knickerbocker Ave,Wilson Ave & Troutman St,17,1.1205,maximize_coverage
+Longwood Ave & Southern Blvd,Grand Concourse & E 167 St,10,2.6741,maximize_coverage
+MacDougal St & Prince St,Lispenard St & Broadway,98,0.8584,maximize_coverage
+MacDougal St & Washington Sq,Broadway & E 14 St,6,0.703,maximize_coverage
+Macombs Rd & Featherbed Ln,Seaman Ave & Beak St,6,2.5627,maximize_coverage
+Macon St & Lewis Ave,Fulton St & Utica Ave,16,0.5651,maximize_coverage
+Macon St & Nostrand Ave,Willoughby Ave & Myrtle Ave,33,2.4467,maximize_coverage
+Madison Ave & E 26 St,King St & Varick St,144,2.2744,maximize_coverage
+Madison Ave & E 51 St,W 70 St & Amsterdam Ave,71,2.1955,maximize_coverage
+Madison Ave & E 82 St,27 Ave & 9 St,7,2.5497,maximize_coverage
+Madison Ave & E 99 St,Riverside Dr & W 104 St,9,2.0545,maximize_coverage
+Madison St & Clinton St,3 Ave & Schermerhorn St,41,2.955,maximize_coverage
+Madison St & Montgomery St,Emerson Pl & Myrtle Ave,17,2.8864,maximize_coverage
+Maiden Ln & Pearl St,Carroll St & Columbia St,5,2.6903,maximize_coverage
+Maiden Ln & Pearl St,Vesey St & Church St,32,0.6319,maximize_coverage
+Main St & Plymouth St,3 Ave & Schermerhorn St,55,2.1026,maximize_coverage
+Malcolm X Blvd & DeKalb Ave,Monroe St & Marcus Garvey Blvd,17,1.0282,maximize_coverage
+Manhattan Ave & Devoe St,Central Ave & Himrod St,9,2.6881,maximize_coverage
+Marble Hill Ave & W 225 St,Margaret Corbin Plz & Ft Washington Ave,11,2.5864,maximize_coverage
+Marcy Ave & Lynch St,Putnam Ave & Throop Ave,8,2.2053,maximize_coverage
+Marcy Ave & Rutledge St,Putnam Ave & Throop Ave,15,2.34,maximize_coverage
+Martense Ave & 108 St,86 St & 35 Ave,6,2.5208,maximize_coverage
+McKibbin St & Bogart St,Jefferson Ave & Evergreen Ave,18,2.439,maximize_coverage
+McKibbin St & Bogart St,Kosciuszko St & Tompkins Ave,20,1.9194,maximize_coverage
+Mercer St & Bleecker St,6 Ave & W 33 St,62,2.5351,maximize_coverage
+Mercer St & Spring St,Vesey St & Church St,26,1.57,maximize_coverage
+Metropolitan Ave & Bedford Ave,Knickerbocker Ave & George St,2,2.949,maximize_coverage
+Metropolitan Ave & Bedford Ave,Kosciuszko St & Tompkins Ave,36,2.9597,maximize_coverage
+Metropolitan Ave & Meeker Ave,Knickerbocker Ave & George St,21,2.2917,maximize_coverage
+Metropolitan Ave & Stewart Ave,Central Ave & Himrod St,10,1.9623,maximize_coverage
+Metropolitan Ave & Stewart Ave,Onderdonk Ave & Dekalb Ave,6,1.2454,maximize_coverage
+Milton St & Franklin St,Driggs Ave & N Henry St,8,1.3978,maximize_coverage
+Monroe St & Bedford Ave,Albany Ave & Park Pl,3,1.844,maximize_coverage
+Monroe St & Bedford Ave,Bergen St & Kingston Ave,51,1.4845,maximize_coverage
+Montague St & Clinton St,Berkeley Pl & 6 Ave,138,2.2928,maximize_coverage
+Montgomery St & Franklin Ave,Eastern Pkwy & Nostrand Ave,6,0.9367,maximize_coverage
+Morningside Ave & W 123 St,St Nicholas Ave & Manhattan Ave,17,0.1712,maximize_coverage
+Morris Ave & E 142 St,Plaza Dr & W 170 St,42,2.9524,maximize_coverage
+Morris Ave & E 163 St,Southern Blvd & E 174 St,9,2.7149,maximize_coverage
+Morris Ave & E 163 St,W 168 St & Fort Washington Ave,18,2.6481,maximize_coverage
+Morris Ave & E 163 St,Wadsworth Ave & W 179 St,12,2.8239,maximize_coverage
+Morris Ave & E 171 St,Fort Washington Ave & W 183 St,11,2.7047,maximize_coverage
+Morris Ave & McClellan St,W 168 St & Fort Washington Ave,9,2.5803,maximize_coverage
+Morton St & Greenwich St,6 Ave & W 33 St,75,2.6258,maximize_coverage
+Mott St & Prince St,Lispenard St & Broadway,57,0.7716,maximize_coverage
+Mount Eden Pkwy & Eastburn Ave,W 168 St & Fort Washington Ave,7,2.8352,maximize_coverage
+Mt Morris Park W & W 120 St,Lenox Ave & W 111 St,9,0.7931,maximize_coverage
+Murray St & Greenwich St,Vesey St & Church St,45,0.2994,maximize_coverage
+Myrtle Ave & 65 St,Madison St & Evergreen Ave,11,2.4953,maximize_coverage
+Myrtle Ave & Grove St,Monroe St & Marcus Garvey Blvd,13,2.4321,maximize_coverage
+Myrtle Ave & Linden St,Madison St & Evergreen Ave,16,0.961,maximize_coverage
+Myrtle Ave & Marcy Ave,Withers St & Kingsland Ave,6,2.5974,maximize_coverage
+N 10 St & Berry St,Driggs Ave & N Henry St,23,1.2261,maximize_coverage
+N 10 St & Berry St,Knickerbocker Ave & George St,53,2.993,maximize_coverage
+N 11 St & Kent Ave,Nassau Ave & Russell St,56,1.3001,maximize_coverage
+N 12 St & Bedford Ave,31 Pl & Hunters Point Ave,24,2.7119,maximize_coverage
+N 12 St & Bedford Ave,E 33 St & 1 Ave,6,2.9936,maximize_coverage
+N 12 St & Bedford Ave,Morgan Ave & Maspeth Ave,2,1.6239,maximize_coverage
+N 12 St & Bedford Ave,Review Ave & Greenpoint Ave,10,2.0754,maximize_coverage
+N 15 St & Wythe Ave,E 33 St & 1 Ave,42,2.654,maximize_coverage
+N 5 St & Wythe Ave,Willoughby Ave & Hall St,25,2.9568,maximize_coverage
+N 6 St & Bedford Ave,Willoughby Ave & Hall St,65,2.8929,maximize_coverage
+N 6 St & Bedford Ave,Willoughby Ave & Tompkins Ave,18,2.7782,maximize_coverage
+N 7 St & Driggs Ave,Beaver St & Fayette St,19,2.2919,maximize_coverage
+N 7 St & Driggs Ave,Broadway & Whipple St,5,2.0083,maximize_coverage
+N 7 St & Driggs Ave,Clinton Ave & Myrtle Ave,31,2.839,maximize_coverage
+N 7 St & Driggs Ave,Emerson Pl & Myrtle Ave,47,2.6412,maximize_coverage
+N 7 St & Driggs Ave,Nostrand Ave & Myrtle Ave,7,2.4361,maximize_coverage
+N 9 St & Wythe Ave,E 33 St & 1 Ave,67,2.8406,maximize_coverage
+Nagle Ave & Thayer St,Irwin Ave & W 232 St,1,2.7496,maximize_coverage
+Nagle Ave & Thayer St,W 168 St & Fort Washington Ave,7,2.5606,maximize_coverage
+Nassau St & Navy St,3 Ave & Schermerhorn St,24,1.289,maximize_coverage
+New York Ave & Lenox Rd,Kingston Ave & E New York Ave,13,0.9183,maximize_coverage
+New York Ave & Lenox Rd,Lincoln Pl & Classon Ave,14,2.2733,maximize_coverage
+New York Ave & Snyder Ave,Sterling Pl & Rochester Ave,7,2.9404,maximize_coverage
+Norman St & Wyckoff Ave,Fulton St & Utica Ave,24,2.8572,maximize_coverage
+Norman St & Wyckoff Ave,Madison St & Evergreen Ave,2,1.2452,maximize_coverage
+North Moore St & Greenwich St,Broadway & E 14 St,170,2.2941,maximize_coverage
+Nostrand Ave & Flushing Ave,DeKalb Ave & Franklin Ave,5,1.0231,maximize_coverage
+Nostrand Ave & Flushing Ave,Menahan St & Central Ave,2,2.8697,maximize_coverage
+Ogden Ave & W 165 St,Margaret Corbin Plz & Ft Washington Ave,4,2.7861,maximize_coverage
+Ogden Ave & W 165 St,Pinehurst Ave & W 187 St,4,2.4547,maximize_coverage
+Old Slip & South St,Myrtle Ave & St Edwards St,40,2.8311,maximize_coverage
+Old Slip & South St,Vesey St & Church St,5,1.0086,maximize_coverage
+Orchard St & Grand St,Broadway & E 14 St,27,1.9156,maximize_coverage
+Pacific St & Rochester Ave,New York Ave & St Marks Ave,12,1.6655,maximize_coverage
+Pacific St & Smith St,21 St & 4 Ave,20,2.8605,maximize_coverage
+Pacific St & Troy Ave,Bushwick Ave & Dekalb Ave,5,2.1242,maximize_coverage
+Pacific St & Troy Ave,Central Ave & Weirfield St,2,2.5499,maximize_coverage
+Pacific St & Troy Ave,Kingston Ave & Park Pl,11,0.6475,maximize_coverage
+Pacific St & Utica Ave,Bushwick Ave & Forrest St,7,2.7212,maximize_coverage
+Park Ave & E 40 St,E 5 St & Ave A,161,2.9681,maximize_coverage
+Park Ave & E 41 St,7 Ave & Central Park South,104,1.6885,maximize_coverage
+Park Ave & E 42 St,W 70 St & Amsterdam Ave,22,2.8806,maximize_coverage
+Park Ave & Marcus Garvey Blvd,Kingston Ave & Park Pl,36,2.84,maximize_coverage
+Park Ave & St Edwards St,Eastern Pkwy & Washington Ave,12,2.9947,maximize_coverage
+Park Pl & Carlton Ave,Brooklyn Ave & Prospect Pl,4,2.3586,maximize_coverage
+Park Pl & Carlton Ave,Prospect Park SW & 16 St,49,2.241,maximize_coverage
+Park Pl & Church St,Lispenard St & Broadway,34,0.8883,maximize_coverage
+Paul Ave & Mosholu Pkwy,Irwin Ave & W 232 St,9,1.8646,maximize_coverage
+Paul Ave & W 205 St,Decatur Ave & Bedford Park Blvd,11,1.0867,maximize_coverage
+Paul Ave & W 205 St,Jerome Ave & W 195 St,26,1.101,maximize_coverage
+Pearl St & York St,3 Ave & Schermerhorn St,17,1.7553,maximize_coverage
+Pearl St & York St,Willoughby Ave & Hall St,6,2.1543,maximize_coverage
+Peck Slip & South St,3 Ave & Schermerhorn St,38,2.9235,maximize_coverage
+Perry St & Greenwich Ave,E 33 St & 1 Ave,30,2.3713,maximize_coverage
+Perry St & Greenwich Ave,King St & Varick St,39,0.9666,maximize_coverage
+Perry St & Greenwich Ave,Vesey St & Church St,5,2.7549,maximize_coverage
+Pier 40 - Hudson River Park,Broadway & E 14 St,132,1.8912,maximize_coverage
+Pierrepont St & Monroe Pl,3 Ave & Schermerhorn St,30,1.4984,maximize_coverage
+Pike St & E Broadway,Washington Park,29,2.9601,maximize_coverage
+Pike St & Monroe St,3 Ave & Schermerhorn St,18,2.9551,maximize_coverage
+Pioneer St & Van Brunt St,7 Ave & 22 St,16,2.961,maximize_coverage
+Pitkin Ave & Grafton St,Sterling Pl & New York Ave,23,2.445,maximize_coverage
+Pitt St & Stanton St,E 10 St & 5 Ave,7,1.9246,maximize_coverage
+Plaza St West & Flatbush Ave,Kingston Ave & E New York Ave,23,2.7724,maximize_coverage
+Pleasant Ave & E 116 St,21 Ave & Shore Blvd,9,1.8493,maximize_coverage
+Pleasant Ave & E 116 St,St Nicholas Ave & Manhattan Ave,105,2.3382,maximize_coverage
+Pleasant Ave & E 120 St,Adam Clayton Powell Blvd & W 130 St,1,2.0794,maximize_coverage
+Pleasant Ave & E 120 St,Ditmars Blvd & 19 St,4,2.085,maximize_coverage
+Pleasant Ave & E 120 St,Lenox Ave & W 111 St,14,1.7834,maximize_coverage
+Prospect Ave & Greenwood Ave,46 St & 6 Ave,3,2.5896,maximize_coverage
+Prospect Ave & Greenwood Ave,Cortelyou Rd & Argyle Rd,2,1.5212,maximize_coverage
+Prospect Ave & Greenwood Ave,Rugby Rd & Albemarle Rd,8,0.9852,maximize_coverage
+Prospect Ave & Vanderbilt St,E 34 St & Church Ave,7,2.5865,maximize_coverage
+Prospect Park SW & Greenwood Ave,Kingston Ave & E New York Ave,14,2.72,maximize_coverage
+Queens Blvd & 56 Ave,86 St & 35 Ave,6,2.0232,maximize_coverage
+Queens Blvd & Albion Ave,86 St & 35 Ave,10,1.5762,maximize_coverage
+Queens Plaza North & Crescent St,27 Ave & 9 St,7,2.6754,maximize_coverage
+Queens Plaza North & Crescent St,51 St & 43 Ave,31,2.359,maximize_coverage
+Railroad Ave & Kay Ave,Emerson Pl & Myrtle Ave,15,1.4693,maximize_coverage
+Reade St & Broadway,Broadway & E 14 St,14,2.5573,maximize_coverage
+Richards St & Delavan St,21 St & 4 Ave,9,2.1414,maximize_coverage
+Richards St & Delavan St,Windsor Pl & 8 Ave,6,2.9343,maximize_coverage
+River Ave & E 151 St,Broadway & W 142 St,7,1.9554,maximize_coverage
+River Ter & Warren St,Broadway & E 14 St,51,2.8352,maximize_coverage
+Riverside Dr E & W 155 St,W 168 St & Fort Washington Ave,11,1.0278,maximize_coverage
+Rivington St & Chrystie St,King St & Varick St,83,1.3614,maximize_coverage
+Roebling St & N 4 St,Myrtle Ave & St Edwards St,32,2.9011,maximize_coverage
+Roosevelt Island Tramway,21 St & 36 Ave,8,1.4947,maximize_coverage
+Roosevelt Island Tramway,E 33 St & 1 Ave,11,2.3542,maximize_coverage
+Roosevelt Island Tramway,E 50 St & Park Ave,1,1.7381,maximize_coverage
+Rutland Rd & Brooklyn Ave,Parkside Ave & Ocean Ave,37,1.5317,maximize_coverage
+S 2 St & Kent Ave,Bushwick Ave & McKibbin St,31,2.5151,maximize_coverage
+S 2 St & Kent Ave,DeKalb Ave & Franklin Ave,33,2.7868,maximize_coverage
+S 4 St & Wythe Ave,Marcy Ave & Lafayette Ave,4,2.952,maximize_coverage
+S 4 St & Wythe Ave,Washington Ave & Greene Ave,26,2.931,maximize_coverage
+S 5 Pl & S 5 St,Franklin Ave & Quincy St,12,2.701,maximize_coverage
+S Portland Ave & Hanson Pl,Monroe St & Marcus Garvey Blvd,14,2.9823,maximize_coverage
+Schenectady Ave & Pacific St,Broadway & Kosciuszko St,24,1.8703,maximize_coverage
+Schenectady Ave & Prospect Pl,Dean St & Rockaway Ave,3,1.895,maximize_coverage
+Schenectady Ave & Prospect Pl,Patchen Ave & Bainbridge St,8,1.1083,maximize_coverage
+Schermerhorn St & Court St,Willoughby Ave & Hall St,65,2.2486,maximize_coverage
+Schermerhorn St & Hoyt St,3 Ave & Schermerhorn St,13,0.5059,maximize_coverage
+Sedgwick Ave & W 231 St,Broadway & W 238 St,8,1.126,maximize_coverage
+Sedgwick Ave & W 231 St,Hughes Ave & Oak Tree Pl,3,2.8819,maximize_coverage
+Sedgwick Ave & W 231 St,Riverside Dr & Broadway,1,2.4896,maximize_coverage
+Sheridan Ave & E 172 St,Amsterdam Ave & W 189 St,9,1.9317,maximize_coverage
+Sheridan Ave & E 172 St,Hughes Ave & Oak Tree Pl,4,2.1781,maximize_coverage
+Shore Pkwy Greenway & Bay Ridge Ave,47 St & 3 Ave,5,2.3492,maximize_coverage
+Shore Pkwy Greenway & Bay Ridge Ave,6 Ave & 78 St,4,1.9769,maximize_coverage
+Shore Rd & 74 St,46 St & 6 Ave,8,2.9467,maximize_coverage
+Shore Rd & 74 St,96 St & Marine Ave,10,1.9102,maximize_coverage
+Sigourney St & Columbia St,Bergen St & Flatbush Ave,12,2.9407,maximize_coverage
+Skillman Ave & 43 Ave,21 St & 31 Dr,12,2.156,maximize_coverage
+Skillman Ave & 43 Ave,58 St & 32 Ave,4,2.6277,maximize_coverage
+Skillman Ave & 43 Ave,Newtown Ave & 23 St,3,2.8325,maximize_coverage
+Smith St & 3 St,Bergen St & Flatbush Ave,22,1.731,maximize_coverage
+South Railroad Ave & Broadway,86 St & 35 Ave,6,1.2577,maximize_coverage
+South St & Gouverneur Ln,1 Pl & Clinton St,36,2.5938,maximize_coverage
+South St & Gouverneur Ln,Clinton St & Union St,14,2.3919,maximize_coverage
+South St & Gouverneur Ln,King St & Varick St,4,2.7092,maximize_coverage
+Southern Blvd & E 149 St,River Ave & McClellan St,10,2.9036,maximize_coverage
+Southern Blvd & E 172 St,E 182 St & Belmont Ave,9,1.8693,maximize_coverage
+Southern Blvd & E 172 St,Fulton Ave & St Paul's Pl,1,1.0186,maximize_coverage
+Southern Blvd & E 175 St,Hughes Ave & Oak Tree Pl,7,1.2986,maximize_coverage
+Southern Blvd & Xavier Way,Crescent Ave & Belmont Ave,8,0.9643,maximize_coverage
+Southpoint Park,23 St & 31 Ave,4,2.907,maximize_coverage
+Southpoint Park,E 81 St & Park Ave,2,2.566,maximize_coverage
+Spring St & Hudson St,King St & Varick St,61,0.2993,maximize_coverage
+Spruce St & Nassau St,Adams St & Prospect St,7,1.8513,maximize_coverage
+Spruce St & Nassau St,Ave D & E 3 St,13,2.548,maximize_coverage
+Spruce St & Nassau St,Congress St & Hicks St,5,2.5057,maximize_coverage
+Spruce St & Nassau St,W 12 St & Hudson St,29,2.8984,maximize_coverage
+St Ann's Ave & Bruckner Blvd,E 102 St & 1 Ave,25,2.5925,maximize_coverage
+St Ann's Ave & Westchester Ave,Plaza Dr & W 170 St,25,2.7817,maximize_coverage
+St James Pl & Pearl St,Carlton Ave & Park Ave,9,2.8198,maximize_coverage
+St Marks Ave & Ralph Ave,Clarkson Ave & E 37 St,7,2.6803,maximize_coverage
+St Marks Ave & Rochester Ave,Lincoln Pl & Classon Ave,6,2.806,maximize_coverage
+St Marks Ave & Thomas S. Boyland St,Eastern Pkwy & Schenectady Ave,4,1.7464,maximize_coverage
+St Marks Ave & Thomas S. Boyland St,Wyckoff Ave & Cooper Ave,8,2.514,maximize_coverage
+St Marks Pl & 4 Ave,7 Ave & 22 St,7,2.7744,maximize_coverage
+St Nicholas Ave & W 126 St,E 102 St & 1 Ave,59,2.8505,maximize_coverage
+St Nicholas Ave & W 137 St,Lenox Ave & W 111 St,8,2.2255,maximize_coverage
+Stagg St & Morgan Ave,Broadway & Kosciuszko St,19,1.9829,maximize_coverage
+Stanton St & Chrystie St,Vesey St & Church St,23,1.954,maximize_coverage
+Stanton St & Mangin St,E 33 St & 1 Ave,43,2.829,maximize_coverage
+Stanton St & Mangin St,Nassau Ave & Russell St,53,2.827,maximize_coverage
+Stanton St & Mangin St,Wallabout St & Kent Ave,3,2.4643,maximize_coverage
+State St & Smith St,Bergen St & Flatbush Ave,33,1.4229,maximize_coverage
+Steinway St & 19 Ave,21 St & 21 Ave,9,1.351,maximize_coverage
+Steinway St & 23 Ave,20 Ave & 42 St,7,0.7863,maximize_coverage
+Steinway St & 23 Ave,24 Ave & 92 St,3,2.5875,maximize_coverage
+Steinway St & 23 Ave,48 St & 37 Ave,3,2.2896,maximize_coverage
+Steinway St & Broadway,78 St & Northern Blvd,11,2.5608,maximize_coverage
+Sterling St & Nostrand Ave,6 Ave & 12 St,6,2.9477,maximize_coverage
+Stewart Ave & Johnson Ave,Broadway & Kosciuszko St,22,1.7269,maximize_coverage
+Stuyvesant Ave & Gates Ave,Brooklyn Ave & Prospect Pl,1,1.8509,maximize_coverage
+Stuyvesant Ave & Gates Ave,E New York Ave & Utica Ave,7,2.8547,maximize_coverage
+Sullivan St & Washington Sq,E 33 St & 1 Ave,44,2.5085,maximize_coverage
+Sunken Meadow Comfort Station,Lenox Ave & W 111 St,11,2.8207,maximize_coverage
+Suydam St & Knickerbocker Ave,Broadway & Kosciuszko St,22,1.0494,maximize_coverage
+Thomas S. Boyland St & Macon St,Eastern Pkwy & Rochester Ave,7,2.1443,maximize_coverage
+Thomas S. Boyland St & Macon St,Park Pl & Thomas S. Boyland St,7,1.4875,maximize_coverage
+Thomas S. Boyland St & Macon St,Stephen St & Seneca Ave,2,1.9557,maximize_coverage
+Tiebout Ave & E Fordham Rd,Amsterdam Ave & W 189 St,8,2.8867,maximize_coverage
+Tompkins Ave & Hopkins St,Jefferson Ave & Patchen Ave,11,2.3076,maximize_coverage
+Underhill Ave & Pacific St,Brooklyn Ave & Dean St,11,1.7638,maximize_coverage
+Union Ave & Jackson St,Cedar St & Evergreen Ave,1,2.9522,maximize_coverage
+Union Ave & Jackson St,Hart St & Wyckoff Ave,6,2.9798,maximize_coverage
+Union Ave & Jackson St,Stuyvesant Ave & Hart St,12,2.8123,maximize_coverage
+Union Ave & N 12 St,Arion Pl & Broadway,2,2.721,maximize_coverage
+Union Ave & N 12 St,Bushwick Ave & Forrest St,25,2.4584,maximize_coverage
+Union Ave & N 12 St,Jackson St & Leonard St,13,0.4763,maximize_coverage
+Union Ave & N 12 St,Morgan Bike Mechanics,2,2.0649,maximize_coverage
+Union Ave & Wallabout St,Fulton St & Utica Ave,17,2.89,maximize_coverage
+Union St & 4 Ave,11 Ave & Prospect Ave,12,2.3788,maximize_coverage
+Union St & Bedford Ave,Kingston Ave & E New York Ave,15,1.3088,maximize_coverage
+University Ave & W Burnside Ave,Riverside Dr & Broadway,9,1.846,maximize_coverage
+University Pl & E 14 St,Vesey St & Church St,32,2.9518,maximize_coverage
+University Pl & E 8 St,King St & Varick St,76,0.9653,maximize_coverage
+Van Sinderen Ave & Truxton St,Fulton St & Utica Ave,2,2.2114,maximize_coverage
+Van Sinderen Ave & Truxton St,Moffat St & Bushwick,11,0.8136,maximize_coverage
+Van Sinderen Ave & Truxton St,Summerfield St & Cypress Ave,6,2.021,maximize_coverage
+Varick St & Watts St,Broadway & E 14 St,23,1.769,maximize_coverage
+Vernon Blvd & 31 Ave,31 Ave & 34 St,9,1.4056,maximize_coverage
+Vernon Blvd & 47 Rd,E 33 St & 1 Ave,41,1.7824,maximize_coverage
+Vernon Blvd & 50 Ave,E 33 St & 1 Ave,63,1.7199,maximize_coverage
+Verona Pl & Fulton St,Buffalo Ave & St John's Pl,16,2.1964,maximize_coverage
+Verona Pl & Fulton St,Schenectady Ave & President St,15,1.8536,maximize_coverage
+Vesey Pl & River Terrace,Vesey St & West St,15,0.2302,maximize_coverage
+Vesey Pl & River Terrace,Washington St & W 10 St,30,2.1081,maximize_coverage
+Vesey St & Greenwich St,Broadway & E 14 St,115,2.9893,maximize_coverage
+W 11 St & 6 Ave,E 10 St & 5 Ave,6,0.3309,maximize_coverage
+W 110 St & Amsterdam Ave,W 116 St & Broadway,15,0.6201,maximize_coverage
+W 111 St & 5 Ave,Lenox Ave & W 111 St,10,0.3159,maximize_coverage
+W 116 St & Amsterdam Ave,E 102 St & 1 Ave,32,2.721,maximize_coverage
+W 129 St & Convent Ave,St Nicholas Ave & Manhattan Ave,27,0.5193,maximize_coverage
+W 13 St & 5 Ave,E 33 St & 1 Ave,40,1.8801,maximize_coverage
+W 13 St & 7 Ave,King St & Varick St,19,1.1935,maximize_coverage
+W 145 St & Amsterdam Ave,Broadway & W 142 St,6,0.3995,maximize_coverage
+W 145 St & Amsterdam Ave,W 180 St & Fort Washington Ave,8,2.8483,maximize_coverage
+W 15 St & 10 Ave,W 20 St & 7 Ave,78,0.8612,maximize_coverage
+W 15 St & 6 Ave,E 5 St & Ave A,71,1.7936,maximize_coverage
+W 16 St & The High Line,6 Ave & W 33 St,75,1.6679,maximize_coverage
+W 165 St & Fort Washington Ave,Audubon Ave & Fort George Ave,1,2.3198,maximize_coverage
+W 165 St & Fort Washington Ave,Plaza Dr & W 170 St,24,2.1031,maximize_coverage
+W 17 St & 7 Ave,E 33 St & 1 Ave,28,2.0458,maximize_coverage
+W 17 St & 7 Ave,Stuyvesant Walk & 1 Ave Loop,6,1.8834,maximize_coverage
+W 17 St & 7 Ave,W 20 St & 7 Ave,26,0.229,maximize_coverage
+W 18 St & 6 Ave,E 5 St & Ave A,65,1.8712,maximize_coverage
+W 190 St & Broadway,Wadsworth Ave & W 175 St,9,1.2253,maximize_coverage
+W 20 St & 10 Ave,Broadway & E 14 St,22,1.7339,maximize_coverage
+W 20 St & 11 Ave,W 35 St & 8 Ave,12,1.4262,maximize_coverage
+W 20 St & 5 Ave,E 5 St & Ave A,82,1.7556,maximize_coverage
+W 20 St & 8 Ave,Broadway & E 14 St,13,1.2629,maximize_coverage
+W 204 St & Vermilyea Ave,Wadsworth Ave & W 175 St,6,2.5654,maximize_coverage
+W 21 St & 6 Ave,8 Ave & W 31 St,97,0.9846,maximize_coverage
+W 21 St & 6 Ave,Broadway & E 14 St,14,0.8501,maximize_coverage
+W 21 St & 6 Ave,E 23 St & FDR Dr,14,1.6536,maximize_coverage
+W 230 St & Marble Hill Ave,Morris Ave & E Burnside Ave,4,2.7712,maximize_coverage
+W 230 St & Marble Hill Ave,Valentine Ave & E 183 St,7,2.4828,maximize_coverage
+W 233 St & Albany Crescent,Bainbridge Ave & E 196 St,1,1.7551,maximize_coverage
+W 233 St & Albany Crescent,Jerome Ave & W 195 St,5,1.3006,maximize_coverage
+W 25 St & 6 Ave,W 20 St & 7 Ave,28,0.5198,maximize_coverage
+W 25 St & 8 Ave,6 Ave & W 33 St,8,0.7956,maximize_coverage
+W 25 St & 9 Ave,E 33 St & 1 Ave,25,2.2555,maximize_coverage
+W 26 St & 10 Ave,W 20 St & 7 Ave,148,0.9455,maximize_coverage
+W 27 St & 6 Ave,Broadway & E 14 St,107,1.1914,maximize_coverage
+W 27 St & 7 Ave,7 Ave & Central Park South,102,2.5603,maximize_coverage
+W 29 St & 9 Ave,W 20 St & 7 Ave,32,0.8598,maximize_coverage
+W 30 St & 10 Ave,E 33 St & 1 Ave,18,2.5718,maximize_coverage
+W 33 St & 10 Ave,W 70 St & Amsterdam Ave,231,2.9795,maximize_coverage
+W 34 St & 11 Ave,Broadway & E 14 St,134,2.5649,maximize_coverage
+W 34 St & Hudson Blvd E,E 33 St & 1 Ave,37,2.5685,maximize_coverage
+W 35 St & 9 Ave,W 20 St & 7 Ave,16,1.3114,maximize_coverage
+W 36 St & 7 Ave,E 33 St & 1 Ave,52,1.6093,maximize_coverage
+W 36 St & 9 Ave,W 20 St & 7 Ave,46,1.3719,maximize_coverage
+W 37 St & 10 Ave,E 33 St & 1 Ave,61,2.4696,maximize_coverage
+W 37 St & 5 Ave,Broadway & E 14 St,48,1.8665,maximize_coverage
+W 37 St & Broadway,E 33 St & 1 Ave,76,1.4998,maximize_coverage
+W 4 St & 7 Ave S,Vesey St & Church St,23,2.5049,maximize_coverage
+W 41 St & 8 Ave,7 Ave & Central Park South,47,1.4739,maximize_coverage
+W 42 St & 6 Ave,E 33 St & 1 Ave,125,1.5516,maximize_coverage
+W 42 St & Dyer Ave,W 20 St & 7 Ave,19,1.8684,maximize_coverage
+W 43 St & 6 Ave,E 33 St & 1 Ave,109,1.5257,maximize_coverage
+W 44 St & 11 Ave,W 20 St & 7 Ave,49,2.1819,maximize_coverage
+W 44 St & 5 Ave,E 33 St & 1 Ave,99,1.3931,maximize_coverage
+W 45 St & 8 Ave,W 20 St & 7 Ave,62,2.0163,maximize_coverage
+W 47 St & 6 Ave,E 33 St & 1 Ave,84,1.7748,maximize_coverage
+W 48 St &  Rockefeller Plaza,W 20 St & 7 Ave,43,2.2839,maximize_coverage
+W 50 St & 9 Ave,7 Ave & Central Park South,26,0.9201,maximize_coverage
+W 51 St & 6 Ave,7 Ave & Central Park South,41,0.6857,maximize_coverage
+W 51 St & Rockefeller Plaza,W 20 St & 7 Ave,45,2.5146,maximize_coverage
+W 52 St & 5 Ave,7 Ave & Central Park South,44,0.7887,maximize_coverage
+W 54 St & 6 Ave,E 81 St & Park Ave,17,2.2598,maximize_coverage
+W 54 St & 6 Ave,W 89 St & Columbus Ave,63,2.9865,maximize_coverage
+W 54 St & 9 Ave,W 89 St & Columbus Ave,36,2.8498,maximize_coverage
+W 55 St & 6 Ave,W 20 St & 7 Ave,188,2.8045,maximize_coverage
+W 56 St & 6 Ave,1 Ave & E 30 St,5,2.4471,maximize_coverage
+W 56 St & 6 Ave,E 88 St & 1 Ave,8,2.9099,maximize_coverage
+W 56 St & 6 Ave,W 84 St & Columbus Ave,58,2.4294,maximize_coverage
+W 63 St & Broadway,7 Ave & Central Park South,28,0.6211,maximize_coverage
+W 63 St & Broadway,Riverside Dr & W 91 St,56,2.4365,maximize_coverage
+W 64 St & Thelonious Monk Circle,7 Ave & Central Park South,19,1.2658,maximize_coverage
+W 64 St & Thelonious Monk Circle,West End Ave & W 94 St,16,2.4647,maximize_coverage
+W 67 St & Broadway,Central Park W & W 103 St,49,2.8881,maximize_coverage
+W 74 St & Columbus Ave,West End Ave & W 107 St,23,2.7349,maximize_coverage
+W 92 St & Broadway,E 102 St & 1 Ave,37,2.7739,maximize_coverage
+W 92 St & Broadway,W 106 St & Amsterdam Ave,4,1.1563,maximize_coverage
+W 92 St & Broadway,West End Ave & W 107 St,5,1.2135,maximize_coverage
+W Broadway & Spring St,Vesey St & Church St,94,1.5983,maximize_coverage
+W Broadway & W Houston St,E 33 St & 1 Ave,47,2.8809,maximize_coverage
+Wales Ave & E 147 St,1 Ave & E 118 St,6,2.7295,maximize_coverage
+Wales Ave & E 147 St,3 Ave & E 169 St,9,2.3854,maximize_coverage
+Wales Ave & E 147 St,Boston Rd & E 167 St,2,1.9076,maximize_coverage
+Wales Ave & E 147 St,E 165 St & Fox St,15,1.8169,maximize_coverage
+Wales Ave & E 147 St,Garrison Ave & Manida St,9,1.6872,maximize_coverage
+Wales Ave & E 147 St,River Ave & McClellan St,4,2.8155,maximize_coverage
+Walker St & Baxter St,Greenwich St & Rector St,40,1.5715,maximize_coverage
+Walton Ave & E 151 St,St Nicholas Ave & Manhattan Ave,49,2.4883,maximize_coverage
+Wards Meadow Comfort Station,Lenox Ave & W 111 St,30,2.5278,maximize_coverage
+Warren St & Court St,23 St & 3 Ave,14,2.6727,maximize_coverage
+Warren St & Court St,Berkeley Pl & 6 Ave,2,1.6958,maximize_coverage
+Warren St & W Broadway,Christopher St & Greenwich St,92,2.028,maximize_coverage
+Washington Ave & E 167 St,Grand Concourse & E 167 St,1,0.9731,maximize_coverage
+Washington Ave & E 167 St,Longfellow Ave & E 165 St,1,1.749,maximize_coverage
+Washington Ave & E 167 St,Nelson Ave & W 172 St,3,1.9273,maximize_coverage
+Washington Ave & E 167 St,W 155 St & Frederick Douglass Blvd,6,2.4729,maximize_coverage
+Washington Pl & 6 Ave,Vesey St & Church St,68,2.3867,maximize_coverage
+Washington Pl & Broadway,1 Ave & E 30 St,35,2.0931,maximize_coverage
+Washington Pl & Greene St,8 Ave & W 31 St,10,2.3115,maximize_coverage
+Washington St & Barrow St,Vesey St & Church St,52,2.1943,maximize_coverage
+Washington St & Gansevoort St,1 Ave & E 30 St,7,2.7699,maximize_coverage
+Washington St & Gansevoort St,E 20 St & FDR Dr,2,2.8163,maximize_coverage
+Water St & Gouverneur Ln,Myrtle Ave & St Edwards St,12,2.9055,maximize_coverage
+Waterbury St & Stagg St,Irving Ave & Harman St,6,1.9265,maximize_coverage
+Waterbury St & Stagg St,Madison St & Forest Ave,9,2.9858,maximize_coverage
+Waterbury St & Stagg St,Marcy Ave & Lafayette Ave,12,2.4071,maximize_coverage
+Waterbury St & Stagg St,Monroe St & Marcus Garvey Blvd,2,2.6132,maximize_coverage
+Watts St & Greenwich St,Vesey St & Church St,58,1.3179,maximize_coverage
+Webster Ave & Ford St,Bainbridge Ave & E 198 St,10,1.5763,maximize_coverage
+West Drive & Prospect Park West,7 Ave & 22 St,10,0.9204,maximize_coverage
+West Drive & Prospect Park West,Bedford Ave & Albemarle Rd,17,2.4843,maximize_coverage
+West Drive & Prospect Park West,E 8 St & Beverley Rd,11,2.0414,maximize_coverage
+West Drive & Prospect Park West,Ocean Pkwy & Ave C,22,2.3027,maximize_coverage
+West Drive & Prospect Park West,Rogers Ave & Lenox Rd,25,2.3974,maximize_coverage
+West End Ave & W 60 St,7 Ave & Central Park South,70,1.1167,maximize_coverage
+West Farms Rd & Boone Ave,Southern Blvd & Ave St John,12,2.3193,maximize_coverage
+West St & Chambers St,Vesey St & Church St,24,0.6362,maximize_coverage
+West St & Liberty St,Columbia St & Kane St,25,2.8728,maximize_coverage
+Westchester Ave & Southern Blvd,Tinton Ave & E 165 St,11,0.9041,maximize_coverage
+White St & Johnson Ave,Franklin Ave & Quincy St,8,2.9124,maximize_coverage
+White St & Johnson Ave,Madison St & Seneca Ave,8,2.5616,maximize_coverage
+White St & Johnson Ave,Putnam Ave & Ralph Ave,2,2.4709,maximize_coverage
+White St & Moore St,Bleecker St & Forest Ave,3,2.6086,maximize_coverage
+White St & Moore St,Lewis Ave & Decatur St,16,2.5629,maximize_coverage
+White St & Moore St,Putnam Ave & Wyckoff Ave,11,2.3092,maximize_coverage
+William St & Pine St,Kane St & Clinton St,10,2.5595,maximize_coverage
+William St & Pine St,President St & Henry St,14,2.8143,maximize_coverage
+William St & Pine St,Warren St & Smith St,16,2.8377,maximize_coverage
+Willis Ave & E 143 St,Broadway & W 138 St,6,2.9846,maximize_coverage
+Willis Ave & E 143 St,Frederick Douglass Blvd & W 117 St,32,2.9958,maximize_coverage
+Willoughby Ave & Walworth St,Sterling Pl & New York Ave,7,2.3902,maximize_coverage
+Willoughby Ave & Wyckoff Ave,Fulton St & Utica Ave,39,2.996,maximize_coverage
+Willoughby St & Fleet St,Bergen St & Flatbush Ave,103,1.3142,maximize_coverage
+Wilson Ave & Moffat St,Fresh Pond Rd & 69 Ave,20,1.7591,maximize_coverage
+Winthrop St & Albany Ave,Sterling Pl & Rochester Ave,6,1.797,maximize_coverage
+Winthrop St & Nostrand Ave,Kingston Ave & E New York Ave,14,0.8275,maximize_coverage
+Wyckoff Ave & Gates Ave,Herkimer St & Eastern Pkwy,14,2.5176,maximize_coverage
+Wyckoff Ave & Gates Ave,Madison St & Woodward Ave,11,0.796,maximize_coverage
+Wyckoff Ave & Gates Ave,Pacific St & Thomas S. Boyland St,6,2.6966,maximize_coverage
+Wyckoff Ave & Gates Ave,Palmetto St & Traffic Ave,7,1.796,maximize_coverage
+Wyckoff Ave & Gates Ave,Putnam Ave & Ralph Ave,18,1.7318,maximize_coverage
+Wyckoff Ave & Jefferson St,60 Pl & Bleecker St,9,1.7989,maximize_coverage
+Wyckoff Ave & Jefferson St,Centre St & Seneca Ave,17,1.9947,maximize_coverage
+Wyckoff Ave & Jefferson St,Harman St & Seneca Ave,1,0.9227,maximize_coverage
+Wyckoff Ave & Jefferson St,Jefferson Ave & Patchen Ave,3,2.3534,maximize_coverage
+Wyckoff Ave & Stanhope St,60 Pl & Linden St,14,1.469,maximize_coverage
+Wyckoff Ave & Stanhope St,65 St & Otto Rd,12,2.2439,maximize_coverage
+Wyckoff Ave & Stanhope St,Menahan St & Onderdonk Ave,13,0.7236,maximize_coverage
+Wyckoff Ave & Stanhope St,Rockaway Ave & Bainbridge St,10,2.3202,maximize_coverage
+Wyckoff St & 3 Ave,Berkeley Pl & 6 Ave,16,0.7743,maximize_coverage
+Wythe Ave & N 13 St,E 33 St & 1 Ave,69,2.71,maximize_coverage
+Yankee Ferry Terminal,Henry St & W 9 St,7,1.6463,maximize_coverage

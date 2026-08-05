@@ -1,0 +1,3 @@
+label,bikes,distance_km,covered,total_deficit,coverage_pct,time_s
+minimize_distance,8372,3014.04,506,744,68.0,5.0
+maximize_coverage,30817,65152.43,744,744,100.0,2.3

@@ -1,0 +1,4 @@
+Method,Bikes,Distance_km,Covered,Total_deficit,Coverage_pct,km_per_station,bikes_per_km
+Greedy,20406,12117.63,506,744,68.0,23.95,1.68
+MILP-dist,8372,3014.04,506,744,68.0,5.96,2.78
+MILP-cov,30817,65152.43,744,744,100.0,87.57,0.47

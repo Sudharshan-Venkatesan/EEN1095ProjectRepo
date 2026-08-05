@@ -1,0 +1,5 @@
+Method,Bikes,Distance_km,Covered,Coverage_pct
+Greedy,20406,12117.63,506,68.0
+NN,26844,16821.16,599,80.5
+MILP-dist,8372,3014.04,506,68.0
+MILP-cov,30817,65152.43,744,100.0

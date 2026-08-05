@@ -1,0 +1,802 @@
+from_station,to_station,bikes_moved,distance_km
+W 33 St & 10 Ave,8 Ave & W 31 St,164,0.5309
+E 27 St & 1 Ave,E 25 St & 2 Ave,36,0.2495
+Broadway & W 53 St,W 56 St & 8 Ave,44,0.2827
+Broadway & E 19 St,E 20 St & Park Ave,192,0.214
+W 55 St & 6 Ave,W 52 St & 6 Ave,59,0.2374
+Gramercy Park N & Gramercy Park E,E 20 St & Park Ave,186,0.2079
+E 32 St & Park Ave,E 35 St & Madison Ave,31,0.312
+9 Ave & W 33 St,W 35 St & 8 Ave,186,0.3343
+Lafayette St & E 8 St,St Marks Pl & 2 Ave,120,0.3831
+Broadway & W 25 St,Lexington Ave & E 24 St,6,0.5181
+8 Ave & W 49 St,W 49 St & 8 Ave,20,0.1282
+North Moore St & Greenwich St,Hudson St & Reade St,27,0.4501
+5 Ave & E 30 St,6 Ave & W 33 St,167,0.3839
+Park Ave & E 40 St,E 44 St & 2 Ave,67,0.6
+E 48 St & 3 Ave,E 50 St & Park Ave,22,0.3629
+Lenox Ave & W 126 St,Lenox Ave & W 130 St,26,0.3174
+E 15 St & 5 Ave,Broadway & E 14 St,150,0.2939
+Cooper Square & Astor Pl,St Marks Pl & 1 Ave,60,0.4708
+Cleveland Pl & Spring St,W Broadway & Watts St,16,0.512
+W 26 St & 10 Ave,Pier 61 at Chelsea Piers,148,0.5445
+E 58 St & 3 Ave,E 58 St & 1 Ave (NW Corner),64,0.4368
+Madison Ave & E 26 St,E 20 St & Park Ave,134,0.4951
+E 51 St & Lexington Ave,E 51 St & 2 Ave,17,0.4269
+Central Park S & 6 Ave,7 Ave & Central Park South,141,0.2476
+E 47 St & 2 Ave,E 47 St & 1 Ave,34,0.2457
+Montague St & Clinton St,Montague St & Hicks St,40,0.3263
+E 17 St & Broadway,Broadway & E 14 St,134,0.2783
+W 34 St & 11 Ave,W 43 St & 10 Ave,53,0.7823
+Pier 40 - Hudson River Park,King St & Varick St,132,0.5004
+Greenwich St & W Houston St,King St & Varick St,130,0.2918
+Broadway & E 21 St,Broadway & E 14 St,127,0.602
+Forsyth St & Grand St,Allen St & Hester St,26,0.2202
+7 Ave & W 55 St,7 Ave & Central Park South,126,0.332
+E 27 St & Park Ave S,6 Ave & W 33 St,126,0.7651
+W 21 St & 6 Ave,W 20 St & 7 Ave,125,0.2715
+W 42 St & 6 Ave,W 35 St & 8 Ave,125,0.7355
+Lafayette St & Jersey St,E 1 St & Bowery,40,0.2986
+E 19 St & 3 Ave,E 20 St & 2 Ave,25,0.2301
+Driggs Ave & N 9 St,Driggs Ave & Lorimer St,18,0.57
+8 Ave & W 16 St,W 17 St & 8 Ave,53,0.0898
+10 Ave & W 28 St,Pier 61 at Chelsea Piers,6,0.6872
+E 40 St & Park Ave,1 Ave & E 42 St,111,0.7255
+Broadway & W 58 St,7 Ave & Central Park South,116,0.2223
+E 33 St & 5 Ave,6 Ave & W 33 St,115,0.3368
+Vesey St & Greenwich St,Vesey St & Church St,115,0.0663
+E 15 St & 3 Ave,E 17 St & 2 Ave,54,0.2696
+Pleasant Ave & E 116 St,1 Ave & E 118 St,6,0.2916
+Bleecker St & Crosby St,1 Ave & E 6 St,37,0.753
+Berkeley Pl & 7 Ave,Berkeley Pl & 6 Ave,110,0.3133
+W 43 St & 6 Ave,6 Ave & W 33 St,109,0.8276
+E 5 St & Cooper Sq,E 5 St & Ave A,109,0.6496
+N 7 St & Driggs Ave,Kent Ave & N 7 St,20,0.5828
+Greenwich St & Hubert St,Lispenard St & Broadway,108,0.6748
+Clinton St & Joralemon St,Amity St & Court St,15,0.4426
+Hudson St & W 13 St,W 12 St & Hudson St,29,0.2823
+6 Ave & Broome St,King St & Varick St,107,0.4024
+E 13 St & 2 Ave,1 Ave & E 18 St,43,0.4739
+Lafayette Ave & Ft Greene Pl,3 Ave & Schermerhorn St,107,0.256
+W 27 St & 6 Ave,W 24 St & 7 Ave,21,0.3965
+6 Ave & W 34 St,6 Ave & W 33 St,106,0.0787
+Fulton St & Broadway,Vesey St & Church St,105,0.1547
+E 43 St & Madison Ave,6 Ave & W 33 St,105,0.9471
+Park Ave & E 41 St,6 Ave & W 33 St,104,0.9354
+E 56 St & 3 Ave,E 58 St & 1 Ave (NE Corner),26,0.4517
+E 39 St & Lexington Ave,E 33 St & 1 Ave,103,0.736
+Willoughby St & Fleet St,Johnson St & Gold St,23,0.3662
+Canal St & Rutgers St,Rutgers St & Henry St,16,0.1073
+W 27 St & 7 Ave,W 31 St & 7 Ave,87,0.3404
+Broadway & W 56 St,7 Ave & Central Park South,100,0.291
+W 44 St & 5 Ave,6 Ave & W 33 St,99,0.968
+2 Ave & E 31 St,E 33 St & 1 Ave,99,0.2216
+Stanton St & Mangin St,Columbia St & Rivington St,99,0.33
+MacDougal St & Prince St,King St & Varick St,98,0.2201
+Central Park S & Grand Army Plaza,E 58 St & Madison Ave,21,0.2058
+Broadway & W 29 St,6 Ave & W 33 St,43,0.3127
+E 1 St & 1 Ave,Stanton St & Norfolk St,90,0.3525
+W Broadway & Spring St,King St & Varick St,6,0.4528
+Liberty St & Nassau St,Greenwich St & Rector St,94,0.3592
+Warren St & W Broadway,Murray St & West St,71,0.2845
+Liberty St & Broadway,Greenwich St & Rector St,89,0.2856
+Broadway & Battery Pl,Little West St & 1 Pl,26,0.2912
+8 Ave & W 33 St,W 35 St & 8 Ave,83,0.1557
+Brevoort Pl & Bedford Ave,Dean St & Franklin Ave,39,0.3286
+Lawrence St & Willoughby St,Nevins St & Schermerhorn St,17,0.6748
+9 Ave & W 18 St,W 18 St & 9 Ave,7,0.04
+West Drive & Prospect Park West,Prospect Park SW & 10 Ave,17,0.2061
+Dock 72 Way & Market St,Clermont Ave & Park Ave,7,0.4578
+11 Ave & W 27 St,W 22 St & 8 Ave,10,0.8986
+W 47 St & 6 Ave,W 47 St & 9 Ave,36,0.7797
+W 63 St & Broadway,Columbus Ave & W 59 St,27,0.3101
+N 6 St & Bedford Ave,N 5 St & Northside Piers,32,0.5257
+Rivington St & Chrystie St,Delancey St & Eldridge St,9,0.1947
+Hudson Blvd W & W 36 St,W 47 St & 10 Ave,40,0.8684
+30 St & 48 Ave,31 Pl & Hunters Point Ave,24,0.2537
+W 20 St & 5 Ave,Broadway & E 14 St,82,0.577
+LaGuardia Pl & W 3 St,Carmine St & 6 Ave,17,0.3669
+E 53 St & Lexington Ave,1 Ave & E 62 St,40,0.8845
+DeKalb Ave & S Portland Ave,Washington Park,72,0.2685
+W 54 St & 6 Ave,7 Ave & Central Park South,80,0.5635
+7 Ave S & Bleecker St,Christopher St & Greenwich St,80,0.3053
+E 77 St & 3 Ave,E 75 St & 3 Ave,28,0.2347
+5 Ave & E 103 St,E 102 St & Park Ave,79,0.2687
+W 15 St & 10 Ave,W 15 St & 7 Ave,18,0.7842
+5 Ave & E 78 St,E 81 St & Park Ave,22,0.4462
+Atlantic Ave & Fort Greene Pl,Bergen St & Flatbush Ave,77,0.325
+N 10 St & Berry St,Manhattan Ave & Leonard St,30,0.7312
+W 37 St & Broadway,W 20 St & 7 Ave,76,1.3623
+Grand Concourse & E 144 St,Lincoln Ave & E 138 St,19,0.6345
+University Pl & E 8 St,E 10 St & 5 Ave,76,0.21
+E 31 St & 3 Ave,E 33 St & 1 Ave,75,0.4422
+Morton St & Greenwich St,Washington St & W 10 St,30,0.2403
+W 16 St & The High Line,W 20 St & 7 Ave,75,0.8121
+Perry St & Greenwich Ave,Perry St & Bleecker St,24,0.3339
+Greene St & Prince St,Lispenard St & Broadway,73,0.6903
+Bergen St & 4 Ave,Bergen St & Flatbush Ave,73,0.3992
+Broad St & Bridge St,Pearl St & Hanover Square,14,0.2358
+Broadway & W 37 St,W 20 St & 7 Ave,73,1.3228
+Grand St & Greene St,Lispenard St & Broadway,72,0.2567
+Madison Ave & E 51 St,7 Ave & Central Park South,71,0.9609
+E 16 St & Irving Pl,Broadway & E 14 St,71,0.2504
+W 15 St & 6 Ave,W 20 St & 7 Ave,71,0.4878
+Church St & Worth St,Lispenard St & Broadway,71,0.4393
+W 56 St & 6 Ave,7 Ave & Central Park South,71,0.402
+Franklin St & W Broadway,Lispenard St & Broadway,71,0.3548
+Ave A & E 14 St,Stuyvesant Walk & 1 Ave Loop,8,0.2581
+West End Ave & W 60 St,W 59 St & 10 Ave,55,0.2671
+Jay St & Tech Pl,Nassau St & Duffield St,7,0.4718
+Wythe Ave & N 13 St,Calyer St & West St,63,0.4824
+Washington Pl & 6 Ave,E 10 St & 5 Ave,1,0.4512
+Centre St & Chambers St,Vesey St & Church St,68,0.4976
+3 St & 7 Ave,1 St & 6 Ave,7,0.2929
+E 47 St & Park Ave,FDR Drive & E 35 St,67,1.2513
+N 9 St & Wythe Ave,Meserole Ave & Manhattan Ave,22,0.8867
+Laight St & Hudson St,Lispenard St & Broadway,12,0.5199
+Broadway & W 41 St,W 50 St & 10 Ave,67,1.159
+E 55 St & 2 Ave,E 60 St & York Ave,40,0.5873
+Ashland Pl & Dekalb Ave,3 Ave & Schermerhorn St,66,0.3674
+Washington St & Gansevoort St,Greenwich St & Perry St,47,0.4925
+Fulton St & Adams St,Clark St & Henry St,35,0.6657
+E 53 St & 3 Ave,E 65 St & 2 Ave,19,0.9884
+Schermerhorn St & Court St,Congress St & Clinton St,33,0.4241
+Hancock St & Bedford Ave,Putnam Ave & Nostrand Ave,28,0.4113
+W 18 St & 6 Ave,W 20 St & 7 Ave,65,0.3744
+Goulden Ave & W 205 St,Sedgwick Ave & Giles Pl,28,0.5087
+36 St & Queens Blvd,39 St & Queens Blvd,23,0.254
+E 44 St & Lexington Ave,FDR Drive & E 35 St,64,0.9895
+E 2 St & 2 Ave,E 5 St & Ave A,64,0.5396
+S 2 St & Kent Ave,S 3 St & Bedford Ave,64,0.4096
+Graham Ave & Conselyea St,Graham Ave & Withers St,33,0.2065
+Vernon Blvd & 50 Ave,5 St & 51 Ave,10,0.2092
+E 88 St & Park Ave,E 91 St & Park Ave,33,0.2385
+W 45 St & 8 Ave,W 50 St & 10 Ave,37,0.6677
+Mercer St & Bleecker St,Broadway & E 14 St,62,0.9683
+Fort Hamilton Pkwy & E 2 St,McDonald Ave & Vanderbilt St,11,0.4359
+E 85 St & 3 Ave,3 Ave & E 82 St,27,0.3182
+Great Jones St,Broadway & E 14 St,62,0.8314
+E 61 St & Madison Ave,E 68 St & Madison Ave,11,0.5649
+W 37 St & 10 Ave,W 53 St & 10 Ave,32,1.279
+Spring St & Hudson St,Christopher St & Greenwich St,43,0.7881
+E Houston St & Columbia St,Ave D & E 3 St,61,0.1334
+7 St & 3 Ave,4 Ave & 3 St,20,0.3748
+Devoe St & Lorimer St,Jackson St & Leonard St,13,0.345
+31 St & Thomson Ave,40 St & Queens Blvd,14,0.9399
+47 Ave & 31 St,Review Ave & Greenpoint Ave,10,0.9902
+10 St & 7 Ave,6 Ave & 12 St,6,0.2923
+W 17 St & 7 Ave,W 20 St & 7 Ave,60,0.229
+Hope St & Union Ave,Stagg St & Union Ave,10,0.3251
+10 Ave & W 14 St,W 20 St & 7 Ave,59,0.9323
+Barrow St & Hudson St,Broadway & E 14 St,59,1.3844
+St Nicholas Ave & W 126 St,St Nicholas Ave & Manhattan Ave,59,0.2179
+Columbus Ave & W 72 St,W 70 St & Amsterdam Ave,59,0.3318
+Watts St & Greenwich St,Vesey St & West St,45,1.1817
+3 Ave & E 172 St,Washington Ave & E 174 St,6,0.3884
+E 7 St & Ave C,E 5 St & Ave C,58,0.1493
+Forsyth St & Canal St,Market St & Henry St,13,0.3018
+6 Ave & W 45 St,7 Ave & Central Park South,57,1.1291
+E 51 St & 1 Ave,FDR Drive & E 35 St,52,1.2327
+Broadway & W 38 St,W 20 St & 7 Ave,57,1.4432
+74 St & 37 Ave,79 St & 37 Ave,13,0.3872
+Mott St & Prince St,Suffolk St & Stanton St,10,0.8576
+Wyckoff Ave & Gates Ave,Putnam Ave & Wyckoff Ave,26,0.2989
+N 11 St & Kent Ave,Lorimer St & Calyer St,38,0.7436
+Main St & Plymouth St,Adams St & Prospect St,29,0.377
+31 St & Ditmars Blvd,35 St & 23 Ave,7,0.3556
+E 14 St & 1 Ave,E 10 St & Ave A,20,0.4596
+Adam Clayton Powell Blvd & W 123 St,St Nicholas Ave & Manhattan Ave,55,0.3812
+South St & Gouverneur Ln,South St & Whitehall St,54,0.5416
+Hudson St & N Moore St,Vesey St & Church St,54,0.8668
+Spruce St & Nassau St,Vesey St & Church St,54,0.4254
+E 106 St & Lexington Ave,E 102 St & Park Ave,54,0.4011
+4 Ave & 9 St,7 St & 5 Ave,40,0.2825
+35 Ave & 37 St,43 St & 35 Ave,18,0.3895
+Monroe St & Bedford Ave,Franklin Ave & Quincy St,21,0.2847
+Park Pl & Carlton Ave,Prospect Pl & Vanderbilt Ave,15,0.2628
+Broadway & 74 St,41 Ave & 77 St,14,0.2751
+Courtlandt Ave & E 149 St,Morris Ave & E 153 St,7,0.4334
+Clifton Pl & Bedford Ave,DeKalb Ave & Bedford Ave,8,0.249
+Broadway & W 48 St,7 Ave & Central Park South,50,0.8781
+Cumberland St & Lafayette Ave,Carlton Ave & Greene Ave,14,0.2018
+W 36 St & 7 Ave,W 20 St & 7 Ave,52,1.2655
+Washington St & Barrow St,W 20 St & 7 Ave,52,1.5156
+34 St & 35 Ave,34 Ave & 31 St,12,0.307
+2 Ave & E 96 St,E 95 St & 3 Ave,10,0.2996
+River Ter & Warren St,Vesey St & Church St,51,0.752
+1 Ave & E 16 St,E 20 St & FDR Dr,51,0.5153
+Wyckoff Ave & Stanhope St,Hart St & Wyckoff Ave,6,0.2331
+E 94 St & Madison Ave,E 97 St & Madison Ave,11,0.2416
+7 Ave & Park Pl,Prospect Pl & 6 Ave,24,0.252
+W 44 St & 11 Ave,W 54 St & 11 Ave,49,0.7949
+W 67 St & Broadway,W 70 St & Amsterdam Ave,49,0.2847
+Amsterdam Ave & W 66 St,W 70 St & Amsterdam Ave,49,0.3483
+5 Ave & E 63 St,3 Ave & E 71 St,30,0.8936
+Walton Ave & E 151 St,Concourse Village West & E 156 St,20,0.4381
+Frederick Douglass Blvd & W 129 St,Adam Clayton Powell Blvd & W 130 St,14,0.2586
+Kent Ave & Grand St,S 3 St & Bedford Ave,48,0.5075
+Clinton St & Grand St,Norfolk St & Broome St,48,0.1974
+W 37 St & 5 Ave,E 33 St & 1 Ave,48,1.0926
+DeKalb Ave & Hudson Ave,3 Ave & Schermerhorn St,48,0.358
+Duffield St & Willoughby St,Myrtle Ave & St Edwards St,47,0.622
+1 Ave & E 68 St,3 Ave & E 72 St,47,0.5857
+W 41 St & 8 Ave,W 56 St & 10 Ave,47,1.3227
+E 103 St & Lexington Ave,E 102 St & Park Ave,3,0.2343
+Bayard St & Baxter St,St James Pl & Oliver St,19,0.3432
+Bergen St & Smith St,Warren St & Smith St,16,0.1566
+W Broadway & W Houston St,Broadway & E 14 St,47,1.2236
+Bond St & Fulton St,3 Ave & Schermerhorn St,40,0.4204
+Carroll St & Washington Ave,Carroll St & Franklin Ave,12,0.267
+Cliff St & Fulton St,Vesey St & Church St,47,0.6316
+Flatbush Ave & Lincoln Rd,Maple St & Flatbush Ave,8,0.123
+29 St & Skillman Ave,Jackson Ave & 46 Rd,19,0.753
+E 56 St & Madison Ave,W 56 St & 10 Ave,7,1.5395
+W 92 St & Broadway,W 90 St & Amsterdam Ave,30,0.2298
+W 36 St & 9 Ave,W 20 St & 7 Ave,15,1.3719
+William St & Pine St,Greenwich St & Rector St,5,0.4071
+Vesey Pl & River Terrace,Vesey St & Church St,45,0.6209
+49 Ave & 21 St,46 Rd & 11 St,11,0.3988
+31 St & Northern Blvd,28 St & 36 Ave,6,0.5947
+Bank St & Hudson St,Broadway & E 14 St,45,1.3194
+Wales Ave & E 147 St,Westchester Ave & Jackson Ave,22,0.5358
+Murray St & Greenwich St,Vesey St & Church St,45,0.2994
+E 43 St & 2 Ave,E 33 St & 1 Ave,45,0.8258
+Old Slip & South St,South St & Whitehall St,45,0.4463
+W 51 St & Rockefeller Plaza,W 54 St & 11 Ave,30,1.5478
+Convent Ave & W 135 St,St Nicholas Terrace & Convent Ave,12,0.4314
+Icahn Stadium Plaza,20 Ave & Shore Blvd,7,1.0965
+East End Ave & E 86 St,E 85 St & York Ave,9,0.3016
+Sullivan St & Washington Sq,Broadway & E 14 St,44,0.8343
+3 Ave & E 62 St,Motorgate,13,1.4805
+3 Ave & E Tremont Ave,Arthur Ave & E Tremont Ave,13,0.25
+W 52 St & 5 Ave,E 33 St & 1 Ave,44,1.864
+Ave A & E 11 St,E 11 St & Ave B,42,0.225
+Kent Ave & N 3 St,S 3 St & Bedford Ave,8,0.6132
+10 St & 5 Ave,14 St & 7 Ave,37,0.5967
+28 St & 41 Ave,21 St & 36 Ave,8,1.0261
+6 St & 7 Ave,Prospect Park West & 8 St,11,0.4901
+5 St & Market St,Carlton Ave & Park Ave,21,0.4714
+W 48 St &  Rockefeller Plaza,E 33 St & 1 Ave,43,1.6668
+Grand St & Havemeyer St,Driggs Ave & S 2 St,30,0.3041
+Union Ave & N 12 St,Graham Ave & Herbert St,31,0.625
+Morris Ave & E 142 St,E 155 St & Courtlandt Ave,6,0.92
+Gold St & Frankfort St,Catherine St & Monroe St,42,0.5685
+N 15 St & Wythe Ave,Norman Ave & Leonard St,42,0.4587
+N 12 St & Bedford Ave,Norman Ave & Leonard St,11,0.6536
+E 24 St & Park Ave S,Broadway & E 14 St,41,0.8169
+48 St & Broadway,34 Ave & 48 St,11,0.2817
+31 St & Newtown Ave,35 St & 30 Ave,19,0.3308
+Eastern Pkwy & Franklin Ave (NE Corner),Lincoln Pl & Classon Ave,41,0.3125
+W 51 St & 6 Ave,W 70 St & Amsterdam Ave,41,1.8819
+Vernon Blvd & 47 Rd,46 Ave & 5 St,41,0.2816
+Madison St & Clinton St,Grand St & Samuel Dickstein Plaza,41,0.4057
+Harrison St & Hudson St,Vesey St & Church St,40,0.7323
+DeKalb Ave & Vanderbilt Ave,Lafayette Ave & St James Pl,35,0.359
+W 13 St & 5 Ave,Broadway & E 14 St,40,0.3169
+Broadway & Morris St,West Thames St,40,0.4246
+Broadway & 31 St,Crescent St & Broadway,21,0.3356
+Walker St & Baxter St,Catherine St & Monroe St,4,0.7311
+Howard St & Lafayette St,Norfolk St & Broome St,39,1.009
+Morris Ave & E 163 St,Concourse Village East & E 158 St,12,0.4152
+Bridge St & Front St,Jay St & York St,39,0.2445
+Bridge St & York St,Jay St & York St,33,0.17
+Willoughby Ave & Wyckoff Ave,Willoughby Ave & Onderdonk Ave,16,0.5879
+Central Ave & Flushing Ave,George St & Wilson Ave,12,0.2813
+E 45 St & 3 Ave,E 33 St & 1 Ave,39,1.0467
+11 Ave & W 41 St,Riverside Blvd & W 67 St,39,2.0889
+Peck Slip & South St,South St & Pike St,7,0.8416
+McKibbin St & Bogart St,Morgan HCT Charging,13,0.3152
+Metropolitan Ave & Bedford Ave,S 4 St & Roebling St,23,0.5177
+Queens Plaza North & Crescent St,Crescent St & 35 Ave,11,1.1927
+Willis Ave & E 143 St,St Ann's Ave & E 144 St,23,0.4763
+36 St & 4 Ave,41 St & 3 Ave,7,0.435
+Paul Ave & W 205 St,Grand Concourse & E 203 St,9,0.4294
+Rutland Rd & Brooklyn Ave,Maple St & New York Ave,19,0.2784
+W 34 St & Hudson Blvd E,Broadway & E 14 St,37,2.4388
+Allen St & Rivington St,Norfolk St & Broome St,29,0.369
+Maiden Ln & Pearl St,Vesey St & Church St,26,0.6319
+Broadway & W 61 St,W 70 St & Amsterdam Ave,37,0.832
+Boerum St & Broadway,Lorimer St & Broadway,19,0.1935
+8 Ave & W 52 St,W 70 St & Amsterdam Ave,36,1.5434
+E 11 St & 3 Ave,Broadway & E 14 St,36,0.4107
+44 Dr & Jackson Ave,46 Ave & 5 St,22,0.9475
+W 54 St & 9 Ave,Riverside Blvd & W 67 St,36,1.2814
+Park Ave & Marcus Garvey Blvd,Beaver St & Fayette St,19,0.3193
+Lefferts Pl & Franklin Ave,Fulton St & Irving Pl,18,0.352
+Jefferson St & Cypress Ave,Onderdonk Ave & Dekalb Ave,27,0.5585
+W 64 St & Thelonious Monk Circle,Riverside Blvd & W 67 St,33,0.2623
+21 St & Queens Plaza North,34 Ave & 21 St,27,1.3086
+Cadman Plaza E & Red Cross Pl,Myrtle Ave & St Edwards St,35,1.2996
+E 106 St & Madison Ave,Lenox Ave & W 111 St,35,0.6417
+36 St & 3 Ave,30 St & 4 Ave,8,0.5176
+Flushing Ave & Woodward Ave,Stanhope St & Fairview Ave,24,0.6951
+Washington Pl & Broadway,Broadway & E 14 St,35,0.6727
+Eastern Pkwy & Brooklyn Ave,St Johns Pl & Kingston Ave,32,0.3132
+Greenwich Ave & Charles St,Broadway & E 14 St,34,0.8066
+E 114 St & 1 Ave,3 Ave & E 112 St,13,0.4625
+E 11 St & 1 Ave,E 5 St & Ave A,34,0.528
+17 St & 5 Ave,21 St & 4 Ave,34,0.3966
+E 149 St & Park Ave,E 156 St & Courtlandt Ave,15,0.7528
+3 St & 3 Ave,3 Ave & Carroll St,34,0.2418
+Front St & Washington St,Cherry St,34,1.3602
+Park Pl & Church St,West Thames St,34,0.8593
+Clermont Ave & Lafayette Ave,Washington Ave & Greene Ave,26,0.3649
+Carroll St & Smith St,President St & Hoyt St,16,0.2608
+44 Dr & 21 St,Ash St & Manhattan Ave,33,1.3018
+Macon St & Nostrand Ave,Herkimer St & New York Ave,29,0.296
+State St & Smith St,Bond St & Bergen St,7,0.509
+Bedford Ave & Nassau Ave,Nassau Ave & Newell St,33,0.4309
+Lincoln Rd & Ocean Ave,Bedford Ave & Maple St,27,0.4904
+36 St & 47 Ave,48 Ave & 41 St,12,0.5213
+W 29 St & 9 Ave,Broadway & E 14 St,14,1.8429
+E 18 St & Church Ave,E 21 St & Church Ave,16,0.2713
+E 40 St & 5 Ave,E 33 St & 1 Ave,32,1.1517
+Fort Hamilton Pkwy & E 5 St,Caton Ave & E 7 St,11,0.2974
+W 116 St & Amsterdam Ave,W 116 St & Broadway,28,0.3274
+Graham Ave & Grand St,Bushwick Ave & Powers St,18,0.2638
+1 Ave & E 110 St,E 102 St & 1 Ave,32,0.6565
+Roebling St & N 4 St,S 4 St & Rodney St,13,0.6051
+E 149 St & Morris Ave,Melrose Ave & E 154 St,9,0.6324
+Clinton St & Tillary St,Congress St & Hicks St,32,1.0215
+University Pl & E 14 St,E 5 St & Ave A,32,1.2933
+Lexington Ave & Classon Ave,Monroe St & Classon Ave,22,0.2478
+1 Ave & E 38 St,E 33 St & 1 Ave,31,0.4003
+4 Ave & E 12 St,E 5 St & Ave A,31,1.0014
+Corona Ave & 90 St,Forley St & Lamont Ave,22,0.3534
+9 Ave & W 45 St,W 70 St & Amsterdam Ave,31,2.0475
+Carroll St & 5 Ave,President St & 4 Ave,19,0.2323
+Verona Pl & Fulton St,MacDonough St & Marcy Ave,17,0.1389
+S 4 St & Wythe Ave,Broadway & Berry St,30,0.2823
+White St & Moore St,Bushwick Ave & McKibbin St,30,0.3762
+Leonard St & Nassau Ave,Nassau Ave & Newell St,21,0.2172
+Clarkson Ave & Troy Ave,Clarkson Ave & E 37 St,8,0.5703
+Goble Pl & Macombs Rd,Nelson Ave & W 172 St,14,0.3151
+Wards Meadow Comfort Station,26 Ave & 2 St,28,0.7519
+2 Ave & E 29 St,1 Ave & E 30 St,30,0.2322
+Pierrepont St & Monroe Pl,Congress St & Hicks St,2,0.8376
+6 Ave & Walker St,E 2 St & Ave B,30,1.8342
+Wyckoff Ave & Jefferson St,Knickerbocker Ave & George St,30,0.4964
+Greenpoint Ave & West St,India St Pier,29,0.2805
+Front St & Jay St,Cherry St,2,1.248
+Waterbury St & Stagg St,Powers St & Olive St,6,0.3639
+Fulton St & William St,South St & Whitehall St,29,1.0519
+Pike St & E Broadway,Grand St & Samuel Dickstein Plaza,29,0.7482
+W 25 St & 6 Ave,1 Ave & E 30 St,26,1.3838
+E 23 St & 1 Ave,E 23 St & FDR Dr,19,0.1811
+Clinton St & Cherry St,Grand St & Samuel Dickstein Plaza,27,0.4592
+E 9 St & Ave C,Ave D & E 10 St,28,0.2138
+Broadway & 51 St,51 St & Hobart St,25,0.4031
+W 129 St & Convent Ave,Broadway & Moylan Pl,24,0.4863
+34 St & 48 Ave,43 St & 50 Ave,27,0.8131
+Lexington Ave & E 120 St,E 118 St & Park Ave,16,0.2023
+Duane St & Hudson St,South St & Whitehall St,27,1.7771
+Orchard St & Grand St,Rivington St & Ridge St,27,0.6357
+Church Ave & McDonald Ave,Ocean Pkwy & Church Ave,15,0.4517
+New York Ave & Lenox Rd,Clarkson Ave & Nostrand Ave,13,0.2412
+Berry St & N 8 St,Broadway & Berry St,15,1.1186
+Lexington Ave & E 36 St,E 33 St & 1 Ave,26,0.6042
+Mercer St & Spring St,E 5 St & Ave A,26,1.287
+31 St & Astoria Blvd,28 Ave & 35 St,22,0.3353
+Dock St & Front St,Myrtle Ave & St Edwards St,26,1.6754
+8 Ave & W 38 St,E 33 St & 1 Ave,26,1.9285
+Henry St & Remsen St,Kane St & Clinton St,10,0.8842
+Norman St & Wyckoff Ave,Summerfield St & Cypress Ave,6,0.2687
+Grand Concourse & E 156 St,E 153 St & E 157 St,6,0.5317
+34 St & 38 Ave,42 Pl & Northern Blvd,13,0.7728
+Kingston Ave & Carroll St,Kingston Ave & Montgomery St,15,0.2307
+W 50 St & 9 Ave,W 70 St & Amsterdam Ave,26,1.6314
+Central Park W & W 68 St,W 70 St & Amsterdam Ave,26,0.6219
+St Ann's Ave & Westchester Ave,Westchester Ave & E 156 St,6,0.6039
+W 25 St & 9 Ave,E 33 St & 1 Ave,25,2.2555
+5 Ave & 37 St,5 Ave & 41 St,15,0.3791
+Kenmare St & Elizabeth St,E 2 St & Ave B,25,0.9622
+14 St & 5 Ave,7 Ave & 17 St,10,0.6217
+West St & Liberty St,South St & Whitehall St,25,1.1562
+W 165 St & Fort Washington Ave,W 168 St & Fort Washington Ave,25,0.2368
+Central Park W & W 85 St,W 84 St & Columbus Ave,25,0.2516
+2 Ave & E 72 St,E 80 St & 2 Ave,25,0.6651
+N 5 St & Wythe Ave,Broadway & Kent Ave,25,1.0133
+E 84 St & Park Ave,E 84 St & 1 Ave,12,0.6783
+West St & Chambers St,South St & Whitehall St,24,1.817
+E 97 St & 3 Ave,3 Ave & E 100 St,16,0.229
+9 St & 44 Rd,55 Ave & Center Blvd,24,1.2691
+Amsterdam Ave & W 131 St,Broadway & W 133 St,7,0.3366
+Nassau St & Navy St,Myrtle Ave & St Edwards St,24,0.648
+33 St & Queens Blvd,44 St & 48 Ave,24,1.0351
+Schenectady Ave & Pacific St,Bergen St & Troy Ave,10,0.2897
+Degraw St & Smith St,Butler St & Court St,8,0.2526
+Lexington Ave & E 127 St,E 128 St & 3 Ave,6,0.1892
+Pitkin Ave & Grafton St,Park Pl & Thomas S. Boyland St,7,0.5227
+Pearl St & York St,Myrtle Ave & St Edwards St,15,1.274
+Stanton St & Chrystie St,E 2 St & Ave B,21,0.6564
+Varick St & Watts St,E 5 St & Ave A,23,1.8348
+Plaza St West & Flatbush Ave,Grand Army Plaza & Plaza St West,12,0.2291
+W 74 St & Columbus Ave,Amsterdam Ave & W 73 St,23,0.3099
+W 4 St & 7 Ave S,E 5 St & Ave A,23,1.8756
+E 77 St & 1 Ave,E 82 St & East End Ave,23,0.5918
+44 St & Greenpoint Ave,44 St & 48 Ave,7,0.1912
+3 St & Hoyt St,Court St & Huntington St,20,0.489
+Buffalo Ave & E New York Ave,Eastern Pkwy & Rochester Ave,23,0.3379
+5 Ave & 3 St,Carroll St & 6 Ave,16,0.4285
+Cadman Plaza E & Tillary St,Pacific St & Nevins St,23,1.3231
+Calyer St & Jewel St,Kent St & McGuinness Blvd,17,0.3128
+Carlton Ave & Flushing Ave,Adelphi St & Myrtle Ave,23,0.5483
+2 Ave & E 122 St,E 118 St & 3 Ave,23,0.3785
+E 67 St & Park Ave,Central Park W & W 76 St,23,1.4058
+27 St & Hunter St,Ash St & Manhattan Ave,23,1.6278
+Degraw St & Hoyt St,Clinton St & Union St,14,0.6085
+3 Ave & 14 St,21 St & 4 Ave,22,0.6889
+W 20 St & 10 Ave,E 33 St & 1 Ave,22,2.596
+Suydam St & Knickerbocker Ave,Stockholm St & Wilson Ave,22,0.3074
+Stewart Ave & Johnson Ave,Morgan Bike Mechanics,13,0.4823
+Park Ave & E 42 St,E 33 St & 1 Ave,22,0.9987
+34 Ave & 38 St,34 Ave & 45 St,15,0.4784
+45 Rd & 11 St,Ash St & Manhattan Ave,14,1.088
+Smith St & 3 St,1 Pl & Clinton St,22,0.3586
+Forsyth St & Broome St,Rivington St & Ridge St,22,0.7907
+Lexington Ave & E 26 St,E 33 St & 1 Ave,22,0.7666
+94 St & 57 Ave,Woodhaven Blvd & Hoffman Dr,7,0.4654
+Cathedral Pkwy & Broadway,West End Ave & W 107 St,21,0.2536
+Lexington Ave & E 29 St,E 33 St & 1 Ave,21,0.6451
+Linden St & Knickerbocker Ave,Menahan St & Central Ave,16,0.3827
+E 66 St & Madison Ave,Central Park W & W 76 St,5,1.2976
+Metropolitan Ave & Meeker Ave,Leonard St & Maujer St,17,0.6112
+E 6 St & 2 Ave,E 5 St & Ave A,21,0.4502
+E 22 St & 2 Ave,E 20 St & FDR Dr,21,0.642
+E 103 St & 2 Ave,E 102 St & 1 Ave,21,0.2459
+E 184 St & 3 Ave,Crescent Ave & Belmont Ave,8,0.3175
+33 St & 47 Ave,43 St & 50 Ave,14,0.969
+E 171 St & 3 Ave,Fulton Ave & St Paul's Pl,10,0.1936
+Cauldwell Ave & E 158 St,E 160 St & Tinton Ave,15,0.3737
+Harrison Pl & Porter Ave,Knickerbocker Ave & George St,20,0.2711
+Davis St & Jackson Ave,McGuinness Blvd & Eagle St,20,1.2733
+Clinton Ave & Flushing Ave,Clinton Ave & Myrtle Ave,20,0.5267
+E 13 St & Ave A,E 12 St & Ave C,20,0.4217
+Douglass St & 3 Ave,3 Ave & Carroll St,19,0.3989
+Wilson Ave & Moffat St,Knickerbocker Ave & Halsey St,12,0.5136
+8 Ave & W 24 St,E 33 St & 1 Ave,20,2.0082
+Bayard St & Leonard St,Engert Ave & McGuinness Blvd,20,0.393
+Roosevelt Island Tramway,34 Ave & Vernon Blvd,20,1.4642
+E 26 St & 3 Ave,E 33 St & 1 Ave,20,0.6618
+Pacific St & Smith St,Pacific St & Nevins St,6,0.6051
+Amsterdam Ave & W 125 St,Morningside Dr & Amsterdam Ave,8,0.3501
+W 13 St & 7 Ave,E 5 St & Ave A,19,1.9585
+Skillman Ave & 43 Ave,46 St & Queens Blvd,10,1.1908
+E 63 St & 3 Ave,E 82 St & East End Ave,19,1.771
+Flatbush Ave & Ocean Ave,Sterling St & Bedford Ave,18,0.5255
+Isham St & Broadway,Seaman Ave & Beak St,19,0.5631
+Van Sinderen Ave & Truxton St,Herkimer St & Eastern Pkwy,14,0.4109
+Stagg St & Morgan Ave,Morgan Ave & Maspeth Ave,8,0.701
+10 Ave & W 34 St,E 33 St & 1 Ave,19,2.441
+E 149 St & Eagle Ave,E 141 St & St Ann's Ave,6,0.7008
+Pleasant Ave & E 120 St,E 118 St & 3 Ave,11,0.6765
+Union Ave & Jackson St,Engert Ave & McGuinness Blvd,19,0.8253
+Bergen Ave & E 152 St,Prospect Ave & Longwood Ave,12,1.0892
+W 42 St & Dyer Ave,W 70 St & Amsterdam Ave,19,2.2526
+Pike St & Monroe St,Bialystoker Pl & Delancey St,17,0.931
+23 Ave & 31 St,23 Rd & 31 St,9,0.1322
+W 30 St & 10 Ave,E 33 St & 1 Ave,18,2.5718
+48 Ave & 5 St,55 Ave & Center Blvd,11,0.6087
+E 123 St & Lexington Ave,Park Ave & E 124 St,18,0.2354
+Devoe St & Morgan Ave,Withers St & Kingsland Ave,18,0.6277
+23 Ave & 83 St,77 St & 24 Ave,6,0.4728
+41 Ave & 80 St,79 St & Roosevelt Ave,8,0.1862
+Pacific St & Troy Ave,Albany Ave & Fulton St,13,0.4048
+Shore Rd & 74 St,73 St & Ridge Blvd,7,0.6144
+Irving Ave & Palmetto St,Putnam Ave & Knickerbocker Ave,18,0.2973
+83 St & Narrows Ave,78 St & Ridge Blvd,6,0.66
+E 98 St & Park Ave,E 91 St & 2 Ave,18,0.8023
+White St & Johnson Ave,Bushwick Ave & McKibbin St,18,0.3514
+Clinton St & 4 Place,1 Pl & Clinton St,14,0.3036
+Albany St & Greenwich St,South St & Whitehall St,18,0.8979
+E 16 St & Cortelyou Rd,Cortelyou Rd & Argyle Rd,13,0.2541
+Goulden Ave & W 197 St,Strong St & University Ave,7,0.1764
+College Ave & E 169 St,Grand Concourse & E 167 St,11,0.4867
+Leonard St & Boerum St,McKibbin St & Manhattan Ave,17,0.2156
+56 St & 2 Ave,53 St & 4 Ave,16,0.495
+Morningside Ave & W 123 St,St Nicholas Ave & Manhattan Ave,17,0.1712
+Brook Ave & E 141 St,Brook Ave & E 138 St,14,0.2714
+Albemarle Rd & McDonald Ave,Chester Ave & 12 Ave,16,0.3956
+Broadway & 49 St,48 St & 37 Ave,9,0.5188
+Madison St & Montgomery St,Rivington St & Ridge St,10,0.6118
+Malcolm X Blvd & DeKalb Ave,Suydam St & Broadway,17,0.2042
+Amsterdam Ave & W 183 St,Wadsworth Ave & W 179 St,17,0.4992
+Union Ave & Wallabout St,Broadway & Whipple St,12,0.5763
+E Fordham Rd & Webster Ave,Bainbridge Ave & E 196 St,7,0.5288
+E 25 St & 1 Ave,E 20 St & FDR Dr,13,0.5708
+Washington St & Laight St,E 5 St & Ave A,17,2.2334
+E 2 St & Ave A,E 5 St & Ave A,17,0.2302
+Henry St & Grand St,Columbia St & Rivington St,17,0.3631
+Eastern Pkwy & Kingston Ave,Kingston Ave & Park Pl,17,0.39
+2 Ave & 36 St,29 St & 5 Ave,9,0.8865
+Eastern Pkwy & Franklin Ave (SW Corner),Lincoln Pl & Classon Ave,8,0.2902
+Grand Ave & 55 St,56 Dr & 61 St,7,0.9756
+E 9 St & 5 Ave,E 5 St & Ave A,16,1.3141
+35 St & 34 Ave,Crescent St & 34 Ave,7,0.6271
+Macon St & Lewis Ave,Lewis Ave & Decatur St,16,0.1513
+49 Ave & 27 St,McGuinness Blvd & Eagle St,16,1.0683
+108 St & 52 Ave,51 Ave & Alstyne Ave,6,0.209
+11 St & 44 Rd,McGuinness Blvd & Eagle St,16,1.5464
+Bulova Ave & Brooklyn Queens Expressway W,30 Ave & 70 St,13,0.5061
+E 161 St & River Ave,Jerome Ave & Anderson Ave,9,0.29
+E 178 St & Monterey Ave,Crotona Ave & E 179 St,16,0.4084
+W 35 St & 9 Ave,E 33 St & 1 Ave,16,2.1876
+E 78 St & 2 Ave,E 82 St & East End Ave,16,0.7552
+Fulton St & Saratoga Ave,Pacific St & Thomas S. Boyland St,6,0.3788
+38 Ave & 29 St,21 St & 31 Dr,12,1.265
+Carroll St & Rochester Ave,Eastern Pkwy & Rochester Ave,1,0.2763
+Wyckoff St & 3 Ave,Sterling Pl & 5 Ave,15,0.5411
+Metropolitan Ave & Stewart Ave,Knickerbocker Ave & George St,16,1.0664
+Myrtle Ave & Linden St,Irving Ave & Harman St,6,0.4237
+3 Ave & E 163 St,3 Ave & Franklin Ave,16,0.3591
+50 St & 30 Ave,46 St & 28 Ave,12,0.3874
+3 Ave & E 109 St,E 102 St & 1 Ave,16,0.7234
+Warren St & Court St,Henry St & Degraw St,16,0.4849
+Amsterdam Ave & W 167 St,Edgecombe Ave & W 167 St,8,0.1609
+Pioneer St & Van Brunt St,Dwight St & Dikeman St,14,0.4671
+Thomas S. Boyland St & Macon St,Decatur St & Saratoga Ave,12,0.255
+12 Ave & W 125 St,Riverside Dr & W 138 St,15,0.663
+Hamilton Pl & W 140 St,Broadway & W 138 St,6,0.2112
+Union St & Bedford Ave,Bedford Ave & Montgomery St,15,0.3952
+W 110 St & Amsterdam Ave,W 107 St & Columbus Ave,15,0.3339
+Marcy Ave & Rutledge St,Division Ave & Marcy Ave,8,0.4905
+Railroad Ave & Kay Ave,Kent Ave & Division Ave,15,0.2605
+Front St & Gold St,Kent Ave & Division Ave,15,1.2946
+E 14 St & Ave B,E 12 St & Ave C,15,0.25
+Bushwick Ave & Stagg St,Bushwick Ave & McKibbin St,15,0.4908
+Richards St & Delavan St,Henry St & W 9 St,12,0.5159
+Prospect Park SW & Greenwood Ave,Prospect Park SW & Vanderbilt St,14,0.2568
+Amsterdam Ave & W 119 St,St Nicholas Ave & Manhattan Ave,14,0.5583
+W 145 St & Amsterdam Ave,W 148 St & Amsterdam Ave,6,0.2331
+Frost St & Meeker Ave,Engert Ave & McGuinness Blvd,3,0.5187
+Fairview Ave & Linden St,Menahan St & Onderdonk Ave,13,0.3178
+E 72 St & Park Ave,E 82 St & East End Ave,14,1.4615
+Bronx Shore Comfort Station,Willis Ave & Bruckner Blvd,6,0.5906
+Frost St & Debevoise Ave,Withers St & Kingsland Ave,7,0.1491
+E 147 St & Bergen Ave,E 141 St & Jackson Ave,9,1.0257
+S Portland Ave & Hanson Pl,Fulton St & Clermont Ave,14,0.4509
+E 93 St & 2 Ave,E 91 St & 2 Ave,14,0.1566
+34 Ave & 71 St,78 St & Northern Blvd,14,0.5972
+Winthrop St & Nostrand Ave,Winthrop St & Rogers Ave,6,0.276
+E 68 St & 3 Ave,E 82 St & East End Ave,14,1.4279
+Reade St & Broadway,South St & Whitehall St,14,1.5817
+Caton Ave & St. Pauls Pl,Ocean Ave & Crooke Ave,14,0.2118
+31 Ave & 30 St,31 Ave & Crescent St,14,0.2466
+Corona Ave & 102 St,Corona Ave & 98 St,6,0.2765
+Centre St & Worth St,South St & Whitehall St,14,1.7435
+3 Ave & E 189 St,Tiebout Ave & E 184 St,7,0.4481
+11 St & 43 Ave,McGuinness Blvd & Eagle St,14,1.8453
+48 Ave & 37 St,Greenpoint Ave & 47 St,12,0.9365
+37 Ave & 35 St,39 Ave & 45 St,14,0.9135
+56 Ave & Junction Blvd,Case St & 94 St,8,1.1123
+Brook Ave & E 148 St,Southern Blvd & Ave St John,13,1.1739
+Gansevoort St & Hudson St,E 5 St & Ave A,13,2.3946
+Bergen St & Buffalo Ave,Sterling Pl & Rochester Ave,13,0.4629
+Prospect Ave & Greenwood Ave,Prospect Park SW & Vanderbilt St,13,0.4142
+Greene Ave & Grandview Ave,Bleecker St & Forest Ave,13,0.2463
+W 20 St & 8 Ave,E 33 St & 1 Ave,13,2.152
+Dean St & Hoyt St,Henry St & Degraw St,13,0.9945
+Coffey St & Ferris St,Dwight St & Van Dyke St,13,0.6618
+Lincoln Ave & E 134 St,5 Ave & W 131 St,13,0.9379
+Steinway St & 23 Ave,43 St & 23 Ave,13,0.2403
+65 St & Broadway,Woodside Ave & 60 St,11,0.7651
+71 Ave & Myrtle Ave,Forest Ave & Summerfield St,8,0.1868
+E 138 St & 5 Ave,W 135 St & Lenox Terrace Pl,13,0.2848
+Coffey St & Conover St,Dwight St & Van Dyke St,13,0.5081
+Sheridan Ave & E 172 St,Grand Concourse & E 171 St,12,0.1658
+Jerome Ave & W Fordham Rd,Jerome Ave & W 193 St,7,0.4842
+Myrtle Ave & Grove St,Putnam Ave & Knickerbocker Ave,13,0.4983
+Schermerhorn St & Hoyt St,Bergen St & Flatbush Ave,13,1.172
+Union St & 4 Ave,Berkeley Pl & 6 Ave,12,0.3761
+E 30 St & Park Ave S,E 33 St & 1 Ave,12,0.732
+Jackson Mill Rd & 24 Ave,24 Ave & 92 St,9,0.1949
+Water St & Gouverneur Ln,South St & Whitehall St,12,0.5303
+W 20 St & 11 Ave,E 33 St & 1 Ave,12,2.829
+2 Ave & E 125 St,Park Ave & E 124 St,12,0.5656
+Lafayette Ave & Stuyvesant Ave,Lexington Ave & Stuyvesant Ave,12,0.2648
+Park Ave & St Edwards St,Adelphi St & Myrtle Ave,12,0.6237
+52 St & 1 Ave,47 St & 3 Ave,10,0.6516
+Atlantic Ave & Furman St,Columbia St & Kane St,12,0.4681
+Grand Concourse & E 161 St,Grand Concourse & E 164 St,12,0.2953
+E 72 St & York Ave,E 82 St & East End Ave,12,0.8567
+Cauldwell Ave & E 161 St,Tinton Ave & E 165 St,12,0.5379
+E 189 St & Bathgate Ave,E 188 St & Hughes Ave,8,0.3222
+Sedgwick Ave & W 231 St,Verveelen Pl & Broadway,7,0.4744
+Sigourney St & Columbia St,Dwight St & Van Dyke St,12,0.2872
+Broadway & W 165 St,Broadway & W 168 St,12,0.2417
+Caton Ave & E 10 St,Turner Pl & Coney Island Ave,12,0.3639
+E 149 St & Jackson Ave,Southern Blvd & Ave St John,6,0.6452
+S 5 Pl & S 5 St,Bedford Ave & S 9 St,12,0.3449
+St Marks Ave & Thomas S. Boyland St,Dean St & Rockaway Ave,7,0.2942
+Pacific St & Rochester Ave,Fulton St & Utica Ave,12,0.3942
+79 St & 5 Ave,6 Ave & 78 St,7,0.2261
+Sunken Meadow Comfort Station,Willow Ave & E 133 St,7,0.7387
+67 Ave & Fresh Pond Rd,64 St & Woodbine St,11,0.2814
+Riverside Dr E & W 155 St,Riverside Dr & W 153 St,10,0.2433
+Steinway St & Broadway,31 Ave & Steinway St,11,0.2855
+Allen St & Stanton St,E 5 St & Ave A,11,0.5068
+Tompkins Ave & Hopkins St,Throop Ave & Myrtle Ave,11,0.4684
+Schenectady Ave & Prospect Pl,St Johns Pl & Utica Ave,6,0.4111
+10 Ave & W 215 St,W 218 St & Broadway,10,0.2413
+Underhill Ave & Pacific St,Bergen St & Vanderbilt Ave,11,0.3066
+Frederick Douglass Blvd & W 115 St,Frederick Douglass Blvd & W 117 St,11,0.1777
+Washington Ave & E 167 St,3 Ave & Franklin Ave,1,0.3268
+Church Ave & Story St,Ocean Pkwy & Ave C,11,0.6169
+Morris Ave & E 171 St,Walton Ave & E 171 St,11,0.3983
+Westchester Ave & Southern Blvd,E 165 St & Fox St,11,0.2276
+E 167 St & Clay Ave,3 Ave & E 169 St,9,0.5478
+Marble Hill Ave & W 225 St,Irwin Ave & W 232 St,10,0.8753
+Bradley Ave & Greenpoint Ave,Van Dam St & Meeker Ave,7,1.1621
+Myrtle Ave & 65 St,65 St & Otto Rd,11,0.3092
+Jackson Ave & 49 Ave,McGuinness Blvd & Eagle St,2,0.8234
+W 230 St & Marble Hill Ave,Broadway & W 238 St,11,1.0005
+Hoyt St & Warren St,Henry St & Degraw St,10,0.8575
+Longwood Ave & Southern Blvd,Beck St & Leggett Ave,10,0.3258
+Webster Ave & Ford St,Valentine Ave & E 183 St,7,0.2366
+65 Pl & Woodside Ave,62 St & 43 Ave,6,0.3442
+21 St & 23 Ave,Ditmars Blvd & 19 St,10,0.3273
+10 Ave & W 202 St,Audubon Ave & Fort George Ave,7,0.6668
+64 St & 51 Ave,50 Ave & 65 St,10,0.1704
+Leonard St & Church St,South St & Whitehall St,10,1.906
+W 111 St & 5 Ave,Lenox Ave & W 111 St,10,0.3159
+Queens Blvd & Albion Ave,79 St & Woodside Ave,10,0.5679
+Southern Blvd & E 149 St,Beck St & Leggett Ave,7,0.5035
+Keegan Rd & 2 Ave,70 St & Ridge Blvd,8,0.7793
+Fresh Pond Rd & Flushing Ave,60 Pl & Bleecker St,9,1.1653
+Southern Blvd & E 172 St,Southern Blvd & E 174 St,10,0.3205
+Bainbridge Ave & Bedford Park Blvd,E 201 St & Briggs Ave,9,0.2448
+E 7 St & Ave A,E 5 St & Ave A,10,0.1643
+Washington Pl & Greene St,E 5 St & Ave A,10,1.0936
+Gerard Ave & E 146 St,Lenox Ave & W 146 St,10,0.6498
+Shore Pkwy Greenway & Bay Ridge Ave,68 St & 4 Ave,6,1.1959
+Steinway St & 19 Ave,20 Ave & 42 St,7,0.3004
+Vernon Blvd & 31 Ave,31 Ave & 14 St,9,0.2924
+Clarkson Ave & E 40 St,Church Ave & E 42 St,9,0.5584
+Madison Ave & E 99 St,E 102 St & 1 Ave,9,0.949
+5 Ave & 88 St,Fort Hamilton Pkwy & 85 St,9,0.2896
+53 St & Flushing Ave,Bleecker St & Forest Ave,3,0.8455
+University Ave & W Burnside Ave,Morris Ave & E Burnside Ave,9,0.4875
+E 46 St & Madison Ave,E 33 St & 1 Ave,9,1.3778
+Paul Ave & Mosholu Pkwy,E Mosholu Pkwy & Van Cortlandt Ave E,9,0.4619
+Columbus Pl & Atlantic Ave,Patchen Ave & Bainbridge St,8,0.5293
+3 Ave & 81 St,4 Ave & 76 St,6,0.4773
+Manhattan Ave & Devoe St,Scholes St & Lorimer St,9,0.6237
+64 St & 53 Dr,50 Ave & 65 St,5,0.9012
+43 St & 37 Ave,39 Ave & 45 St,9,0.1656
+Mt Morris Park W & W 120 St,Madison Ave & E 120 St,9,0.2778
+60 St & 60 Rd,60 Pl & Linden St,9,0.8612
+Morris Ave & McClellan St,Grand Concourse & E 166 St,6,0.3943
+E 163 St & Union Ave,Tinton Ave & E 165 St,3,0.2553
+46 Ave & Junction Blvd,Warren St & Roosevelt Ave,9,0.6223
+Evergreen Ave & Noll St,Bushwick Ave & Forrest St,9,0.2743
+E 19 St & Beverley Rd,Rugby Rd & Beverley Rd,8,0.3926
+St James Pl & Pearl St,South St & Whitehall St,9,1.5094
+Buchanan Pl & Grand Ave,Walton Ave & E 183 St,7,0.3031
+38 St & Northern Blvd,39 Ave & 45 St,6,0.6806
+E 182 St & Park Ave,Hughes Ave & Oak Tree Pl,9,0.6311
+21 St & 43 Ave,Eagle St & Manhattan Ave,8,1.8627
+W 25 St & 8 Ave,E 33 St & 1 Ave,8,1.9573
+100 St & Northern Blvd,99 St & Astoria Blvd,8,0.5256
+62 St & 34 Ave,58 St & 32 Ave,8,0.5122
+5 Ave & E 72 St,Amsterdam Ave & W 73 St,5,1.4084
+36 St & Ditmars Blvd,Steinway St & 21 Ave,8,0.3869
+47 Ave & Skillman Ave,Eagle St & Manhattan Ave,8,1.4596
+60 St & 37 Ave,39 Ave & 56 St,8,0.3869
+39 St & 47 Ave,43 Ave & 47 St,8,0.84
+37 St & Fort Hamilton Pkwy,7 Ave & 40 St,8,1.0159
+Ave C & McDonald Ave,Ocean Pkwy & Ave C,8,0.4416
+Southern Blvd & Xavier Way,Decatur Ave & Bedford Park Blvd,8,0.7827
+Kingsbridge Terrace & W 230 St,Jerome Ave & W 195 St,8,0.8895
+Tiebout Ave & E Fordham Rd,Jerome Ave & W 195 St,8,0.7729
+Adam Clayton Powell Blvd & W 126 St,St Nicholas Ave & Manhattan Ave,8,0.4539
+9 Ave & W 39 St,E 33 St & 1 Ave,8,2.2077
+Goulden Ave & Bedford Park Blvd,Jerome Ave & W 195 St,8,0.5799
+Milton St & Franklin St,Greenpoint Ave & Manhattan Ave,8,0.3508
+8 Ave & W 27 St,E 33 St & 1 Ave,8,1.9381
+Brook Ave & E 157 St,Westchester Ave & Longwood Ave,8,0.8864
+E 51 St & Linden Blvd,Church Ave & E 42 St,2,0.779
+Marcy Ave & Lynch St,Scholes St & Lorimer St,8,0.7235
+E 165 St & Clay Ave,Grand Concourse & E 164 St,4,0.7415
+Fresh Pond Rd & Eliot Ave,60 Pl & Linden St,5,0.6224
+E 191 St & Bathgate Ave,Decatur Ave & Bedford Park Blvd,4,0.9169
+E 138 St & Cypress Ave,Westchester Ave & Longwood Ave,8,1.9354
+Freeman St & Reverend James A Polite Ave,Freeman St & Southern Blvd,8,0.2263
+Nagle Ave & Thayer St,Riverside Dr & Broadway,8,0.4838
+Stuyvesant Ave & Gates Ave,Lexington Ave & Stuyvesant Ave,6,0.1596
+Ogden Ave & W 165 St,Nelson Ave & 167 St,8,0.3158
+Crotona Park East & E 173 St,Southern Blvd & E 174 St,6,0.2115
+Knickerbocker Ave & Thames St,Knickerbocker Ave & George St,8,0.1595
+St Nicholas Ave & W 137 St,Frederick Douglass Blvd & W 139 St,8,0.2428
+Broadway & Van Cortlandt Park S,Broadway & W 238 St,8,0.1483
+Concord St & Bridge St,Adelphi St & Myrtle Ave,8,1.2068
+Boone Ave & E 172 St,Freeman St & Southern Blvd,4,0.6432
+Lexington Ave & E 128 St,Park Ave & E 124 St,8,0.3668
+Broadway & W 122 St,St Nicholas Ave & Manhattan Ave,8,0.7298
+New York Ave & Snyder Ave,E 34 St & Church Ave,7,0.2801
+E 161 St & Park Ave,Boston Rd & E 167 St,7,1.1321
+45 Ave & 21 St,Eagle St & Manhattan Ave,6,1.4797
+Home St & Westchester Ave,Longfellow Ave & E 165 St,7,0.2719
+Yankee Ferry Terminal,Carroll St & Columbia St,7,1.2049
+Intervale Ave & Kelly St,E 165 St & Fox St,4,0.4227
+Mount Eden Pkwy & Eastburn Ave,Grand Concourse & E Mount Eden Ave,7,0.2697
+India St & Manhattan Ave,Greenpoint Ave & Manhattan Ave,7,0.2488
+Nostrand Ave & Flushing Ave,Nostrand Ave & Myrtle Ave,7,0.452
+Madison Ave & E 82 St,E 91 St & 2 Ave,7,0.9903
+34 St & 5 Ave,7 Ave & 40 St,7,0.6655
+Colonial Rd & 89 St,96 St & Marine Ave,7,0.6314
+34 Ave & 13 St,31 Ave & 14 St,1,0.5979
+25 Ave & 85 St,30 Ave & 80 St,7,0.4392
+3 St & Prospect Park West,Plaza St East & Flatbush Ave,7,0.6749
+Corona Ave & 92 St,Benham St & Roosevelt Ave,7,0.703
+Ditmars Blvd & 73 St,Ditmars Blvd & 76 St,7,0.2346
+18 St & 27 Ave,Newtown Ave & 23 St,7,0.2845
+15 Ave & 37 St,Ocean Pkwy & Ave C,3,0.6065
+48 St & 50 Ave,51 St & Queens Blvd,7,0.7045
+87 St & 30 Ave,91 St & 31 Ave,7,0.363
+Eliot Ave & 60 Ln,Palmetto St & Traffic Ave,7,0.8871
+69 St & 38 Ave,74 St & Woodside Ave,7,0.6328
+69 St & 43 Ave,74 St & Woodside Ave,2,0.4397
+St Marks Pl & 4 Ave,Bergen St & Flatbush Ave,7,0.4097
+Fort Washington Ave & W 190 St,Pinehurst Ave & W 187 St,7,0.2557
+St Marks Ave & Ralph Ave,Buffalo Ave & St John's Pl,7,0.4892
+73 St & 25 Ave,30 Ave & 80 St,5,0.5677
+6 Ave & 55 St,52 St & 6 Ave,7,0.2461
+57 St & Grand Ave,Harman St & Seneca Ave,7,1.4951
+Pacific St & Utica Ave,Fulton St & Utica Ave,7,0.3077
+Southern Blvd & E 175 St,Crotona Pkwy & Elsmere Pl,6,0.2939
+57 Rd & 59 St,61 St & Laurel Hill Blvd,7,1.865
+3 Ave & 17 St,21 St & 4 Ave,7,0.3985
+53 Ave & 94 St,Warren St & Roosevelt Ave,7,1.1186
+E 171 St & Webster Ave,Grand Concourse & E Mount Eden Ave,2,0.7141
+Willoughby Ave & Walworth St,DeKalb Ave & Franklin Ave,7,0.427
+Prospect Ave & Vanderbilt St,Prospect Park SW & Vanderbilt St,3,0.3055
+Degraw St & 3 Ave,Berkeley Pl & 6 Ave,7,0.6371
+Barry St & Tiffany St,Garrison Ave & Manida St,7,0.3112
+Barclay St & Church St,South St & Whitehall St,7,1.3124
+Pitt St & Stanton St,E 2 St & Ave C,7,0.1955
+River Ave & E 151 St,Lenox Ave & W 146 St,5,0.6044
+Featherbed Ln & Nelson Ave,Popham Ave & W 174 St,6,0.2818
+E 170 St & Sheridan Ave,Walton Ave & E 171 St,6,0.3354
+10 Ave & W 207 St,Riverside Dr & Broadway,2,0.7873
+Knickerbocker Ave & Moffat St,Wyckoff Ave & Cooper Ave,6,0.4205
+E 174 St & Longfellow Ave,Boston Rd & E 178 St,6,0.6738
+Douglass St & 4 Ave,Berkeley Pl & 6 Ave,6,0.4006
+Franklin Ave & Myrtle Ave,Emerson Pl & Myrtle Ave,6,0.3702
+Winthrop St & Albany Ave,Kingston Ave & E New York Ave,6,0.5648
+Grand Ave & Remsen Pl,61 St & Laurel Hill Blvd,6,1.7265
+E 116 St & 2 Ave,E 118 St & Madison Ave,6,0.7802
+Jerome Ave & W 177 St,Echo Pl & Grand Concourse,6,0.406
+65 St & Roosevelt Ave,61 St & Queens Blvd,6,0.6306
+Lefferts Ave & Albany Ave,Kingston Ave & E New York Ave,6,0.2435
+58 St & 56 Dr,61 St & Laurel Hill Blvd,3,1.795
+W 233 St & Albany Crescent,Broadway & W 238 St,6,0.6104
+51 Ave & 61 St,61 St & Queens Blvd,6,0.5894
+W 204 St & Vermilyea Ave,Margaret Corbin Plz & Ft Washington Ave,6,1.2217
+Queens Blvd & 56 Ave,79 St & Woodside Ave,6,1.4039
+56 Ave & 92 St,Benham St & Roosevelt Ave,6,1.3946
+South Railroad Ave & Broadway,79 St & Woodside Ave,2,0.5809
+Southpoint Park,E 33 St & 1 Ave,6,1.7716
+Davidson Ave & W Burnside Ave,Morris Ave & E Burnside Ave,4,0.2792
+W 11 St & 6 Ave,E 5 St & Ave A,6,1.6448
+77 St & Colonial Rd,96 St & Marine Ave,3,1.5952
+62 St & 4 Ave,59 St & 5 Ave,6,0.343
+St Marks Ave & Rochester Ave,Sterling Pl & Rochester Ave,2,0.3101
+72 St & Northern Blvd,78 St & Northern Blvd,1,0.4667
+Sterling St & Nostrand Ave,Empire Blvd & New York Ave,6,0.2757
+50 St & Northern Blvd,50 St & Barnett Ave,6,0.383
+Audubon Ave & W 192 St,W 190 St & St Nicholas Ave,6,0.2384
+Beverley Rd & E 49 St,E New York Ave & Utica Ave,6,1.8343
+Broadway & Roebling St,Lee Ave & Taylor St,6,0.2845
+Broadway & W 185 St,Fort Washington Ave & W 183 St,6,0.2914
+Brooklyn Bridge Park - Pier 2,Columbia St & Kane St,6,1.2609
+4 Ave & 72 St,59 St & 5 Ave,4,1.092
+Myrtle Ave & Marcy Ave,Marcy Ave & Hart St,6,0.2742
+Montgomery St & Franklin Ave,Bedford Ave & Montgomery St,5,0.3133
+Martense Ave & 108 St,111 St & Roosevelt Ave,6,1.0453
+36 St & Hunters Point Ave,43 Ave & 47 St,6,1.3396
+Macombs Rd & Featherbed Ln,W 176 St & Montgomery Ave,6,0.4865
+MacDougal St & Washington Sq,E 5 St & Ave A,6,1.4583
+Columbia St & W 9 St,Clinton St & Centre St,6,0.4827
+31 St & 21 Ave,21 Ave & Crescent St,6,0.4124
+31 Ave & 84 St,85 St & Northern Blvd,6,0.4091
+Lewis Ave & Fulton St,Lewis Ave & Decatur St,6,0.1945
+39 Ave & 54 St,39 Ave & 56 St,6,0.1785
