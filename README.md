@@ -5,8 +5,6 @@
 **Supervisor:** Dr. Mingming Liu  
 
 
----
-
 ## Overview
 
 This project designs, implements, and evaluates a Python-based bike redistribution optimisation system applied to the NYC CitiBike network (January 2026). The system processes 5.7 million trip records across 2,188 stations, identifies peak-hour supply and demand imbalances, and applies four redistribution methods to compute optimal or near-optimal bike transfer assignments.
@@ -20,7 +18,7 @@ This project designs, implements, and evaluates a Python-based bike redistributi
 ## Results
 
 | Method | Stations Served | Coverage | Bikes Moved | Total Distance | Solve Time |
-
+|---|---|---|---|---|---|
 | Greedy Baseline | 506 / 744 | 68.0% | 20,406 | 12,118 km | < 1 sec |
 | Nearest-Neighbour | 599 / 744 | 80.5% | 26,844 | 16,821 km | < 5 sec |
 | MILP Min-Distance | 506 / 744 | 68.0% | 8,372 | 3,014 km | ~5 sec |
@@ -28,6 +26,7 @@ This project designs, implements, and evaluates a Python-based bike redistributi
 
 **Key finding:** MILP Min-Distance saves 9,104 km (−75.1%) compared to greedy while serving the same stations — equivalent to ~364 fewer vehicle-hours per redistribution cycle.
 
+---
 
 ## Prerequisites
 
@@ -35,6 +34,11 @@ This project designs, implements, and evaluates a Python-based bike redistributi
 Python 3.10 or later is required.
 
 ### Required packages
+```bash
+pip install -r requirements.txt
+```
+
+Or install manually:
 ```bash
 pip install pandas numpy scipy pyomo plotly dash
 ```
@@ -60,7 +64,7 @@ https://s3.amazonaws.com/tripdata/JC-202601-citibike-tripdata.csv.zip
 
 Or visit: https://citibikenyc.com/system-data
 
-After downloading, place the CSV file in the `Data/` folder at the root of the repository. The cleaning notebook (01_data_exploration.ipynb) will handle filtering and output a cleaned file ready for downstream steps.
+After downloading, place the CSV file in the `Data/` folder at the root of the repository. The cleaning notebook (`02 data_cleaning.ipynb`) will handle filtering and output a cleaned file ready for downstream steps.
 
 ---
 
@@ -70,11 +74,14 @@ Run the notebooks in the `notebooks/` folder **in order**:
 
 | Step | Notebook | What it does |
 |---|---|---|
-| 1 | `01_data_exploration.ipynb` | Load and clean raw CitiBike data (5.9M → 5.7M records) |
-| 2 | `02_eda.ipynb` | Exploratory data analysis — trip volume by hour, heatmaps, top stations |
-| 3 | `04_demand_estimation.ipynb` | Classify stations (surplus / deficit / balanced), apply battery concern flag |
-| 4 | `05_greedy_baseline.ipynb` | Run greedy baseline and nearest-neighbour heuristic |
-| 5 | `03_optimization_model.ipynb` | Run MILP Min-Distance and MILP Max-Coverage models (requires Gurobi) |
+| 1 | `01 data_exploration.ipynb` | Load raw CitiBike data and explore structure |
+| 2 | `02 data_cleaning.ipynb` | Clean and filter data (5.9M → 5.7M records) |
+| 3 | `03 advanced_eda.ipynb` | Exploratory data analysis — trip volume by hour, heatmaps, top stations |
+| 4 | `04 demand_estimation.ipynb` | Classify stations (surplus / deficit / balanced), apply battery concern flag |
+| 5 | `05 greedy baseline.ipynb` | Run greedy baseline algorithm |
+| 6 | `Nearest_neighbour.ipynb` | Run nearest-neighbour heuristic |
+| 7 | `06 optimization model.ipynb` | Run MILP Min-Distance and MILP Max-Coverage models (requires Gurobi) |
+| 8 | `07_results_analysis.ipynb` | Analyse and compare results across all four methods |
 
 Each notebook saves its output as a CSV in the `Results/` folder, which the next step reads.
 
@@ -99,26 +106,29 @@ The dashboard has two tabs:
 EEN1095ProjectRepo/
 │
 ├── notebooks/
-│   ├── 01_data_exploration.ipynb     # Data loading, cleaning, quality filtering
-│   ├── 02_eda.ipynb                  # Exploratory data analysis and visualisation
-│   ├── 04_demand_estimation.ipynb    # Station classification + battery concern flag
-│   ├── 05_greedy_baseline.ipynb      # Greedy and nearest-neighbour algorithms
-│   └── 03_optimization_model.ipynb   # MILP Min-Distance and Max-Coverage (Gurobi)
+│   ├── 01 data_exploration.ipynb       # Data loading and structure exploration
+│   ├── 02 data_cleaning.ipynb          # Data cleaning and quality filtering
+│   ├── 03 advanced_eda.ipynb           # Exploratory data analysis and visualisation
+│   ├── 04 demand_estimation.ipynb      # Station classification + battery concern flag
+│   ├── 05 greedy baseline.ipynb        # Greedy baseline algorithm
+│   ├── Nearest_neighbour.ipynb         # Nearest-neighbour heuristic
+│   ├── 06 optimization model.ipynb     # MILP Min-Distance and Max-Coverage (Gurobi)
+│   └── 07_results_analysis.ipynb       # Results analysis and comparison
 │
 ├── Fleet Redistribution/
-│   ├── dashboard_app.py              # Plotly Dash interactive dashboard
-│   ├── station_flow_data.csv         # Station-level supply/demand data (2,188 stations)
-│   ├── milp_results_distance.csv     # MILP Run 1 assignment output (8,372 transfers)
-│   ├── milp_results_coverage.csv     # MILP Run 2 assignment output (30,817 transfers)
-│   ├── milp_summary.csv              # Summary metrics for both MILP runs
-│   └── greedy_assignments.csv        # Greedy baseline assignment output
+│   ├── dashboard_app.py                # Plotly Dash interactive dashboard
+│   ├── station_flow_data.csv           # Station-level supply/demand data (2,188 stations)
+│   ├── milp_results_distance.csv       # MILP Run 1 assignment output (8,372 transfers)
+│   ├── milp_results_coverage.csv       # MILP Run 2 assignment output (30,817 transfers)
+│   ├── milp_summary.csv                # Summary metrics for both MILP runs
+│   └── greedy_assignments.csv          # Greedy baseline assignment output
 │
 ├── Results/
-│   ├── analysis_summary.csv          # Final metrics for all four methods
-│   └── [figures]                     # Output charts and maps
+│   ├── analysis_summary.csv            # Final metrics for all four methods
+│   └── [figures]                       # Output charts and maps
 │
 └── Repository/
-    └── [weekly log documents]        # EEN1095 weekly GenAI, Git, Literature, Progress logs
+    └── [weekly log documents]          # EEN1095 weekly GenAI, Git, Literature, Progress logs
 ```
 
 ---
@@ -149,4 +159,4 @@ EEN1095ProjectRepo/
 
 ## Acknowledgements
 
-Thanks to Dr. Mingming Liu for supervision and guidance throughout the project, and to Dublin City University for providing access to the Gurobi academic licence. CitiBike trip data is publicly available via the Lyft CitiBike system data portal.
+Thanks to Dr. Mingming Liu for supervision and guidance throughout the project, and to Dublin City University for providing access to the Gurobi academic licence.
